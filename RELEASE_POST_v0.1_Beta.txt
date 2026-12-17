@@ -45,7 +45,8 @@ Como instalar:
 3. Aguarde a importação automática das imagens e bom jogo!
 
 Download e repositório aberto (GitHub):
-[COLAR AQUI O LINK DO REPOSITÓRIO / RELEASE NO GITHUB]
+Repositório: https://github.com/arturorestes/OpenPatch
+Download direto da v0.1 Beta: https://github.com/arturorestes/OpenPatch/releases/tag/v0.1-beta
 
 Aviso de direitos autorais:
 Este patch é um projeto independente de fãs, totalmente gratuito e sem fins lucrativos, desenvolvido exclusivamente para uso pessoal e comunitário no jogo FootSim. Todos os nomes de clubes, ligas, atletas, marcas, escudos e imagens pertencem aos seus respectivos proprietários legais. Nenhuma comercialização ou monetização é autorizada. Caso algum detentor de direitos solicite a remoção de qualquer conteúdo, o material será retirado prontamente.
