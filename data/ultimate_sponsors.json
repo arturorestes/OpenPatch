@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "harvest-crown",
+    "fictional_name": "Harvest Crown",
+    "real_name": "John Deere",
+    "wiki_title": "John Deere",
+    "industry": "agriculture",
+    "reputation": 8
+  },
+  {
+    "id": "orchard-vale",
+    "fictional_name": "Orchard Vale",
+    "real_name": "Cargill",
+    "wiki_title": "Cargill",
+    "industry": "agriculture",
+    "reputation": 8
+  },
+  {
+    "id": "bunker-grain",
+    "fictional_name": "Bunker Grain",
+    "real_name": "Syngenta",
+    "wiki_title": "Syngenta",
+    "industry": "agriculture",
+    "reputation": 6
+  },
+  {
+    "id": "caravan-grain",
+    "fictional_name": "Caravan Grain",
+    "real_name": "Corteva",
+    "wiki_title": "Corteva",
+    "industry": "agriculture",
+    "reputation": 6
+  },
+  {
+    "id": "granary-prime",
+    "fictional_name": "Granary Prime",
+    "real_name": "Bunge",
+    "wiki_title": "Bunge Global",
+    "industry": "agriculture",
+    "reputation": 6
+  },
+  {
+    "id": "jade-brasil-stock",
+    "fictional_name": "Jade Brasil Stock",
+    "real_name": "Yara",
+    "wiki_title": "Yara International",
+    "industry": "agriculture",
+    "reputation": 6
+  },
+  {
+    "id": "fieldstone-ag",
+    "fictional_name": "Fieldstone Ag",
+    "real_name": "JBS",
+    "wiki_title": "JBS S.A.",
+    "industry": "agriculture",
+    "reputation": 5
+  },
+  {
+    "id": "delta-harvest",
+    "fictional_name": "Delta Harvest",
+    "real_name": "BRF",
+    "wiki_title": "BRF S.A.",
+    "industry": "agriculture",
+    "reputation": 4
+  },
+  {
+    "id": "cedar-co-op",
+    "fictional_name": "Cedar Co-op",
+    "real_name": "The Mosaic Company",
+    "wiki_title": "The Mosaic Company",
+    "industry": "agriculture",
+    "reputation": 3
+  },
+  {
+    "id": "barn-lane",
+    "fictional_name": "Barn Lane",
+    "real_name": "New Holland",
+    "wiki_title": "New Holland Agriculture",
+    "industry": "agriculture",
+    "reputation": 2
+  },
+  {
+    "id": "acre-feed",
+    "fictional_name": "Acre Feed",
+    "real_name": "Massey Ferguson",
+    "wiki_title": "Massey Ferguson",
+    "industry": "agriculture",
+    "reputation": 1
+  },
+  {
+    "id": "eclipse-airways",
+    "fictional_name": "Eclipse Airways",
+    "real_name": "Emirates",
+    "wiki_title": "Emirates (airline)",
+    "industry": "airlines",
+    "reputation": 10
+  },
+  {
+    "id": "eternal-airways",
+    "fictional_name": "Eternal Airways",
+    "real_name": "Qatar Airways",
+    "wiki_title": "Qatar Airways",
+    "industry": "airlines",
+    "reputation": 10
+  },
+  {
+    "id": "quasar-airways",
+    "fictional_name": "Quasar Airways",
+    "real_name": "Etihad Airways",
+    "wiki_title": "Etihad Airways",
+    "industry": "airlines",
+    "reputation": 10
+  },
+  {
+    "id": "rigel-air",
+    "fictional_name": "Rigel Air",
+    "real_name": "Turkish Airlines",
+    "wiki_title": "Turkish Airlines",
+    "industry": "airlines",
+    "reputation": 8
+  },
+  {
+    "id": "toros-airlines",
+    "fictional_name": "Toros Airlines",
+    "real_name": "Lufthansa",
+    "wiki_title": "Lufthansa",
+    "industry": "airlines",
+    "reputation": 7
+  },
+  {
+    "id": "andes-air",
+    "fictional_name": "Andes Air",
+    "real_name": "Air France",
+    "wiki_title": "Air France",
+    "industry": "airlines",
+    "reputation": 6
+  },
+  {
+    "id": "azure-air",
+    "fictional_name": "Azure Air",
+    "real_name": "British Airways",
+    "wiki_title": "British Airways",
+    "industry": "airlines",
+    "reputation": 6
+  },
+  {
+    "id": "gale-air",
+    "fictional_name": "Gale Air",
+    "real_name": "Iberia",
+    "wiki_title": "Iberia (airline)",
+    "industry": "airlines",
+    "reputation": 6
+  },
+  {
+    "id": "lumina-air",
+    "fictional_name": "Lumina Air",
+    "real_name": "KLM",
+    "wiki_title": "KLM",
+    "industry": "airlines",
+    "reputation": 6
+  },
+  {
+    "id": "pampa-air",
+    "fictional_name": "Pampa Air",
+    "real_name": "LATAM Airlines",
+    "wiki_title": "LATAM Airlines",
+    "industry": "airlines",
+    "reputation": 5
+  },
+  {
+    "id": "island-link-air",
+    "fictional_name": "Island Link Air",
+    "real_name": "Delta Air Lines",
+    "wiki_title": "Delta Air Lines",
+    "industry": "airlines",
+    "reputation": 4
+  },
+  {
+    "id": "coastal-hop",
+    "fictional_name": "Coastal Hop",
+    "real_name": "American Airlines",
+    "wiki_title": "American Airlines",
+    "industry": "airlines",
+    "reputation": 3
+  },
+  {
+    "id": "local-wings",
+    "fictional_name": "Local Wings",
+    "real_name": "Ryanair",
+    "wiki_title": "Ryanair",
+    "industry": "airlines",
+    "reputation": 2
+  },
+  {
+    "id": "ferry-air",
+    "fictional_name": "Ferry Air",
+    "real_name": "Gol Linhas Aéreas",
+    "wiki_title": "Gol Linhas Aéreas Inteligentes",
+    "industry": "airlines",
+    "reputation": 1
+  },
+  {
+    "id": "javelin-motors",
+    "fictional_name": "Javelin Motors",
+    "real_name": "Mercedes-Benz",
+    "wiki_title": "Mercedes-Benz",
+    "industry": "automotive",
+    "reputation": 8
+  },
+  {
+    "id": "monarch-benz",
+    "fictional_name": "Monarch Benz",
+    "real_name": "Audi",
+    "wiki_title": "Audi",
+    "industry": "automotive",
+    "reputation": 8
+  },
+  {
+    "id": "zenith-auto",
+    "fictional_name": "Zenith Auto",
+    "real_name": "Volkswagen",
+    "wiki_title": "Volkswagen",
+    "industry": "automotive",
+    "reputation": 8
+  },
+  {
+    "id": "boreal-motor-works",
+    "fictional_name": "Boreal Motor Works",
+    "real_name": "BMW",
+    "wiki_title": "BMW",
+    "industry": "automotive",
+    "reputation": 7
+  },
+  {
+    "id": "champion-motors",
+    "fictional_name": "Champion Motors",
+    "real_name": "Toyota",
+    "wiki_title": "Toyota",
+    "industry": "automotive",
+    "reputation": 7
+  },
+  {
+    "id": "terra-motors",
+    "fictional_name": "Terra Motors",
+    "real_name": "Jeep",
+    "wiki_title": "Jeep",
+    "industry": "automotive",
+    "reputation": 7
+  },
+  {
+    "id": "vanguard-motors",
+    "fictional_name": "Vanguard Motors",
+    "real_name": "Chevrolet",
+    "wiki_title": "Chevrolet",
+    "industry": "automotive",
+    "reputation": 7
+  },
+  {
+    "id": "frontier-motors",
+    "fictional_name": "Frontier Motors",
+    "real_name": "Hyundai",
+    "wiki_title": "Hyundai Motor Company",
+    "industry": "automotive",
+    "reputation": 6
+  },
+  {
+    "id": "horizon-motors",
+    "fictional_name": "Horizon Motors",
+    "real_name": "Kia",
+    "wiki_title": "Kia",
+    "industry": "automotive",
+    "reputation": 6
+  },
+  {
+    "id": "quartz-mobility",
+    "fictional_name": "Quartz Mobility",
+    "real_name": "Ford",
+    "wiki_title": "Ford Motor Company",
+    "industry": "automotive",
+    "reputation": 6
+  },
+  {
+    "id": "locamais-rent",
+    "fictional_name": "LocaMais Rent",
+    "real_name": "Nissan",
+    "wiki_title": "Nissan",
+    "industry": "automotive",
+    "reputation": 5
+  },
+  {
+    "id": "metro-autoworks",
+    "fictional_name": "Metro Autoworks",
+    "real_name": "Fiat",
+    "wiki_title": "Fiat",
+    "industry": "automotive",
+    "reputation": 4
+  },
+  {
+    "id": "compact-wheels",
+    "fictional_name": "Compact Wheels",
+    "real_name": "Renault",
+    "wiki_title": "Renault",
+    "industry": "automotive",
+    "reputation": 3
+  },
+  {
+    "id": "garage-north",
+    "fictional_name": "Garage North",
+    "real_name": "BYD",
+    "wiki_title": "BYD Auto",
+    "industry": "automotive",
+    "reputation": 2
+  },
+  {
+    "id": "depot-tires",
+    "fictional_name": "Depot Tires",
+    "real_name": "Pirelli",
+    "wiki_title": "Pirelli",
+    "industry": "automotive",
+    "reputation": 1
+  },
+  {
+    "id": "bold-brew",
+    "fictional_name": "Bold Brew",
+    "real_name": "Coca-Cola",
+    "wiki_title": "Coca-Cola",
+    "industry": "consumer_goods",
+    "reputation": 8
+  },
+  {
+    "id": "costa-cola",
+    "fictional_name": "Costa Cola",
+    "real_name": "Red Bull",
+    "wiki_title": "Red Bull",
+    "industry": "consumer_goods",
+    "reputation": 8
+  },
+  {
+    "id": "highland-brew",
+    "fictional_name": "Highland Brew",
+    "real_name": "Heineken",
+    "wiki_title": "Heineken",
+    "industry": "consumer_goods",
+    "reputation": 8
+  },
+  {
+    "id": "pinnacle-cola",
+    "fictional_name": "Pinnacle Cola",
+    "real_name": "Pepsi",
+    "wiki_title": "Pepsi",
+    "industry": "consumer_goods",
+    "reputation": 8
+  },
+  {
+    "id": "northfield-foods",
+    "fictional_name": "Northfield Foods",
+    "real_name": "Budweiser",
+    "wiki_title": "Budweiser",
+    "industry": "consumer_goods",
+    "reputation": 7
+  },
+  {
+    "id": "rush-bolt",
+    "fictional_name": "Rush Bolt",
+    "real_name": "Carlsberg",
+    "wiki_title": "Carlsberg Group",
+    "industry": "consumer_goods",
+    "reputation": 7
+  },
+  {
+    "id": "unity-goods",
+    "fictional_name": "Unity Goods",
+    "real_name": "Amstel",
+    "wiki_title": "Amstel Brewery",
+    "industry": "consumer_goods",
+    "reputation": 7
+  },
+  {
+    "id": "ambra-beverages",
+    "fictional_name": "Ambra Beverages",
+    "real_name": "Gatorade",
+    "wiki_title": "Gatorade",
+    "industry": "consumer_goods",
+    "reputation": 6
+  },
+  {
+    "id": "anchor-brew",
+    "fictional_name": "Anchor Brew",
+    "real_name": "Monster Energy",
+    "wiki_title": "Monster Energy",
+    "industry": "consumer_goods",
+    "reputation": 6
+  },
+  {
+    "id": "duna-foods",
+    "fictional_name": "Duna Foods",
+    "real_name": "Nestlé",
+    "wiki_title": "Nestlé",
+    "industry": "consumer_goods",
+    "reputation": 6
+  },
+  {
+    "id": "guaraná-atlântica",
+    "fictional_name": "Guaraná Atlântica",
+    "real_name": "Nivea",
+    "wiki_title": "Nivea",
+    "industry": "consumer_goods",
+    "reputation": 6
+  },
+  {
+    "id": "stage-entertainment",
+    "fictional_name": "Stage Entertainment",
+    "real_name": "Gillette",
+    "wiki_title": "Gillette",
+    "industry": "consumer_goods",
+    "reputation": 6
+  },
+  {
+    "id": "valley-dairy",
+    "fictional_name": "Valley Dairy",
+    "real_name": "Unilever",
+    "wiki_title": "Unilever",
+    "industry": "consumer_goods",
+    "reputation": 6
+  },
+  {
+    "id": "meadow-soap",
+    "fictional_name": "Meadow Soap",
+    "real_name": "Lay's",
+    "wiki_title": "Lay's",
+    "industry": "consumer_goods",
+    "reputation": 5
+  },
+  {
+    "id": "horizonte",
+    "fictional_name": "Horizonte",
+    "real_name": "Brahma",
+    "wiki_title": "Brahma (beer)",
+    "industry": "consumer_goods",
+    "reputation": 4
+  },
+  {
+    "id": "guaraná-pontal",
+    "fictional_name": "Guaraná Pontal",
+    "real_name": "Guaraná Antarctica",
+    "wiki_title": "Guaraná Antarctica",
+    "industry": "consumer_goods",
+    "reputation": 3
+  },
+  {
+    "id": "pantry-pack",
+    "fictional_name": "Pantry Pack",
+    "real_name": "Estrella Galicia",
+    "wiki_title": "Estrella Galicia",
+    "industry": "consumer_goods",
+    "reputation": 2
+  },
+  {
+    "id": "corner-cola",
+    "fictional_name": "Corner Cola",
+    "real_name": "Mahou",
+    "wiki_title": "Mahou-San Miguel Group",
+    "industry": "consumer_goods",
+    "reputation": 1
+  },
+  {
+    "id": "solar-ridge",
+    "fictional_name": "Solar Ridge",
+    "real_name": "Saudi Aramco",
+    "wiki_title": "Saudi Aramco",
+    "industry": "energy",
+    "reputation": 9
+  },
+  {
+    "id": "arcadia-oil",
+    "fictional_name": "Arcadia Oil",
+    "real_name": "Shell",
+    "wiki_title": "Shell plc",
+    "industry": "energy",
+    "reputation": 8
+  },
+  {
+    "id": "beacon-petroleum",
+    "fictional_name": "Beacon Petroleum",
+    "real_name": "TotalEnergies",
+    "wiki_title": "TotalEnergies",
+    "industry": "energy",
+    "reputation": 8
+  },
+  {
+    "id": "shore-energy",
+    "fictional_name": "Shore Energy",
+    "real_name": "BP",
+    "wiki_title": "BP",
+    "industry": "energy",
+    "reputation": 8
+  },
+  {
+    "id": "everpeak-energy",
+    "fictional_name": "Everpeak Energy",
+    "real_name": "Chevron",
+    "wiki_title": "Chevron Corporation",
+    "industry": "energy",
+    "reputation": 7
+  },
+  {
+    "id": "petrovale",
+    "fictional_name": "Petrovale",
+    "real_name": "Petrobras",
+    "wiki_title": "Petrobras",
+    "industry": "energy",
+    "reputation": 7
+  },
+  {
+    "id": "titan-energies",
+    "fictional_name": "Titan Energies",
+    "real_name": "Repsol",
+    "wiki_title": "Repsol",
+    "industry": "energy",
+    "reputation": 7
+  },
+  {
+    "id": "nordic-volt",
+    "fictional_name": "Nordic Volt",
+    "real_name": "Eni",
+    "wiki_title": "Eni",
+    "industry": "energy",
+    "reputation": 6
+  },
+  {
+    "id": "ember-grid",
+    "fictional_name": "Ember Grid",
+    "real_name": "Petronas",
+    "wiki_title": "Petronas",
+    "industry": "energy",
+    "reputation": 5
+  },
+  {
+    "id": "cascade-power",
+    "fictional_name": "Cascade Power",
+    "real_name": "Iberdrola",
+    "wiki_title": "Iberdrola",
+    "industry": "energy",
+    "reputation": 4
+  },
+  {
+    "id": "parish-power",
+    "fictional_name": "Parish Power",
+    "real_name": "Enel",
+    "wiki_title": "Enel",
+    "industry": "energy",
+    "reputation": 2
+  },
+  {
+    "id": "coal-creek",
+    "fictional_name": "Coal Creek",
+    "real_name": "Raízen",
+    "wiki_title": "Raízen",
+    "industry": "energy",
+    "reputation": 1
+  },
+  {
+    "id": "alvorada-insurance",
+    "fictional_name": "Alvorada Insurance",
+    "real_name": "Mastercard",
+    "wiki_title": "Mastercard",
+    "industry": "finance",
+    "reputation": 8
+  },
+  {
+    "id": "bitnova-exchange",
+    "fictional_name": "Bitnova Exchange",
+    "real_name": "Visa",
+    "wiki_title": "Visa Inc.",
+    "industry": "finance",
+    "reputation": 8
+  },
+  {
+    "id": "merit-card",
+    "fictional_name": "Merit Card",
+    "real_name": "Standard Chartered",
+    "wiki_title": "Standard Chartered",
+    "industry": "finance",
+    "reputation": 8
+  },
+  {
+    "id": "vega-card",
+    "fictional_name": "Vega Card",
+    "real_name": "Allianz",
+    "wiki_title": "Allianz",
+    "industry": "finance",
+    "reputation": 8
+  },
+  {
+    "id": "atlas-insurance",
+    "fictional_name": "Atlas Insurance",
+    "real_name": "Santander",
+    "wiki_title": "Banco Santander",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "banco-do-bravo",
+    "fictional_name": "Banco do Bravo",
+    "real_name": "Barclays",
+    "wiki_title": "Barclays",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "byledger-exchange",
+    "fictional_name": "Byledger Exchange",
+    "real_name": "HSBC",
+    "wiki_title": "HSBC",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "casa-econômica-federal",
+    "fictional_name": "Casa Econômica Federal",
+    "real_name": "BNP Paribas",
+    "wiki_title": "BNP Paribas",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "nuvem-bank",
+    "fictional_name": "Nuvem Bank",
+    "real_name": "BBVA",
+    "wiki_title": "Banco Bilbao Vizcaya Argentaria",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "orbit-exchange",
+    "fictional_name": "Orbit Exchange",
+    "real_name": "American Express",
+    "wiki_title": "American Express",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "santerra-bank",
+    "fictional_name": "Santerra Bank",
+    "real_name": "PayPal",
+    "wiki_title": "PayPal",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "sterling-chartered-bank",
+    "fictional_name": "Sterling Chartered Bank",
+    "real_name": "UniCredit",
+    "wiki_title": "UniCredit",
+    "industry": "finance",
+    "reputation": 7
+  },
+  {
+    "id": "braveco-bank",
+    "fictional_name": "Braveco Bank",
+    "real_name": "Itaú",
+    "wiki_title": "Itaú Unibanco",
+    "industry": "finance",
+    "reputation": 6
+  },
+  {
+    "id": "iguaçu-bank",
+    "fictional_name": "Iguaçu Bank",
+    "real_name": "Banco do Brasil",
+    "wiki_title": "Banco do Brasil",
+    "industry": "finance",
+    "reputation": 6
+  },
+  {
+    "id": "prairie-trust",
+    "fictional_name": "Prairie Trust",
+    "real_name": "Bradesco",
+    "wiki_title": "Banco Bradesco",
+    "industry": "finance",
+    "reputation": 6
+  },
+  {
+    "id": "mutual-harbor",
+    "fictional_name": "Mutual Harbor",
+    "real_name": "Caixa",
+    "wiki_title": "Caixa Econômica Federal",
+    "industry": "finance",
+    "reputation": 5
+  },
+  {
+    "id": "banco-do-sul",
+    "fictional_name": "Banco do Sul",
+    "real_name": "Nubank",
+    "wiki_title": "Nubank",
+    "industry": "finance",
+    "reputation": 4
+  },
+  {
+    "id": "credit-grove",
+    "fictional_name": "Credit Grove",
+    "real_name": "Bwin",
+    "wiki_title": "Bwin",
+    "industry": "finance",
+    "reputation": 3
+  },
+  {
+    "id": "village-trust",
+    "fictional_name": "Village Trust",
+    "real_name": "Bet365",
+    "wiki_title": "Bet365",
+    "industry": "finance",
+    "reputation": 2
+  },
+  {
+    "id": "town-credit",
+    "fictional_name": "Town Credit",
+    "real_name": "eToro",
+    "wiki_title": "eToro",
+    "industry": "finance",
+    "reputation": 1
+  },
+  {
+    "id": "sky-basket",
+    "fictional_name": "Sky Basket",
+    "real_name": "Amazon",
+    "wiki_title": "Amazon (company)",
+    "industry": "retail",
+    "reputation": 8
+  },
+  {
+    "id": "river-cart",
+    "fictional_name": "River Cart",
+    "real_name": "Walmart",
+    "wiki_title": "Walmart",
+    "industry": "retail",
+    "reputation": 7
+  },
+  {
+    "id": "ifresh",
+    "fictional_name": "iFresh",
+    "real_name": "IKEA",
+    "wiki_title": "IKEA",
+    "industry": "retail",
+    "reputation": 6
+  },
+  {
+    "id": "magazine-luna",
+    "fictional_name": "Magazine Luna",
+    "real_name": "Carrefour",
+    "wiki_title": "Carrefour",
+    "industry": "retail",
+    "reputation": 6
+  },
+  {
+    "id": "mercado-lumen",
+    "fictional_name": "Mercado Lumen",
+    "real_name": "Zara",
+    "wiki_title": "Zara (retailer)",
+    "industry": "retail",
+    "reputation": 6
+  },
+  {
+    "id": "shoply",
+    "fictional_name": "Shoply",
+    "real_name": "Lidl",
+    "wiki_title": "Lidl",
+    "industry": "retail",
+    "reputation": 6
+  },
+  {
+    "id": "plaza-market",
+    "fictional_name": "Plaza Market",
+    "real_name": "Decathlon",
+    "wiki_title": "Decathlon (retailer)",
+    "industry": "retail",
+    "reputation": 5
+  },
+  {
+    "id": "daily-basket",
+    "fictional_name": "Daily Basket",
+    "real_name": "Mercado Libre",
+    "wiki_title": "Mercado Libre",
+    "industry": "retail",
+    "reputation": 4
+  },
+  {
+    "id": "corner-mart",
+    "fictional_name": "Corner Mart",
+    "real_name": "Shopee",
+    "wiki_title": "Shopee",
+    "industry": "retail",
+    "reputation": 3
+  },
+  {
+    "id": "block-bazaar",
+    "fictional_name": "Block Bazaar",
+    "real_name": "Aldi",
+    "wiki_title": "Aldi",
+    "industry": "retail",
+    "reputation": 2
+  },
+  {
+    "id": "alley-shop",
+    "fictional_name": "Alley Shop",
+    "real_name": "Magazine Luiza",
+    "wiki_title": "Magazine Luiza",
+    "industry": "retail",
+    "reputation": 1
+  },
+  {
+    "id": "atlas-sport",
+    "fictional_name": "Atlas Sport",
+    "real_name": "Nike",
+    "wiki_title": "Nike, Inc.",
+    "industry": "sportswear",
+    "reputation": 9
+  },
+  {
+    "id": "nimbus-athletics",
+    "fictional_name": "Nimbus Athletics",
+    "real_name": "Adidas",
+    "wiki_title": "Adidas",
+    "industry": "sportswear",
+    "reputation": 9
+  },
+  {
+    "id": "pinnacle-athletics",
+    "fictional_name": "Pinnacle Athletics",
+    "real_name": "Puma",
+    "wiki_title": "Puma (brand)",
+    "industry": "sportswear",
+    "reputation": 7
+  },
+  {
+    "id": "corestore",
+    "fictional_name": "Corestore",
+    "real_name": "New Balance",
+    "wiki_title": "New Balance",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "magnum-sport",
+    "fictional_name": "Magnum Sport",
+    "real_name": "Under Armour",
+    "wiki_title": "Under Armour",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "meridian-sport",
+    "fictional_name": "Meridian Sport",
+    "real_name": "Umbro",
+    "wiki_title": "Umbro",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "north-balance",
+    "fictional_name": "North Balance",
+    "real_name": "Kappa",
+    "wiki_title": "Kappa (brand)",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "ridgewear",
+    "fictional_name": "Ridgewear",
+    "real_name": "Macron",
+    "wiki_title": "Macron (sportswear)",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "ultra-armor",
+    "fictional_name": "Ultra Armor",
+    "real_name": "Hummel",
+    "wiki_title": "Hummel International",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "upland-sport",
+    "fictional_name": "Upland Sport",
+    "real_name": "Mizuno",
+    "wiki_title": "Mizuno",
+    "industry": "sportswear",
+    "reputation": 6
+  },
+  {
+    "id": "dynamo-sport",
+    "fictional_name": "Dynamo Sport",
+    "real_name": "Castore",
+    "wiki_title": "Castore",
+    "industry": "sportswear",
+    "reputation": 5
+  },
+  {
+    "id": "escala-sport",
+    "fictional_name": "Escala Sport",
+    "real_name": "Joma",
+    "wiki_title": "Joma",
+    "industry": "sportswear",
+    "reputation": 5
+  },
+  {
+    "id": "harbor-kit",
+    "fictional_name": "Harbor Kit",
+    "real_name": "Lotto",
+    "wiki_title": "Lotto Sport Italia",
+    "industry": "sportswear",
+    "reputation": 5
+  },
+  {
+    "id": "javelin-sport",
+    "fictional_name": "Javelin Sport",
+    "real_name": "Diadora",
+    "wiki_title": "Diadora",
+    "industry": "sportswear",
+    "reputation": 5
+  },
+  {
+    "id": "kestrel-sport",
+    "fictional_name": "Kestrel Sport",
+    "real_name": "Erreà",
+    "wiki_title": "Erreà",
+    "industry": "sportswear",
+    "reputation": 5
+  },
+  {
+    "id": "keyline-sport",
+    "fictional_name": "Keyline Sport",
+    "real_name": "Le Coq Sportif",
+    "wiki_title": "Le Coq Sportif",
+    "industry": "sportswear",
+    "reputation": 4
+  },
+  {
+    "id": "lira-sport",
+    "fictional_name": "Lira Sport",
+    "real_name": "Jako",
+    "wiki_title": "Jako",
+    "industry": "sportswear",
+    "reputation": 4
+  },
+  {
+    "id": "vertex-sport",
+    "fictional_name": "Vertex Sport",
+    "real_name": "Kelme",
+    "wiki_title": "Kelme (company)",
+    "industry": "sportswear",
+    "reputation": 4
+  },
+  {
+    "id": "strip-works",
+    "fictional_name": "Strip Works",
+    "real_name": "Penalty",
+    "wiki_title": "Penalty (brand)",
+    "industry": "sportswear",
+    "reputation": 2
+  },
+  {
+    "id": "pitch-kit",
+    "fictional_name": "Pitch Kit",
+    "real_name": "Topper",
+    "wiki_title": "Topper (sports)",
+    "industry": "sportswear",
+    "reputation": 1
+  },
+  {
+    "id": "arbor-systems",
+    "fictional_name": "Arbor Systems",
+    "real_name": "Apple",
+    "wiki_title": "Apple Inc.",
+    "industry": "technology",
+    "reputation": 9
+  },
+  {
+    "id": "atlas-cloud",
+    "fictional_name": "Atlas Cloud",
+    "real_name": "Google",
+    "wiki_title": "Google",
+    "industry": "technology",
+    "reputation": 9
+  },
+  {
+    "id": "grove-systems",
+    "fictional_name": "Grove Systems",
+    "real_name": "Microsoft",
+    "wiki_title": "Microsoft",
+    "industry": "technology",
+    "reputation": 9
+  },
+  {
+    "id": "mesa-soft",
+    "fictional_name": "Mesa Soft",
+    "real_name": "Samsung",
+    "wiki_title": "Samsung",
+    "industry": "technology",
+    "reputation": 9
+  },
+  {
+    "id": "summit-devices",
+    "fictional_name": "Summit Devices",
+    "real_name": "Sony",
+    "wiki_title": "Sony",
+    "industry": "technology",
+    "reputation": 9
+  },
+  {
+    "id": "orbit-soft",
+    "fictional_name": "Orbit Soft",
+    "real_name": "Spotify",
+    "wiki_title": "Spotify",
+    "industry": "technology",
+    "reputation": 8
+  },
+  {
+    "id": "soundwave-audio",
+    "fictional_name": "Soundwave Audio",
+    "real_name": "HP",
+    "wiki_title": "HP Inc.",
+    "industry": "technology",
+    "reputation": 8
+  },
+  {
+    "id": "influx-semiconductors",
+    "fictional_name": "Influx Semiconductors",
+    "real_name": "Oracle",
+    "wiki_title": "Oracle Corporation",
+    "industry": "technology",
+    "reputation": 7
+  },
+  {
+    "id": "rapid-market",
+    "fictional_name": "Rapid Market",
+    "real_name": "Intel",
+    "wiki_title": "Intel",
+    "industry": "technology",
+    "reputation": 7
+  },
+  {
+    "id": "stormchip",
+    "fictional_name": "Stormchip",
+    "real_name": "Qualcomm",
+    "wiki_title": "Qualcomm",
+    "industry": "technology",
+    "reputation": 7
+  },
+  {
+    "id": "dynex-technology",
+    "fictional_name": "Dynex Technology",
+    "real_name": "Cisco",
+    "wiki_title": "Cisco",
+    "industry": "technology",
+    "reputation": 6
+  },
+  {
+    "id": "helix-machines",
+    "fictional_name": "Helix Machines",
+    "real_name": "SAP",
+    "wiki_title": "SAP",
+    "industry": "technology",
+    "reputation": 6
+  },
+  {
+    "id": "keysoft-interactive",
+    "fictional_name": "Keysoft Interactive",
+    "real_name": "Lenovo",
+    "wiki_title": "Lenovo",
+    "industry": "technology",
+    "reputation": 6
+  },
+  {
+    "id": "levante-tech",
+    "fictional_name": "Levante Tech",
+    "real_name": "Dell",
+    "wiki_title": "Dell",
+    "industry": "technology",
+    "reputation": 6
+  },
+  {
+    "id": "televiewer",
+    "fictional_name": "TeleViewer",
+    "real_name": "PlayStation",
+    "wiki_title": "PlayStation",
+    "industry": "technology",
+    "reputation": 6
+  },
+  {
+    "id": "vista-mobile",
+    "fictional_name": "Vista Mobile",
+    "real_name": "EA Sports",
+    "wiki_title": "EA Sports",
+    "industry": "technology",
+    "reputation": 6
+  },
+  {
+    "id": "pixel-forge",
+    "fictional_name": "Pixel Forge",
+    "real_name": "Konami",
+    "wiki_title": "Konami",
+    "industry": "technology",
+    "reputation": 5
+  },
+  {
+    "id": "circuit-grove",
+    "fictional_name": "Circuit Grove",
+    "real_name": "Deutsche Telekom",
+    "wiki_title": "Deutsche Telekom",
+    "industry": "technology",
+    "reputation": 4
+  },
+  {
+    "id": "byte-nest",
+    "fictional_name": "Byte Nest",
+    "real_name": "Vodafone",
+    "wiki_title": "Vodafone",
+    "industry": "technology",
+    "reputation": 3
+  },
+  {
+    "id": "signal-shed",
+    "fictional_name": "Signal Shed",
+    "real_name": "Claro",
+    "wiki_title": "Claro (company)",
+    "industry": "technology",
+    "reputation": 2
+  },
+  {
+    "id": "modem-hut",
+    "fictional_name": "Modem Hut",
+    "real_name": "Vivo",
+    "wiki_title": "Vivo (telecommunications company)",
+    "industry": "technology",
+    "reputation": 1
+  }
+]

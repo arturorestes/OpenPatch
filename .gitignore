@@ -1,0 +1,24 @@
+# Binários grandes e banco compilado (publicar .fsim apenas na aba Releases)
+*.fsim
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Imagens, caches temporários e datasets externos pesados
+assets/
+data/ext/
+data/base.db
+data/tmp_*/
+data/all_players.json
+data/*_unmatched_*.json
+data/wd_club_cache.json
+data/*face_targets*.json
+data/audit_*.json
+data/unrenamed_*.json
+out/
+
+# Dependências e arquivos de sistema
+node_modules/
+.DS_Store
+Thumbs.db

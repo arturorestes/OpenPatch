@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "paolo-es",
+    "club_id": "roma-celeste-it",
+    "fictional_name": "Paolo",
+    "real_name": "Alfonso Pedraza",
+    "birth_date": "1996-04-09",
+    "source": "wiki_squad:en:Q19871936"
+  },
+  {
+    "id": "uriel-strey-ar",
+    "club_id": "lobos-mendocinos-ar",
+    "fictional_name": "Uriel Strey",
+    "real_name": "Ulises Sánchez",
+    "birth_date": "1998-06-26",
+    "source": "wiki_squad:en:Q107585805"
+  },
+  {
+    "id": "zach-guadalupe-us",
+    "club_id": "south-london-eagles-uk",
+    "fictional_name": "Zach Guadalupe",
+    "real_name": "Zavier Gozo",
+    "birth_date": "2007-03-22",
+    "source": "wiki_squad:en:Q123090257"
+  },
+  {
+    "id": "marcelo-lerman-ar",
+    "club_id": "gloria-de-alta-cordoba-ar",
+    "fictional_name": "Marcelo Lerman",
+    "real_name": "Marcos Ignacio Ledesma",
+    "birth_date": "1996-09-15",
+    "source": "wiki_squad:en:Q22675366"
+  },
+  {
+    "id": "paulo-galeguinho-br",
+    "club_id": "porto-alegre-tricolor-br",
+    "fictional_name": "Paulo Galeguinho",
+    "real_name": "Pedro Gabriel",
+    "birth_date": "2007-06-06",
+    "source": "wiki_squad:en:Q139255427"
+  },
+  {
+    "id": "brian-mastrolia-ar",
+    "club_id": "vicente-lopez-marron-ar",
+    "fictional_name": "Brian Mastrolía",
+    "real_name": "Bautista Merlini",
+    "birth_date": "1995-07-04",
+    "source": "wiki_squad:en:Q23901138"
+  },
+  {
+    "id": "lorenzo-fores-es",
+    "club_id": "venezia-lagunare-it",
+    "fictional_name": "Lorenzo Forés",
+    "real_name": "Lamine Dabo",
+    "birth_date": "2004-01-30",
+    "source": "wiki_squad:en:Q124666675"
+  },
+  {
+    "id": "denzel-de-la-corozo-ec",
+    "club_id": "funchal-alvinegro-pt",
+    "fictional_name": "Denzel de la Corozo",
+    "real_name": "Daniel de la Cruz",
+    "birth_date": "2004-03-06",
+    "source": "wiki_squad:en:Q118958496"
+  },
+  {
+    "id": "olano-es",
+    "club_id": "pamplona-rojillos-es",
+    "fictional_name": "Olano",
+    "real_name": "Asier Osambela",
+    "birth_date": "2004-10-30",
+    "source": "wiki_squad:en:Q122417337"
+  },
+  {
+    "id": "federico-pollacchi-ar",
+    "club_id": "la-paternal-juniors-ar",
+    "fictional_name": "Federico Pollacchi",
+    "real_name": "Franco Paredes",
+    "birth_date": "1999-03-18",
+    "source": "wiki_squad:en:Q98564314"
+  },
+  {
+    "id": "junior-manuel-py",
+    "club_id": "verde-de-junin-ar",
+    "fictional_name": "Junior Manuel",
+    "real_name": "Junior Marabel",
+    "birth_date": "1998-03-26",
+    "source": "wiki_squad:en:Q113414411"
+  },
+  {
+    "id": "jillian-mastrolia-cr",
+    "club_id": "strasbourg-alsacienne-fr",
+    "fictional_name": "Jaylon Tellería",
+    "real_name": "Jeyland Mitchell",
+    "birth_date": "2004-09-29",
+    "source": "wiki_squad:en:Q124466970"
+  },
+  {
+    "id": "vitalie-gebuhr-de",
+    "club_id": "leipzig-red-oxen-de",
+    "fictional_name": "Vitalie Gebuhr",
+    "real_name": "Viggo Gebel",
+    "birth_date": "2007-11-22",
+    "source": "wiki_squad:en:Q129259791"
+  },
+  {
+    "id": "felype-souza-br",
+    "club_id": "uniao-araraquara-br",
+    "fictional_name": "Felype Souza",
+    "real_name": "Fábio Soares",
+    "birth_date": "2004-12-03",
+    "source": "wiki_squad:en:Q126914125"
+  },
+  {
+    "id": "marcio-glavinovich-ar",
+    "club_id": "deportivo-mendoza-ar",
+    "fictional_name": "Marcio Glavinovich",
+    "real_name": "David Maximiliano González",
+    "birth_date": "2004-05-04",
+    "source": "wiki_squad:en:Q109286044"
+  },
+  {
+    "id": "amadero-zoravio-cr",
+    "club_id": "viseu-academico-pt",
+    "fictional_name": "Keylor Quesada-Thorn",
+    "real_name": "Álvaro Zamora",
+    "birth_date": "2002-03-09",
+    "source": "wiki_squad:en:Q114031549"
+  },
+  {
+    "id": "tobias-pedroso-ar",
+    "club_id": "diablos-de-avellaneda-ar",
+    "fictional_name": "Tobías Pedroso",
+    "real_name": "Tomás Parmo",
+    "birth_date": "2008-01-08",
+    "source": "wiki_squad:en:Q124977465"
+  },
+  {
+    "id": "soriano-es",
+    "club_id": "lisboa-gansos-pt",
+    "fictional_name": "Soriano",
+    "real_name": "Selvi Clua",
+    "birth_date": "2005-01-29",
+    "source": "wiki_squad:en:Q121767992"
+  },
+  {
+    "id": "arturo-marras-it",
+    "club_id": "lobos-mendocinos-ar",
+    "fictional_name": "Arturo Marras",
+    "real_name": "Agustín Módica",
+    "birth_date": "2003-01-12",
+    "source": "wiki_squad:en:Q125962318"
+  },
+  {
+    "id": "pascal-dixon-ca",
+    "club_id": "brighton-seagulls-uk",
+    "fictional_name": "Pascal Dixon",
+    "real_name": "Promise David",
+    "birth_date": "2001-07-03",
+    "source": "wiki_squad:en:Q112988067"
+  },
+  {
+    "id": "casas-escudero-es",
+    "club_id": "madrid-blancos-es",
+    "fictional_name": "Fermín Calvo",
+    "real_name": "Carlos Espí",
+    "birth_date": "2005-07-24",
+    "source": "wiki_squad:en:Q124636010"
+  },
+  {
+    "id": "nicholas-flores-uy",
+    "club_id": "curitiba-verde-clube-br",
+    "fictional_name": "Nicholas Flores",
+    "real_name": "Nicolás Fonseca",
+    "birth_date": "1998-10-19",
+    "source": "wiki_squad:en:Q111536451"
+  },
+  {
+    "id": "nyamekye-fa-mann-de",
+    "club_id": "saarland-black-whites-de",
+    "fictional_name": "Nyamekye Faßmann",
+    "real_name": "Noel Futkeu",
+    "birth_date": "2002-12-06",
+    "source": "wiki_squad:en:Q124757622"
+  },
+  {
+    "id": "fabian-cistana-it",
+    "club_id": "firenze-viola-it",
+    "fictional_name": "Fabian Cistana",
+    "real_name": "Federico Croci",
+    "birth_date": "2010-07-01",
+    "source": "wiki_squad:en:Q140065551"
+  },
+  {
+    "id": "godoy-es",
+    "club_id": "barcelona-periquitos-es",
+    "fictional_name": "Godoy",
+    "real_name": "Andoni Gorosabel",
+    "birth_date": "1996-08-04",
+    "source": "wiki_squad:en:Q40958022"
+  },
+  {
+    "id": "oualid-saddiki-ma",
+    "club_id": "lille-dogues-fr",
+    "fictional_name": "Oualid Saddiki",
+    "real_name": "Osama Sahraoui",
+    "birth_date": "2001-06-11",
+    "source": "wiki_squad:en:Q96679651"
+  },
+  {
+    "id": "nolhan-arnold-mambo-cd",
+    "club_id": "lille-dogues-fr",
+    "fictional_name": "Nolhan'Arnold Mambo",
+    "real_name": "Ngal'ayel Mukau",
+    "birth_date": "2004-11-03",
+    "source": "wiki_squad:en:Q116151074"
+  },
+  {
+    "id": "anas-sabiri-ma",
+    "club_id": "monaco-diagonale-fr",
+    "fictional_name": "Anas Sabiri",
+    "real_name": "Anis Soubeir",
+    "birth_date": "2007-05-30",
+    "source": "wiki_squad:en:Q141441283"
+  },
+  {
+    "id": "reda-benahmed-dz",
+    "club_id": "torino-granata-it",
+    "fictional_name": "Reda Benahmed",
+    "real_name": "Rafik Belghali",
+    "birth_date": "2002-06-07",
+    "source": "wiki_squad:en:Q106030853"
+  },
+  {
+    "id": "german-valera-es",
+    "club_id": "barcelona-blaugrana-es",
+    "fictional_name": "Germán Valera",
+    "real_name": "Guillem Víctor",
+    "birth_date": "2007-05-03",
+    "source": "wiki_squad:en:Q141496719"
+  },
+  {
+    "id": "thiago-apa-ar",
+    "club_id": "la-boca-azul-y-oro-ar",
+    "fictional_name": "Thiago Apa",
+    "real_name": "Tomás Aranda",
+    "birth_date": "2007-05-09",
+    "source": "wiki_squad:en:Q138091687"
+  },
+  {
+    "id": "angel-cordoba-es",
+    "club_id": "barcelona-blaugrana-es",
+    "fictional_name": "Ángel Córdoba",
+    "real_name": "Alex Campos",
+    "birth_date": "2008-02-02",
+    "source": "wiki_squad:en:Q141496740"
+  },
+  {
+    "id": "marvyn-ferrah-ouzenadji-fr",
+    "club_id": "monza-brianzola-it",
+    "fictional_name": "Marvyn Ferrah Ouzenadji",
+    "real_name": "Manga Foe-Ondoa",
+    "birth_date": "2005-12-12",
+    "source": "wiki_squad:en:Q135440599"
+  },
+  {
+    "id": "max-marconi-it",
+    "club_id": "monza-brianzola-it",
+    "fictional_name": "Max Marconi",
+    "real_name": "Mathis Mout",
+    "birth_date": "2007-08-06",
+    "source": "wiki_squad:en:Q141158470"
+  },
+  {
+    "id": "junior-tanoh-boli-ci",
+    "club_id": "wearside-black-cats-uk",
+    "fictional_name": "Junior Tanoh Boli",
+    "real_name": "Jocelin Ta Bi",
+    "birth_date": "2005-02-09",
+    "source": "wiki_squad:en:Q137796970"
+  },
+  {
+    "id": "rubens-arro-ar",
+    "club_id": "azules-de-mendoza-ar",
+    "fictional_name": "Rubens Arro",
+    "real_name": "Rodrigo Atencio",
+    "birth_date": "2002-06-30",
+    "source": "wiki_squad:en:Q125287834"
+  },
+  {
+    "id": "subaru-nozawa-jp",
+    "club_id": "le-havre-ciel-marine-fr",
+    "fictional_name": "Subaru Nozawa",
+    "real_name": "Sota Nakamura",
+    "birth_date": "2002-10-15",
+    "source": "wiki_squad:en:Q130491681"
+  },
+  {
+    "id": "cuzoade-iwotu-bf",
+    "club_id": "freiburg-breisgau-reds-de",
+    "fictional_name": "Cuzoade Iwotu",
+    "real_name": "Cyriaque Irié",
+    "birth_date": "2005-06-20",
+    "source": "wiki_squad:en:Q133808438"
+  },
+  {
+    "id": "dan-axel-oggad-fr",
+    "club_id": "le-havre-ciel-marine-fr",
+    "fictional_name": "Dan-Axel Oggad",
+    "real_name": "Djibril Ouziad",
+    "birth_date": "2009-04-27",
+    "source": "wiki_squad:en:Q141254934"
+  },
+  {
+    "id": "leny-besio-ch",
+    "club_id": "globo-de-parque-patricios-ar",
+    "fictional_name": "Leny Besio",
+    "real_name": "Lucas Blondel",
+    "birth_date": "1996-09-14",
+    "source": "wiki_squad:en:Q28341354"
+  },
+  {
+    "id": "antony-sampirisi-it",
+    "club_id": "cagliari-isolana-it",
+    "fictional_name": "Antony Sampirisi",
+    "real_name": "Alessandro Sugamele",
+    "birth_date": "2007-02-22",
+    "source": "wiki_squad:en:Q141444486"
+  },
+  {
+    "id": "lucio-pache-ar",
+    "club_id": "millonarios-de-nunez-ar",
+    "fictional_name": "Lucio Pache",
+    "real_name": "Lautaro Pereyra",
+    "birth_date": "2008-03-28",
+    "source": "wiki_squad:en:Q139899759"
+  },
+  {
+    "id": "ian-mammana-ar",
+    "club_id": "diablos-de-avellaneda-ar",
+    "fictional_name": "Ian Mammana",
+    "real_name": "Imanol Machuca",
+    "birth_date": "2000-01-15",
+    "source": "wiki_squad:en:Q101016626"
+  },
+  {
+    "id": "lautaro-fragapane-ar",
+    "club_id": "la-boca-azul-y-oro-ar",
+    "fictional_name": "Lautaro Fragapane",
+    "real_name": "Leonel Flores",
+    "birth_date": "2007-02-06",
+    "source": "wiki_squad:en:Q140799546"
+  },
+  {
+    "id": "prince-mangane-sn",
+    "club_id": "cagliari-isolana-it",
+    "fictional_name": "Prince Mangane",
+    "real_name": "Paul Mendy",
+    "birth_date": "2007-01-13",
+    "source": "wiki_squad:en:Q139254453"
+  },
+  {
+    "id": "apidefisu-jobose-gm",
+    "club_id": "lisboa-gansos-pt",
+    "fictional_name": "Apidefisu Jobose",
+    "real_name": "Alassana Jatta",
+    "birth_date": "1999-01-12",
+    "source": "wiki_squad:en:Q65262790"
+  },
+  {
+    "id": "emilio-navarro-ar",
+    "club_id": "ferroviario-santiagueno-ar",
+    "fictional_name": "Emilio Navarro",
+    "real_name": "Ezequiel Naya",
+    "birth_date": "2001-08-04",
+    "source": "wiki_squad:en:Q124378292"
+  },
+  {
+    "id": "youyou-talbi-dz",
+    "club_id": "lens-sang-et-or-fr",
+    "fictional_name": "Youyou Talbi",
+    "real_name": "Yacine Titraoui",
+    "birth_date": "2003-07-26",
+    "source": "wiki_squad:en:Q109986890"
+  },
+  {
+    "id": "roman-sejk-cz",
+    "club_id": "vila-do-conde-verde-pt",
+    "fictional_name": "Roman Sejk",
+    "real_name": "Radek Šiler",
+    "birth_date": "2004-09-10",
+    "source": "wiki_squad:en:Q137271826"
+  },
+  {
+    "id": "marcus-pena-dk",
+    "club_id": "frankfurt-eagles-de",
+    "fictional_name": "Marcus Peña",
+    "real_name": "Malik Pimpong",
+    "birth_date": "2008-01-01",
+    "source": "wiki_squad:en:Q140435636"
+  },
+  {
+    "id": "herzog-narvaez-es",
+    "club_id": "vitoria-babazorros-es",
+    "fictional_name": "San Lobete",
+    "real_name": "Hugo Novoa",
+    "birth_date": "2003-01-24",
+    "source": "wiki_squad:en:Q99430844"
+  },
+  {
+    "id": "kevin-gunjo-ao",
+    "club_id": "lecce-salentina-it",
+    "fictional_name": "Kevin Gunjo",
+    "real_name": "Kialonda Gaspar",
+    "birth_date": "1997-09-27",
+    "source": "wiki_squad:en:Q109116256"
+  },
+  {
+    "id": "tristan-es",
+    "club_id": "le-mans-sarthe-fr",
+    "fictional_name": "Tristán",
+    "real_name": "Raúl Torrente",
+    "birth_date": "2001-09-11",
+    "source": "wiki_squad:en:Q109353071"
+  },
+  {
+    "id": "emilio-herrera-ar",
+    "club_id": "decanos-de-tucuman-ar",
+    "fictional_name": "Emilio Herrera",
+    "real_name": "Ezequiel Ham",
+    "birth_date": "1994-03-10",
+    "source": "wiki_squad:en:Q20014965"
+  },
+  {
+    "id": "lautaro-batista-ar",
+    "club_id": "azules-de-mendoza-ar",
+    "fictional_name": "Lautaro Batista",
+    "real_name": "Leonel Bucca",
+    "birth_date": "1999-03-20",
+    "source": "wiki_squad:en:Q101078672"
+  },
+  {
+    "id": "favio-gazzaniga-ar",
+    "club_id": "cuervos-de-boedo-ar",
+    "fictional_name": "Favio Gazzaniga",
+    "real_name": "Facundo Gulli",
+    "birth_date": "2005-09-25",
+    "source": "wiki_squad:en:Q136181195"
+  },
+  {
+    "id": "muziwo-okakuola-bf",
+    "club_id": "lyon-gones-fr",
+    "fictional_name": "Muziwo Okakuola",
+    "real_name": "Mohamed Ouédraogo",
+    "birth_date": "2003-01-02",
+    "source": "wiki_squad:en:Q124478403"
+  },
+  {
+    "id": "baba-sarre-ndong-sn",
+    "club_id": "munich-bavarian-reds-de",
+    "fictional_name": "Baba Sarre Ndong",
+    "real_name": "Bara Sapoko Ndiaye",
+    "birth_date": "2007-12-31",
+    "source": "wiki_squad:en:Q137733792"
+  },
+  {
+    "id": "cemete-laizifeda-tn",
+    "club_id": "funchal-alvinegro-pt",
+    "fictional_name": "Cemete Laizifeda",
+    "real_name": "Chiheb Labidi",
+    "birth_date": "2001-06-01",
+    "source": "wiki_squad:en:Q105964197"
+  },
+  {
+    "id": "armando-morales-py",
+    "club_id": "obreros-de-cordoba-ar",
+    "fictional_name": "Armando Morales",
+    "real_name": "Alexandro Maidana",
+    "birth_date": "2005-07-26",
+    "source": "wiki_squad:en:Q136375048"
+  },
+  {
+    "id": "baro-es",
+    "club_id": "malaga-boquerones-es",
+    "fictional_name": "Baró",
+    "real_name": "Juan Berrocal",
+    "birth_date": "1999-02-05",
+    "source": "wiki_squad:en:Q39189395"
+  },
+  {
+    "id": "jorginho-laryea-zm",
+    "club_id": "cagliari-isolana-it",
+    "fictional_name": "Jorginho Laryea",
+    "real_name": "Joseph Liteta",
+    "birth_date": "2006-02-22",
+    "source": "wiki_squad:en:Q136654968"
+  },
+  {
+    "id": "tomas-guga-pt",
+    "club_id": "lecce-salentina-it",
+    "fictional_name": "Tomás Guga",
+    "real_name": "Tiago Gabriel",
+    "birth_date": "2004-12-26",
+    "source": "wiki_squad:en:Q130453642"
+  },
+  {
+    "id": "moha-calatrava-es",
+    "club_id": "madrid-colchoneros-es",
+    "fictional_name": "Moha Calatrava",
+    "real_name": "Miguel Cubo",
+    "birth_date": "2008-02-08",
+    "source": "wiki_squad:en:Q139666569"
+  },
+  {
+    "id": "kajetan-pruszkowski-pl",
+    "club_id": "mainz-carnival-reds-de",
+    "fictional_name": "Kajetan Pruszkowski",
+    "real_name": "Kacper Potulski",
+    "birth_date": "2007-10-19",
+    "source": "wiki_squad:en:Q137111456"
+  },
+  {
+    "id": "jonathan-obrador-corredera-es",
+    "club_id": "strasbourg-alsacienne-fr",
+    "fictional_name": "Jonathan Obrador Corredera",
+    "real_name": "Jacobo Ortega",
+    "birth_date": "2006-05-29",
+    "source": "wiki_squad:en:Q135654220"
+  },
+  {
+    "id": "magueye-kasse-ceesay-sn",
+    "club_id": "birmingham-villans-uk",
+    "fictional_name": "Magueye Kasse Ceesay",
+    "real_name": "Modou Kéba Cissé",
+    "birth_date": "2005-08-04",
+    "source": "wiki_squad:en:Q132719377"
+  },
+  {
+    "id": "isnaba-mendes-djoco-gw",
+    "club_id": "gladbach-foals-de",
+    "fictional_name": "Isnaba Mendes Djoco",
+    "real_name": "Iaia Manco Danfa",
+    "birth_date": "2007-04-06",
+    "source": "wiki_squad:en:Q141321235"
+  },
+  {
+    "id": "mark-jorgensen-dk",
+    "club_id": "funchal-alvinegro-pt",
+    "fictional_name": "Mark Jørgensen",
+    "real_name": "Markus Jensen",
+    "birth_date": "2005-07-15",
+    "source": "wiki_squad:en:Q118849065"
+  },
+  {
+    "id": "anilton-obongo-fr",
+    "club_id": "troyes-aubois-fr",
+    "fictional_name": "Anilton Obongo",
+    "real_name": "Anis Ouzenadji",
+    "birth_date": "2006-11-04",
+    "source": "wiki_squad:en:Q139821120"
+  },
+  {
+    "id": "favio-hauche-ar",
+    "club_id": "la-boca-azul-y-oro-ar",
+    "fictional_name": "Favio Hauche",
+    "real_name": "Facundo Herrera",
+    "birth_date": "2006-07-11",
+    "source": "wiki_squad:en:Q141144405"
+  },
+  {
+    "id": "gleiciano-miranda-br",
+    "club_id": "vila-do-conde-verde-pt",
+    "fictional_name": "Gleiciano Miranda",
+    "real_name": "Gustavo Mancha",
+    "birth_date": "2004-07-25",
+    "source": "wiki_squad:en:Q133890399"
+  },
+  {
+    "id": "ethan-schewe-us",
+    "club_id": "lecce-salentina-it",
+    "fictional_name": "Ethan Schewe",
+    "real_name": "Elijah Scott",
+    "birth_date": "2006-02-03",
+    "source": "wiki_squad:en:Q128430948"
+  },
+  {
+    "id": "peter-cadeau-fr",
+    "club_id": "monaco-diagonale-fr",
+    "fictional_name": "Peter Cadeau",
+    "real_name": "Pape Cabral",
+    "birth_date": "2007-01-20",
+    "source": "wiki_squad:en:Q136387531"
+  },
+  {
+    "id": "dino-alecxander-br",
+    "club_id": "curitiba-verde-clube-br",
+    "fictional_name": "Dino Alecxander",
+    "real_name": "David Alves",
+    "birth_date": "2008-02-04",
+    "source": "wiki_squad:en:Q139846197"
+  },
+  {
+    "id": "sabri-kabongolo-fr",
+    "club_id": "lyon-gones-fr",
+    "fictional_name": "Sabri Kabongolo",
+    "real_name": "Steeve Kango",
+    "birth_date": "2006-12-09",
+    "source": "wiki_squad:en:Q138653383"
+  },
+  {
+    "id": "chema-mada-es",
+    "club_id": "villarreal-yellow-submarine-es",
+    "fictional_name": "Chema Mada",
+    "real_name": "Carlos Maciá",
+    "birth_date": "2008-09-01",
+    "source": "wiki_squad:en:Q137690915"
+  },
+  {
+    "id": "ismael-orzan-ar",
+    "club_id": "canallas-de-arroyito-ar",
+    "fictional_name": "Ismael Orzán",
+    "real_name": "Ignacio Ovando",
+    "birth_date": "2007-06-29",
+    "source": "wiki_squad:en:Q136739694"
+  },
+  {
+    "id": "xanubo-junior-madenot-fr",
+    "club_id": "nice-aiglons-fr",
+    "fictional_name": "Xanubo Junior Madenot",
+    "real_name": "Xavier Mandza",
+    "birth_date": "2009-04-06",
+    "source": "wiki_squad:en:Q141321312"
+  },
+  {
+    "id": "wofo-xiwatu-cn",
+    "club_id": "auxerre-bourgogne-fr",
+    "fictional_name": "Wofo Xiwatu",
+    "real_name": "Wei Xiangxin",
+    "birth_date": "2008-03-05",
+    "source": "wiki_squad:en:Q134087014"
+  },
+  {
+    "id": "isaak-tati-fr",
+    "club_id": "monaco-diagonale-fr",
+    "fictional_name": "Isaak Tati",
+    "real_name": "Ilane Touré",
+    "birth_date": "2006-08-04",
+    "source": "wiki_squad:en:Q139839188"
+  },
+  {
+    "id": "mikel-donald-guti-es",
+    "club_id": "moreira-conegos-pt",
+    "fictional_name": "Mikel Donald Guti",
+    "real_name": "Michael Dacosta",
+    "birth_date": "2005-03-05",
+    "source": "wiki_squad:en:Q116187040"
+  },
+  {
+    "id": "tomas-rumino-cl",
+    "club_id": "banfield-verde-ar",
+    "fictional_name": "Tomás Rumino",
+    "real_name": "Thomas Rodríguez",
+    "birth_date": "1996-04-05",
+    "source": "wiki_squad:en:Q29236203"
+  },
+  {
+    "id": "mladen-niehoff-de",
+    "club_id": "gladbach-foals-de",
+    "fictional_name": "Mladen Niehoff",
+    "real_name": "Mathieu Nguefack",
+    "birth_date": "2008-05-14",
+    "source": "wiki_squad:en:Q141321232"
+  },
+  {
+    "id": "ricky-ansah-de",
+    "club_id": "saarland-black-whites-de",
+    "fictional_name": "Ricky Ansah",
+    "real_name": "Raif Adam",
+    "birth_date": "2005-09-07",
+    "source": "wiki_squad:en:Q140559114"
+  },
+  {
+    "id": "jorge-gustavo-pt",
+    "club_id": "acores-vermelhos-pt",
+    "fictional_name": "Jorge Gustavo",
+    "real_name": "João Gonçalves",
+    "birth_date": "2005-02-26",
+    "source": "wiki_squad:en:Q120411358"
+  },
+  {
+    "id": "marcel-krohn-de",
+    "club_id": "dortmund-black-yellows-de",
+    "fictional_name": "Marcel Krohn",
+    "real_name": "Mussa Kaba",
+    "birth_date": "2008-11-17",
+    "source": "wiki_squad:en:Q137395975"
+  },
+  {
+    "id": "nouhou-kare-ml",
+    "club_id": "marseille-phoceenne-fr",
+    "fictional_name": "Nouhou Kare",
+    "real_name": "Nouhoum Kamissoko",
+    "birth_date": "2004-12-27",
+    "source": "wiki_squad:en:Q139749196"
+  },
+  {
+    "id": "moveley-garu-jm",
+    "club_id": "kopenick-irons-de",
+    "fictional_name": "Moveley Garu",
+    "real_name": "Mekhi Gray",
+    "birth_date": "2007-02-19",
+    "source": "wiki_squad:en:Q140855145"
+  },
+  {
+    "id": "dany-guede-ci",
+    "club_id": "vila-franca-ribatejo-pt",
+    "fictional_name": "Dany Guede",
+    "real_name": "Davy Gui",
+    "birth_date": "2006-06-15",
+    "source": "wiki_squad:en:Q135395438"
+  },
+  {
+    "id": "stefano-eseiza-ar",
+    "club_id": "fortin-de-liniers-ar",
+    "fictional_name": "Stéfano Eseiza",
+    "real_name": "Simón Escobar",
+    "birth_date": "2009-07-17",
+    "source": "wiki_squad:en:Q139674536"
+  },
+  {
+    "id": "todd-nketiah-uk",
+    "club_id": "strasbourg-alsacienne-fr",
+    "fictional_name": "Todd Nketiah",
+    "real_name": "Tyrese Noubissie",
+    "birth_date": "2009-05-13",
+    "source": "wiki_squad:en:Q130234291"
+  },
+  {
+    "id": "tony-stock-de",
+    "club_id": "augsburg-fuggerstadter-de",
+    "fictional_name": "Tony Stock",
+    "real_name": "Tim Schnitzer",
+    "birth_date": "2008-02-07",
+    "source": "wiki_squad:en:Q140550716"
+  },
+  {
+    "id": "vlada-stojkovic-rs",
+    "club_id": "famalicao-azul-pt",
+    "fictional_name": "Vlada Stojković",
+    "real_name": "Vojin Serafimović",
+    "birth_date": "2005-10-14",
+    "source": "wiki_squad:en:Q122664562"
+  },
+  {
+    "id": "genaro-ross-ar",
+    "club_id": "matador-de-victoria-ar",
+    "fictional_name": "Genaro Ross",
+    "real_name": "Gonzalo Requena",
+    "birth_date": "2003-03-04",
+    "source": "wiki_squad:en:Q126308707"
+  },
+  {
+    "id": "ely-guillen-ve",
+    "club_id": "popular-de-goiania-br",
+    "fictional_name": "Ely Guillén",
+    "real_name": "Esli García",
+    "birth_date": "2000-07-14",
+    "source": "wikidata_dob:Q76043329"
+  },
+  {
+    "id": "sasha-reinhart-ar",
+    "club_id": "lobos-mendocinos-ar",
+    "fictional_name": "Sasha Reinhart",
+    "real_name": "Santiago Rodriguez",
+    "birth_date": "1997-08-23",
+    "source": "wikidata_dob:Q23758872"
+  },
+  {
+    "id": "jonas-roberts-ar",
+    "club_id": "la-boca-azul-y-oro-ar",
+    "fictional_name": "Jonás Roberts",
+    "real_name": "Juan Edgardo Ramírez",
+    "birth_date": "1993-05-25",
+    "source": "wikidata_dob:Q3810829"
+  },
+  {
+    "id": "giorgio-christian-br",
+    "club_id": "tricolor-de-sao-joao-del-rei-br",
+    "fictional_name": "Giorgio Christian",
+    "real_name": "Gabriel Carioca",
+    "birth_date": "2006-05-05",
+    "source": "wikidata_dob:Q141321269"
+  },
+  {
+    "id": "jaime-espinola-py",
+    "club_id": "deportivo-mendoza-ar",
+    "fictional_name": "Jaime Espínola",
+    "real_name": "Juan Escobar",
+    "birth_date": "1995-07-03",
+    "source": "wikidata_dob:Q19519947"
+  },
+  {
+    "id": "ivo-hayner-br",
+    "club_id": "operario-goiania-br",
+    "fictional_name": "Ivo Hayner",
+    "real_name": "Igor Henrique",
+    "birth_date": "1991-12-20",
+    "source": "wikidata_dob:Q47485294"
+  },
+  {
+    "id": "luca-gambino-ar",
+    "club_id": "ferroviario-santiagueno-ar",
+    "fictional_name": "Luca Gambino",
+    "real_name": "Lucas González",
+    "birth_date": "2000-06-03",
+    "source": "wikidata_dob:Q93275357"
+  },
+  {
+    "id": "jonathan-lupi-ar",
+    "club_id": "halcones-de-varela-ar",
+    "fictional_name": "Jonathan Lupi",
+    "real_name": "Julián López",
+    "birth_date": "2000-01-08",
+    "source": "wikidata_dob:Q56377881"
+  },
+  {
+    "id": "jaja-back-br",
+    "club_id": "porto-alegre-colorado-br",
+    "fictional_name": "Jajá Back",
+    "real_name": "João Bezerra",
+    "birth_date": "2009-06-29",
+    "source": "wikidata_dob:Q141150372"
+  },
+  {
+    "id": "esley-paje-br",
+    "club_id": "associacao-limeira-br",
+    "fictional_name": "Esley Pajé",
+    "real_name": "Eduardo de Oliveira Porto Carvalho",
+    "birth_date": "2001-03-01",
+    "source": "wikidata_dob:Q105741475"
+  },
+  {
+    "id": "mustapha-lecoeuche-fr",
+    "club_id": "brest-armorique-fr",
+    "fictional_name": "Mustapha Lecoeuche",
+    "real_name": "Mathis Lainé",
+    "birth_date": "2007-03-30",
+    "source": "wikidata_dob:Q141169620"
+  },
+  {
+    "id": "deniz-saygi-tr",
+    "club_id": "bremen-river-greens-de",
+    "fictional_name": "Deniz Sayğı",
+    "real_name": "Darwin Soylu",
+    "birth_date": "2007-03-23",
+    "source": "wikidata_dob:Q140855158"
+  },
+  {
+    "id": "hugo-dominguez-meza-py",
+    "club_id": "halcones-de-varela-ar",
+    "fictional_name": "Hugo Domínguez Meza",
+    "real_name": "David Martínez",
+    "birth_date": "1998-01-21",
+    "source": "wikidata_dob:Q60735599"
+  },
+  {
+    "id": "jeffersson-cardona-co",
+    "club_id": "gloria-de-alta-cordoba-ar",
+    "fictional_name": "Jeffersson Cardona",
+    "real_name": "Jhon Emerson Córdoba",
+    "birth_date": "2000-07-15",
+    "source": "wikidata_dob:Q126949901"
+  },
+  {
+    "id": "terrance-rivera-fr",
+    "club_id": "le-havre-ciel-marine-fr",
+    "fictional_name": "Terrance Rivera",
+    "real_name": "Thomas Rousseau",
+    "birth_date": "2008-01-11",
+    "source": "wikidata_dob:Q140633138"
+  },
+  {
+    "id": "adrian-adehoumi-fr",
+    "club_id": "toulouse-violette-fr",
+    "fictional_name": "Adrian Adehoumi",
+    "real_name": "Aymen Amaaouch",
+    "birth_date": "2009-09-30",
+    "source": "wikidata_dob:Q141321316"
+  },
+  {
+    "id": "aurelio-ventura-pt",
+    "club_id": "moreira-conegos-pt",
+    "fictional_name": "Aurélio Ventura",
+    "real_name": "Afonso Vieira",
+    "birth_date": "2007-01-12",
+    "source": "wikidata_dob:Q141321302"
+  },
+  {
+    "id": "tomi-angileri-ar",
+    "club_id": "fortin-de-liniers-ar",
+    "fictional_name": "Tomi Angileri",
+    "real_name": "Thiago Aguirre",
+    "birth_date": "2009-02-14",
+    "source": "wikidata_dob:Q140852219"
+  },
+  {
+    "id": "jauregizar-sias-es",
+    "club_id": "arouca-serra-pt",
+    "fictional_name": "Ali Plano",
+    "real_name": "Javier Sánchez de Felipe",
+    "birth_date": "1997-03-14",
+    "source": "wikidata_dob:Q58756067"
+  },
+  {
+    "id": "alou-junior-wague-sn",
+    "club_id": "vila-do-conde-verde-pt",
+    "fictional_name": "Alou Junior Wague",
+    "real_name": "Antoine Wenck",
+    "birth_date": "2006-06-30",
+    "source": "wikidata_dob:Q141321274"
+  },
+  {
+    "id": "norlan-prevot-fr",
+    "club_id": "brest-armorique-fr",
+    "fictional_name": "Norlan Prévot",
+    "real_name": "Noe Poillion",
+    "birth_date": "2007-07-22",
+    "source": "wikidata_dob:Q140855616"
+  },
+  {
+    "id": "atule-doawi-tn",
+    "club_id": "marseille-phoceenne-fr",
+    "fictional_name": "Atule Doawi",
+    "real_name": "Anis Doubal",
+    "birth_date": "2006-10-29",
+    "source": "wikidata_dob:Q140472018"
+  },
+  {
+    "id": "khaled-benyoucef-dz",
+    "club_id": "rennes-rouge-noir-fr",
+    "fictional_name": "Khaled Benyoucef",
+    "real_name": "Kilian Belazzoug",
+    "birth_date": "2006-07-18",
+    "source": "wikidata_dob:Q136500038"
+  },
+  {
+    "id": "luka-heil-at",
+    "club_id": "augsburg-fuggerstadter-de",
+    "fictional_name": "Luka Heil",
+    "real_name": "Loris Husic",
+    "birth_date": "2008-01-17",
+    "source": "wikidata_dob:Q137190119"
+  },
+  {
+    "id": "ylan-teixeira-fr",
+    "club_id": "lille-dogues-fr",
+    "fictional_name": "Ylan Teixeira",
+    "real_name": "Yéli Traoré",
+    "birth_date": "2007-06-02",
+    "source": "wikidata_dob:Q142063329"
+  },
+  {
+    "id": "lars-horst-de",
+    "club_id": "bremen-river-greens-de",
+    "fictional_name": "Lars Horst",
+    "real_name": "Luca Hocker",
+    "birth_date": "2007-06-01",
+    "source": "wikidata_dob:Q140855160"
+  },
+  {
+    "id": "dino-mariano-br",
+    "club_id": "salvador-bahia-clube-br",
+    "fictional_name": "Dino Mariano",
+    "real_name": "David Martins",
+    "birth_date": "2007-09-15",
+    "source": "wikidata_dob:Q139022711"
+  },
+  {
+    "id": "favio-joannaz-ar",
+    "club_id": "la-paternal-juniors-ar",
+    "fictional_name": "Favio Joannaz",
+    "real_name": "Facundo Jainikoski",
+    "birth_date": "2008-03-15",
+    "source": "wikidata_dob:Q138638199"
+  },
+  {
+    "id": "zakariya-laloup-fr",
+    "club_id": "lille-dogues-fr",
+    "fictional_name": "Zakariya Laloup",
+    "real_name": "Zadig Lanssade",
+    "birth_date": "2008-03-03",
+    "source": "wikidata_dob:Q142063344"
+  },
+  {
+    "id": "thiago-luciani-ar",
+    "club_id": "barracas-ferroviario-ar",
+    "fictional_name": "Thiago Luciani",
+    "real_name": "Tomás Lavezzi",
+    "birth_date": "2005-05-10",
+    "source": "wikidata_dob:Q136198725"
+  },
+  {
+    "id": "ibou-bathily-sn",
+    "club_id": "lisboa-leoes-pt",
+    "fictional_name": "Ibou Bathily",
+    "real_name": "Ibrahima Ba",
+    "birth_date": "2005-05-26",
+    "source": "wikidata_dob:Q133891199"
+  },
+  {
+    "id": "frank-filipovic-de",
+    "club_id": "gladbach-foals-de",
+    "fictional_name": "Frank Filipović",
+    "real_name": "Fritz Fleck",
+    "birth_date": "2007-05-30",
+    "source": "wikidata_dob:Q141321234"
+  },
+  {
+    "id": "matthis-pomnitz-fr",
+    "club_id": "nice-aiglons-fr",
+    "fictional_name": "Matthis Pomnitz",
+    "real_name": "Martin Ponsot",
+    "birth_date": "2009-01-30",
+    "source": "wikidata_dob:Q141321309"
+  },
+  {
+    "id": "teles-ramalho-fonseca-pt",
+    "club_id": "barcelos-galos-pt",
+    "fictional_name": "Teles Ramalho Fonseca",
+    "real_name": "Tiago Ferreira",
+    "birth_date": "2009-01-12",
+    "source": "wikidata_dob:Q141321295"
+  },
+  {
+    "id": "yannick-zehnter-de",
+    "club_id": "kraichgau-blues-de",
+    "fictional_name": "Yannick Zehnter",
+    "real_name": "Yasin Zor",
+    "birth_date": "2005-10-25",
+    "source": "wikidata_dob:Q141496690"
+  },
+  {
+    "id": "jan-niklas-frisorger-de",
+    "club_id": "kopenick-irons-de",
+    "fictional_name": "Jan-Niklas Frisorger",
+    "real_name": "Julien Friedrich",
+    "birth_date": "2006-11-12",
+    "source": "wikidata_dob:Q140855149"
+  },
+  {
+    "id": "vote-paluvugi-me",
+    "club_id": "amadora-tricolor-pt",
+    "fictional_name": "Vote Paluvugi",
+    "real_name": "Vuk Pavicevic",
+    "birth_date": "2008-02-22",
+    "source": "wikidata_dob:Q141321285"
+  },
+  {
+    "id": "mehdi-jamali-fr",
+    "club_id": "cologne-billy-goats-de",
+    "fictional_name": "Mehdi Jamali",
+    "real_name": "Martin James",
+    "birth_date": "2008-02-14",
+    "source": "wikidata_dob:Q137369319"
+  },
+  {
+    "id": "jaime-jacquet-fernandez-py",
+    "club_id": "lobos-mendocinos-ar",
+    "fictional_name": "Jaime Jacquet Fernández",
+    "real_name": "Juan Franco Arrellaga",
+    "birth_date": "1992-02-10",
+    "source": "wikidata_dob:Q16584652"
+  },
+  {
+    "id": "mika-andrezinho-paulino-pt",
+    "club_id": "vila-do-conde-verde-pt",
+    "fictional_name": "Mika Andrezinho Paulino",
+    "real_name": "Miguel Patricio",
+    "birth_date": "2007-01-27",
+    "source": "wikidata_dob:Q141321277"
+  },
+  {
+    "id": "youssou-djigo-sn",
+    "club_id": "strasbourg-alsacienne-fr",
+    "fictional_name": "Youssou Djigo",
+    "real_name": "Yaya Diémé",
+    "birth_date": "2007-10-16",
+    "source": "wikidata_dob:Q123456808"
+  },
+  {
+    "id": "manuel-alvarino-ar",
+    "club_id": "fortin-de-liniers-ar",
+    "fictional_name": "Manuel Alvarino",
+    "real_name": "Matías Arias",
+    "birth_date": "2007-05-08",
+    "source": "wikidata_dob:Q136482250"
+  },
+  {
+    "id": "lino-ebnoutalib-de",
+    "club_id": "paderborn-nullsiebener-de",
+    "fictional_name": "Lino Ebnoutalib",
+    "real_name": "Lasse Eickel",
+    "birth_date": "2008-02-28",
+    "source": "wikidata_dob:Q140855119"
+  },
+  {
+    "id": "evann-voyer-fr",
+    "club_id": "amadora-tricolor-pt",
+    "fictional_name": "Evann Voyer",
+    "real_name": "Emerson Vanga",
+    "birth_date": "2006-02-11",
+    "source": "wikidata_dob:Q141321286"
+  },
+  {
+    "id": "yann-bousbaine-fr",
+    "club_id": "strasbourg-alsacienne-fr",
+    "fictional_name": "Yann Bousbaine",
+    "real_name": "Yoann Becker",
+    "birth_date": "2009-01-12",
+    "source": "wikidata_dob:Q140633375"
+  },
+  {
+    "id": "tino-promel-de",
+    "club_id": "kraichgau-blues-de",
+    "fictional_name": "Tino Prömel",
+    "real_name": "Tiago Poller",
+    "birth_date": "2007-02-27",
+    "source": "wikidata_dob:Q142081712"
+  },
+  {
+    "id": "janni-stojcevic-de",
+    "club_id": "gelsenkirchen-royal-blues-de",
+    "fictional_name": "Janni Stojcevic",
+    "real_name": "Johannes Siebeking",
+    "birth_date": "2006-03-02",
+    "source": "wikidata_dob:Q140855125"
+  },
+  {
+    "id": "brendan-wilzius-fr",
+    "club_id": "le-havre-ciel-marine-fr",
+    "fictional_name": "Brendan Wilzius",
+    "real_name": "Bocar Wade",
+    "birth_date": "2008-05-22",
+    "source": "wikidata_dob:Q142260289"
+  },
+  {
+    "id": "rubens-tapia-ar",
+    "club_id": "piratas-de-alberdi-ar",
+    "fictional_name": "Rubens Tapia",
+    "real_name": "Ramiro Tulián",
+    "birth_date": "2008-01-19",
+    "source": "wikidata_dob:Q139713769"
+  },
+  {
+    "id": "laurent-domingues-fr",
+    "club_id": "auxerre-bourgogne-fr",
+    "fictional_name": "Laurent Domingues",
+    "real_name": "Lamfia Dioubaté",
+    "birth_date": "2007-07-20",
+    "source": "wikidata_dob:Q140633733"
+  },
+  {
+    "id": "laureano-stagno-ar",
+    "club_id": "millonarios-de-nunez-ar",
+    "fictional_name": "Laureano Stagno",
+    "real_name": "Lucas Gabriel Silva",
+    "birth_date": "2007-02-26",
+    "source": "wikidata_dob:Q139899761"
+  },
+  {
+    "id": "favio-garnacho-ar",
+    "club_id": "millonarios-de-nunez-ar",
+    "fictional_name": "Favio Garnacho",
+    "real_name": "Facundo González",
+    "birth_date": "2006-04-03",
+    "source": "wikidata_dob:Q137978658"
+  },
+  {
+    "id": "idriss-kanoute-fr",
+    "club_id": "brest-armorique-fr",
+    "fictional_name": "Idriss Kanouté",
+    "real_name": "Ibrahim Yayiya Kanté",
+    "birth_date": "2007-03-18",
+    "source": "wikidata_dob:Q140632656"
+  },
+  {
+    "id": "favio-ghiggia-ar",
+    "club_id": "rojinegros-del-parque-rosario-ar",
+    "fictional_name": "Favio Ghiggia",
+    "real_name": "Facundo Guch",
+    "birth_date": "2007-01-20",
+    "source": "wikidata_dob:Q136409086"
+  },
+  {
+    "id": "justin-magnino-it",
+    "club_id": "bergamo-nerazzurra-it",
+    "fictional_name": "Justin Magnino",
+    "real_name": "Jacopo Mirra",
+    "birth_date": "2006-07-10",
+    "source": "wikidata_dob:Q141494388"
+  },
+  {
+    "id": "ridouan-nmecha-de",
+    "club_id": "mainz-carnival-reds-de",
+    "fictional_name": "Ridouan Nmecha",
+    "real_name": "Rael Nakuzola",
+    "birth_date": "2007-04-28",
+    "source": "wikidata_dob:Q141496736"
+  },
+  {
+    "id": "moussa-karamoko-ci",
+    "club_id": "lorient-merlus-fr",
+    "fictional_name": "Moussa Karamoko",
+    "real_name": "Mamadou Koné",
+    "birth_date": "2006-11-20",
+    "source": "wikidata_dob:Q140633136"
+  },
+  {
+    "id": "ted-wenig-de",
+    "club_id": "augsburg-fuggerstadter-de",
+    "fictional_name": "Ted Wenig",
+    "real_name": "Tom Wisbereit",
+    "birth_date": "2007-11-17",
+    "source": "wikidata_dob:Q140855090"
+  },
+  {
+    "id": "luka-forclaz-ar",
+    "club_id": "fortin-de-liniers-ar",
+    "fictional_name": "Luka Forclaz",
+    "real_name": "Luca Feler",
+    "birth_date": "2008-01-26",
+    "source": "wikidata_dob:Q141310013"
+  },
+  {
+    "id": "romain-mejri-fr",
+    "club_id": "troyes-aubois-fr",
+    "fictional_name": "Romain Mejri",
+    "real_name": "Roman Murcy",
+    "birth_date": "2006-02-23",
+    "source": "wikidata_dob:Q140598940"
+  },
+  {
+    "id": "marc-olivier-camara-fr",
+    "club_id": "auxerre-bourgogne-fr",
+    "fictional_name": "Marc-Olivier Camara",
+    "real_name": "Mamoudou Cissokho",
+    "birth_date": "2007-12-20",
+    "source": "wikidata_dob:Q140633147"
+  },
+  {
+    "id": "yoane-zadi-ci",
+    "club_id": "auxerre-bourgogne-fr",
+    "fictional_name": "Yoane Zadi",
+    "real_name": "Yvan Zaddy",
+    "birth_date": "2006-05-01",
+    "source": "wikidata_dob:Q140632921"
+  },
+  {
+    "id": "lars-voelcke-de",
+    "club_id": "gelsenkirchen-royal-blues-de",
+    "fictional_name": "Lars Voelcke",
+    "real_name": "Luca Vozar",
+    "birth_date": "2007-05-06",
+    "source": "wikidata_dob:Q140855128"
+  },
+  {
+    "id": "williams-negri-ar",
+    "club_id": "rojinegros-del-parque-rosario-ar",
+    "fictional_name": "Williams Negri",
+    "real_name": "Walter Núñez",
+    "birth_date": "2003-02-13",
+    "source": "wikidata_dob:Q112174730"
+  },
+  {
+    "id": "n-golo-dembele-fr",
+    "club_id": "troyes-aubois-fr",
+    "fictional_name": "N'Golo Dembélé",
+    "real_name": "Noah Donkor",
+    "birth_date": "2006-11-25",
+    "source": "wikidata_dob:Q140598941"
+  },
+  {
+    "id": "joey-bilecan-marino-de",
+    "club_id": "hamburg-red-shorts-de",
+    "fictional_name": "Joey Bilecan-Marino",
+    "real_name": "Jason Bissi Mouelle",
+    "birth_date": "2008-02-21",
+    "source": "wikidata_dob:Q141960094"
+  },
+  {
+    "id": "sergio-ghirardello-ar",
+    "club_id": "tatengues-de-santa-fe-ar",
+    "fictional_name": "Sergio Ghirardello",
+    "real_name": "Santiago Grella",
+    "birth_date": "2005-03-16",
+    "source": "wikidata_dob:Q136503456"
+  }
+]

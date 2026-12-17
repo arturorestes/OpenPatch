@@ -1,0 +1,2756 @@
+[
+  {
+    "id": "murillo-es",
+    "real_name": "Morales",
+    "ea_id": "216475",
+    "ca": 75.1183
+  },
+  {
+    "id": "el-habib-manga-diaite-sn",
+    "real_name": "El Diouf",
+    "ea_id": "274915",
+    "ca": 74.33333333333334
+  },
+  {
+    "id": "mattia-candelari-it",
+    "real_name": "Matteo Cancellieri",
+    "ea_id": "263929",
+    "ca": 73.8243
+  },
+  {
+    "id": "kais-colombo-fr",
+    "real_name": "Killian Corredor",
+    "ea_id": "262604",
+    "ca": 72.11032206441288
+  },
+  {
+    "id": "love-es",
+    "real_name": "Lekue",
+    "ea_id": "225523",
+    "ca": 71.88888888888889
+  },
+  {
+    "id": "norman-ferrer-uy",
+    "real_name": "Roberto Fernández",
+    "ea_id": "253304",
+    "ca": 71.44444444444446
+  },
+  {
+    "id": "elmiro-es",
+    "real_name": "Ezkieta",
+    "ea_id": "225395",
+    "ca": 71
+  },
+  {
+    "id": "jeff-quirk-uk",
+    "real_name": "Jarell Quansah",
+    "ea_id": "273651",
+    "ca": 70.9375
+  },
+  {
+    "id": "rasmus-sahsah-dk",
+    "real_name": "Robert Skov",
+    "ea_id": "215449",
+    "ca": 70.77777777777779
+  },
+  {
+    "id": "alessandro-pabon-ec",
+    "real_name": "Eduar Preciado",
+    "ea_id": "241412",
+    "ca": 70.589
+  },
+  {
+    "id": "vencedor-es",
+    "real_name": "Vesga",
+    "ea_id": "146947",
+    "ca": 69.8125
+  },
+  {
+    "id": "wender-silas-br",
+    "real_name": "Wellington Silva",
+    "ea_id": "198635",
+    "ca": 68.79769999999999
+  },
+  {
+    "id": "eric-es",
+    "real_name": "Elgezabal",
+    "ea_id": "233588",
+    "ca": 68.75
+  },
+  {
+    "id": "abuda-br",
+    "real_name": "Arthur",
+    "ea_id": "275028",
+    "ca": 68.33333333333333
+  },
+  {
+    "id": "san-es",
+    "real_name": "Salinas",
+    "ea_id": "258684",
+    "ca": 67.66666666666667
+  },
+  {
+    "id": "wilson-foley-ie",
+    "real_name": "William Ferry",
+    "ea_id": "241875",
+    "ca": 67.33333333333334
+  },
+  {
+    "id": "jader-estrada-co",
+    "real_name": "Juergen Elitim",
+    "ea_id": "257956",
+    "ca": 66.76477647764776
+  },
+  {
+    "id": "felix-marcioni-ar",
+    "real_name": "Facundo Mura",
+    "ea_id": "247156",
+    "ca": 66.5625
+  },
+  {
+    "id": "edilson-clavijo-ar",
+    "real_name": "Rodrigo Cecchini",
+    "ea_id": "223498",
+    "ca": 66.22222222222223
+  },
+  {
+    "id": "ruibal-es",
+    "real_name": "Ros",
+    "ea_id": "263029",
+    "ca": 65.9375
+  },
+  {
+    "id": "mio-fery-de",
+    "real_name": "Morgan Faßbender",
+    "ea_id": "263081",
+    "ca": 65.9143828765753
+  },
+  {
+    "id": "mergim-bouchama-de",
+    "real_name": "Max Besuschkow",
+    "ea_id": "234945",
+    "ca": 65.88208820882087
+  },
+  {
+    "id": "noud-goot-nl",
+    "real_name": "Nikky Goguadze",
+    "ea_id": "76274",
+    "ca": 65.6471
+  },
+  {
+    "id": "stefan-cavallo-us",
+    "real_name": "Santiago Castaneda",
+    "ea_id": "276311",
+    "ca": 65.625
+  },
+  {
+    "id": "kitaro-vitale-ar",
+    "real_name": "Kevin Vázquez",
+    "ea_id": "70203",
+    "ca": 65.52905290529053
+  },
+  {
+    "id": "muhammed-karagoz-tr",
+    "real_name": "Melih Kabasakal",
+    "ea_id": "233465",
+    "ca": 65.375
+  },
+  {
+    "id": "perr-beukema-nl",
+    "real_name": "Pelle Boevink",
+    "ea_id": "238167",
+    "ca": 65.14999999999999
+  },
+  {
+    "id": "jeremie-huntelaar-nl",
+    "real_name": "Joeri Heerkens",
+    "ea_id": "80146",
+    "ca": 65.05
+  },
+  {
+    "id": "michel-bittencourt-de",
+    "real_name": "Maximilian Braune",
+    "ea_id": "265763",
+    "ca": 64.8
+  },
+  {
+    "id": "millenic-mandroiu-ie",
+    "real_name": "Mason Melia",
+    "ea_id": "276346",
+    "ca": 64.5887
+  },
+  {
+    "id": "ouassim-sechelmann-de",
+    "real_name": "Omar Sillah",
+    "ea_id": "79394",
+    "ca": 64.58840000000001
+  },
+  {
+    "id": "evan-edelman-us",
+    "real_name": "Chukwuemeka Eneli",
+    "ea_id": "274970",
+    "ca": 64.44444444444444
+  },
+  {
+    "id": "tomas-roberts-colitto-ar",
+    "real_name": "Tobías Ramírez",
+    "ea_id": "70679",
+    "ca": 64.4375
+  },
+  {
+    "id": "kevin-es",
+    "real_name": "Kortajarena",
+    "ea_id": "264828",
+    "ca": 64.33333333333334
+  },
+  {
+    "id": "wouter-jacobs-be",
+    "real_name": "Wolke Janssens",
+    "ea_id": "234148",
+    "ca": 64.25
+  },
+  {
+    "id": "mergim-bruning-de",
+    "real_name": "Max Brandt",
+    "ea_id": "276365",
+    "ca": 64
+  },
+  {
+    "id": "ben-hakeem-uk",
+    "real_name": "Ben Hinchliffe",
+    "ea_id": "169798",
+    "ca": 63.95
+  },
+  {
+    "id": "ephron-alexander-arnold-uk",
+    "real_name": "Ethon Archer",
+    "ea_id": "73159",
+    "ca": 63.58900000000001
+  },
+  {
+    "id": "luis-rojo-ar",
+    "real_name": "Leonel Roldán",
+    "ea_id": "74232",
+    "ca": 63.58795879587958
+  },
+  {
+    "id": "luis-villar-py",
+    "real_name": "Lucas Verza",
+    "ea_id": "78105",
+    "ca": 63.55
+  },
+  {
+    "id": "sydney-calvo-es",
+    "real_name": "Suleiman Camara",
+    "ea_id": "265731",
+    "ca": 63.39980000000001
+  },
+  {
+    "id": "martin-vida-hr",
+    "real_name": "Moris Valinčić",
+    "ea_id": "79980",
+    "ca": 63.22222222222222
+  },
+  {
+    "id": "marc-andre-leibold-de",
+    "real_name": "Maxim Leitsch",
+    "ea_id": "234843",
+    "ca": 63.125
+  },
+  {
+    "id": "michal-lawniczak-pl",
+    "real_name": "Marcel Łubik",
+    "ea_id": "276518",
+    "ca": 63
+  },
+  {
+    "id": "tjark-obuz-de",
+    "real_name": "Tom Opitz",
+    "ea_id": "79024",
+    "ca": 62.99999999999999
+  },
+  {
+    "id": "patrickson-meneses-ec",
+    "real_name": "Patrik Mercado",
+    "ea_id": "271741",
+    "ca": 62.94139413941394
+  },
+  {
+    "id": "federico-tello-ar",
+    "real_name": "Franco Toloza",
+    "ea_id": "76809",
+    "ca": 62.94129999999999
+  },
+  {
+    "id": "trincao-pt",
+    "real_name": "Teles",
+    "ea_id": "276452",
+    "ca": 62.94079407940793
+  },
+  {
+    "id": "sasha-schiavi-ar",
+    "real_name": "Santiago Salle",
+    "ea_id": "274408",
+    "ca": 62.77777777777778
+  },
+  {
+    "id": "aranha-pira-br",
+    "real_name": "Allan Paulista",
+    "ea_id": "75222",
+    "ca": 62.7065
+  },
+  {
+    "id": "maverick-gurzi-ar",
+    "real_name": "Matías Gallardo",
+    "ea_id": "77021",
+    "ca": 62.70020000000002
+  },
+  {
+    "id": "fabio-bartesaghi-it",
+    "real_name": "Fabrizio Brignani",
+    "ea_id": "240652",
+    "ca": 62.625
+  },
+  {
+    "id": "ayoze-es",
+    "real_name": "Arana",
+    "ea_id": "271920",
+    "ca": 62.55
+  },
+  {
+    "id": "bolivar-pata-ec",
+    "real_name": "Byron Palacios",
+    "ea_id": "254449",
+    "ca": 62.3532
+  },
+  {
+    "id": "ronaldo-beron-ar",
+    "real_name": "Roberto Bochi",
+    "ea_id": "261019",
+    "ca": 62.25
+  },
+  {
+    "id": "sakarias-hjerto-dahl-no",
+    "real_name": "Simen Hestnes",
+    "ea_id": "279710",
+    "ca": 62.23482348234823
+  },
+  {
+    "id": "nozomi-moreno-cl",
+    "real_name": "Nayel Mehssatou",
+    "ea_id": "262024",
+    "ca": 62.22222222222223
+  },
+  {
+    "id": "rory-gardner-ie",
+    "real_name": "Ryan Graydon",
+    "ea_id": "246094",
+    "ca": 62.1766
+  },
+  {
+    "id": "reno-redondo-de",
+    "real_name": "Robert Ramšak",
+    "ea_id": "76500",
+    "ca": 62.0593
+  },
+  {
+    "id": "alessandro-hrustic-au",
+    "real_name": "Aydan Hammond",
+    "ea_id": "70177",
+    "ca": 61.94748949789957
+  },
+  {
+    "id": "beley-ie",
+    "real_name": "Brian Maher",
+    "ea_id": "242229",
+    "ca": 61.85
+  },
+  {
+    "id": "juanito-dejesus-py",
+    "real_name": "Javier Domínguez",
+    "ea_id": "254774",
+    "ca": 61.84370000000001
+  },
+  {
+    "id": "falko-asallari-rieckmann-de",
+    "real_name": "Farid Alfa-Ruprecht",
+    "ea_id": "80163",
+    "ca": 61.7976
+  },
+  {
+    "id": "diego-es",
+    "real_name": "Dadie",
+    "ea_id": "279926",
+    "ca": 61.77235447089416
+  },
+  {
+    "id": "alejo-minighini-ar",
+    "real_name": "Agustín Mangiaut",
+    "ea_id": "75072",
+    "ca": 61.75
+  },
+  {
+    "id": "javier-ladines-ec",
+    "real_name": "Johan Lara",
+    "ea_id": "255812",
+    "ca": 61.75
+  },
+  {
+    "id": "sergio-estevez-ar",
+    "real_name": "Santiago Esquivel",
+    "ea_id": "75347",
+    "ca": 61.58755875587558
+  },
+  {
+    "id": "kora-paviro-uy",
+    "real_name": "Kevin Prieto",
+    "ea_id": "80521",
+    "ca": 61.57080000000001
+  },
+  {
+    "id": "felix-reinhart-ar",
+    "real_name": "Facundo Rodríguez",
+    "ea_id": "248137",
+    "ca": 61.5
+  },
+  {
+    "id": "kryspin-kikolski-pl",
+    "real_name": "Krzysztof Kubica",
+    "ea_id": "252225",
+    "ca": 61.25
+  },
+  {
+    "id": "raviro-es",
+    "real_name": "Rupérez",
+    "ea_id": "70264",
+    "ca": 61.22222222222222
+  },
+  {
+    "id": "tyrell-ellison-uk",
+    "real_name": "Thomas Eaves",
+    "ea_id": "198011",
+    "ca": 61.1169
+  },
+  {
+    "id": "pedraza-arnaiz-es",
+    "real_name": "Pedro Alemañ",
+    "ea_id": "272904",
+    "ca": 61.06670000000001
+  },
+  {
+    "id": "anselmo-mcentee-ie",
+    "real_name": "Aaron McEneff",
+    "ea_id": "225998",
+    "ca": 61.00010001000099
+  },
+  {
+    "id": "joe-von-der-frees-de",
+    "real_name": "Jerik von der Felsen",
+    "ea_id": "79285",
+    "ca": 60.95
+  },
+  {
+    "id": "noel-neidhart-de",
+    "real_name": "Niklas Niehoff",
+    "ea_id": "276165",
+    "ca": 60.9482
+  },
+  {
+    "id": "lucio-mejias-ar",
+    "real_name": "Lautaro Mora",
+    "ea_id": "80714",
+    "ca": 60.9375
+  },
+  {
+    "id": "leo-mingo-ar",
+    "real_name": "Lisandro Montenegro",
+    "ea_id": "274144",
+    "ca": 60.82338233823381
+  },
+  {
+    "id": "christoph-ljubicic-at",
+    "real_name": "Clemens Lippmann",
+    "ea_id": "76291",
+    "ca": 60.77777777777778
+  },
+  {
+    "id": "donay-akpom-uk",
+    "real_name": "Afolabi Akinyemi",
+    "ea_id": "229921",
+    "ca": 60.76629999999999
+  },
+  {
+    "id": "samuel-heggheim-svenningsen-gronn-no",
+    "real_name": "Sverre Sandal",
+    "ea_id": "279739",
+    "ca": 60.76457645764576
+  },
+  {
+    "id": "caden-dos-siebatcheu-us",
+    "real_name": "Carlos dos Santos",
+    "ea_id": "267636",
+    "ca": 60.7
+  },
+  {
+    "id": "bridges-doue-fr",
+    "real_name": "Bahmed Deuff",
+    "ea_id": "79513",
+    "ca": 60.6875
+  },
+  {
+    "id": "arian-de-la-corda-ar",
+    "real_name": "Agustín de la Cuesta",
+    "ea_id": "77151",
+    "ca": 60.64726472647265
+  },
+  {
+    "id": "mahmoud-mohr-de",
+    "real_name": "Marcus Müller",
+    "ea_id": "279220",
+    "ca": 60.5877
+  },
+  {
+    "id": "romario-mi-ner-de",
+    "real_name": "Reno Münz",
+    "ea_id": "278750",
+    "ca": 60.33333333333333
+  },
+  {
+    "id": "vicko-dizdarevic-hr",
+    "real_name": "Viktor Damjanić",
+    "ea_id": "80004",
+    "ca": 60.3125
+  },
+  {
+    "id": "luis-silva-py",
+    "real_name": "Lucas Sanabria",
+    "ea_id": "255436",
+    "ca": 60.29512951295129
+  },
+  {
+    "id": "kudelka-ar",
+    "real_name": "Killane",
+    "ea_id": "278872",
+    "ca": 60.25
+  },
+  {
+    "id": "alan-casas-es",
+    "real_name": "Alonso Coello",
+    "ea_id": "274976",
+    "ca": 60.25
+  },
+  {
+    "id": "keegan-botic-au",
+    "real_name": "Kasey Bos",
+    "ea_id": "70909",
+    "ca": 60.22222222222223
+  },
+  {
+    "id": "leo-leni-ec",
+    "real_name": "Layan Loor",
+    "ea_id": "266668",
+    "ca": 60.22222222222223
+  },
+  {
+    "id": "allen-rangel-ec",
+    "real_name": "Álex Rodríguez",
+    "ea_id": "78102",
+    "ca": 60.17761776177617
+  },
+  {
+    "id": "asencio-busquets-es",
+    "real_name": "Aimar Blázquez",
+    "ea_id": "80683",
+    "ca": 60.1177
+  },
+  {
+    "id": "morris-pauli-de",
+    "real_name": "Mats Pannewig",
+    "ea_id": "274617",
+    "ca": 60.11721172117211
+  },
+  {
+    "id": "petter-rye-no",
+    "real_name": "Peter Reinhardsen",
+    "ea_id": "272624",
+    "ca": 60.11111111111111
+  },
+  {
+    "id": "christoph-ojukwu-at",
+    "real_name": "Christopher Olivier",
+    "ea_id": "73584",
+    "ca": 60.0625
+  },
+  {
+    "id": "ditido-de",
+    "real_name": "Dustin Forkel",
+    "ea_id": "73306",
+    "ca": 59.88330000000001
+  },
+  {
+    "id": "cristhoper-mantilla-ec",
+    "real_name": "Carlos Medina",
+    "ea_id": "261822",
+    "ca": 59.875
+  },
+  {
+    "id": "derry-duwel-de",
+    "real_name": "Denis Donkor",
+    "ea_id": "79100",
+    "ca": 59.8382676535307
+  },
+  {
+    "id": "geraldo-alfonso-py",
+    "real_name": "Gustavo Aguilar",
+    "ea_id": "268527",
+    "ca": 59.8233
+  },
+  {
+    "id": "danny-lawal-ie",
+    "real_name": "Darragh Leahy",
+    "ea_id": "233375",
+    "ca": 59.8125
+  },
+  {
+    "id": "illies-kounde-fr",
+    "real_name": "Ibrahim Karamoko",
+    "ea_id": "248694",
+    "ca": 59.6875
+  },
+  {
+    "id": "emmanuel-williams-ie",
+    "real_name": "Evan Weir",
+    "ea_id": "265829",
+    "ca": 59.66666666666666
+  },
+  {
+    "id": "josh-queally-ie",
+    "real_name": "Joseph Quigley",
+    "ea_id": "230881",
+    "ca": 59.64660000000001
+  },
+  {
+    "id": "dante-silvinho-bressan-br",
+    "real_name": "Deivison",
+    "ea_id": "79323",
+    "ca": 59.64646464646464
+  },
+  {
+    "id": "cristian-michel-bo",
+    "real_name": "Carlos Melgar",
+    "ea_id": "253574",
+    "ca": 59.63330000000001
+  },
+  {
+    "id": "fredy-frascarelli-uy",
+    "real_name": "Franco Fagúndez",
+    "ea_id": "77009",
+    "ca": 59.58860000000001
+  },
+  {
+    "id": "aslak-sorlokk-no",
+    "real_name": "Adrian Sæther",
+    "ea_id": "269754",
+    "ca": 59.55
+  },
+  {
+    "id": "roony-nygren-peterson-se",
+    "real_name": "Rasmus Niklasson Petrovic",
+    "ea_id": "75790",
+    "ca": 59.5389
+  },
+  {
+    "id": "maelo-demera-ec",
+    "real_name": "Melvin Díaz",
+    "ea_id": "78354",
+    "ca": 59.53410682136427
+  },
+  {
+    "id": "charlys-felype-br",
+    "real_name": "Caio Ferreira",
+    "ea_id": "79124",
+    "ca": 59.53085308530852
+  },
+  {
+    "id": "davo-abad-es",
+    "real_name": "Diego Aznar",
+    "ea_id": "273581",
+    "ca": 59.52949999999999
+  },
+  {
+    "id": "alex-politidis-au",
+    "real_name": "Anthony Pantazopoulos",
+    "ea_id": "277524",
+    "ca": 59.5
+  },
+  {
+    "id": "uesley-wallyson-br",
+    "real_name": "Ulisses Wilson",
+    "ea_id": "73044",
+    "ca": 59.5
+  },
+  {
+    "id": "tyger-o-rossi-uk",
+    "real_name": "Tommi O'Reilly",
+    "ea_id": "267849",
+    "ca": 59.4635
+  },
+  {
+    "id": "jeppe-holse-dk",
+    "real_name": "Jonathan Hutters",
+    "ea_id": "276352",
+    "ca": 59.45
+  },
+  {
+    "id": "oluwasegun-osuji-ng",
+    "real_name": "Onyebuchi Obasi",
+    "ea_id": "76505",
+    "ca": 59.44768953790757
+  },
+  {
+    "id": "maximilian-krasniqi-de",
+    "real_name": "Michael Kostka",
+    "ea_id": "269850",
+    "ca": 59.44444444444444
+  },
+  {
+    "id": "massimo-yengi-au",
+    "real_name": "Marcus Younis",
+    "ea_id": "273530",
+    "ca": 59.42448489697939
+  },
+  {
+    "id": "euros-matondo-wa",
+    "real_name": "Elliot Myles",
+    "ea_id": "74358",
+    "ca": 59.35997199439888
+  },
+  {
+    "id": "paublo-rolon-py",
+    "real_name": "Paul Riveros",
+    "ea_id": "276558",
+    "ca": 59.3125
+  },
+  {
+    "id": "emanuele-bellich-it",
+    "real_name": "Edoardo Borrelli",
+    "ea_id": "277117",
+    "ca": 59.3
+  },
+  {
+    "id": "cody-sparkes-uk",
+    "real_name": "Callum Stewart",
+    "ea_id": "76572",
+    "ca": 59.29495899179835
+  },
+  {
+    "id": "leo-deters-de",
+    "real_name": "Lukas Demming",
+    "ea_id": "72961",
+    "ca": 59.25
+  },
+  {
+    "id": "ange-loic-ridira-fr",
+    "real_name": "Anthony Roncaglia",
+    "ea_id": "262342",
+    "ca": 59.25
+  },
+  {
+    "id": "niklas-jindaoui-de",
+    "real_name": "Nuha Jatta",
+    "ea_id": "70465",
+    "ca": 59.23370000000001
+  },
+  {
+    "id": "nick-aquilina-au",
+    "real_name": "Nathan Amanatidis",
+    "ea_id": "276840",
+    "ca": 59.19683936787357
+  },
+  {
+    "id": "tore-torsvik-no",
+    "real_name": "Tomas Totland",
+    "ea_id": "240150",
+    "ca": 59.11111111111111
+  },
+  {
+    "id": "rooney-bermudez-ec",
+    "real_name": "Ronald Briones",
+    "ea_id": "261552",
+    "ca": 59.05920592059205
+  },
+  {
+    "id": "tocan-decan-tr",
+    "real_name": "Tyler Doğan",
+    "ea_id": "70522",
+    "ca": 59.05
+  },
+  {
+    "id": "lamine-gabilondo-robles-es",
+    "real_name": "Laro Gómez",
+    "ea_id": "80005",
+    "ca": 59.05
+  },
+  {
+    "id": "ebube-usor-ng",
+    "real_name": "Ehije Ukaki",
+    "ea_id": "79306",
+    "ca": 58.99059811962392
+  },
+  {
+    "id": "szymon-svindland-no",
+    "real_name": "Stian Sjøvold",
+    "ea_id": "274992",
+    "ca": 58.97800000000001
+  },
+  {
+    "id": "robbie-buckley-ie",
+    "real_name": "Ronan Boyce",
+    "ea_id": "253943",
+    "ca": 58.88888888888889
+  },
+  {
+    "id": "milton-klinger-ec",
+    "real_name": "Matías Klimowicz",
+    "ea_id": "74906",
+    "ca": 58.884
+  },
+  {
+    "id": "corredera-es",
+    "real_name": "Chapela",
+    "ea_id": "263941",
+    "ca": 58.77777777777779
+  },
+  {
+    "id": "benedict-markgraf-de",
+    "real_name": "Baran Moğultay",
+    "ea_id": "269996",
+    "ca": 58.66666666666667
+  },
+  {
+    "id": "mathias-johnsen-no",
+    "real_name": "Markus Johnsgård",
+    "ea_id": "71059",
+    "ca": 58.58855885588558
+  },
+  {
+    "id": "trey-sparkes-uk",
+    "real_name": "Tyger Smalls",
+    "ea_id": "72167",
+    "ca": 58.50170034006801
+  },
+  {
+    "id": "bernardo-talbot-au",
+    "real_name": "Bradley Tapp",
+    "ea_id": "268416",
+    "ca": 58.44444444444445
+  },
+  {
+    "id": "angelo-rizzo-ec",
+    "real_name": "Alex Rangel",
+    "ea_id": "71243",
+    "ca": 58.375
+  },
+  {
+    "id": "nicolo-perilli-it",
+    "real_name": "Nicolas Parravicini",
+    "ea_id": "79642",
+    "ca": 58.3526
+  },
+  {
+    "id": "isaac-es",
+    "real_name": "Izeta",
+    "ea_id": "74317",
+    "ca": 58.33333333333334
+  },
+  {
+    "id": "erlend-sjovold-no",
+    "real_name": "Eirik Saunes",
+    "ea_id": "76638",
+    "ca": 58.33333333333334
+  },
+  {
+    "id": "salvador-martin-uy",
+    "real_name": "Stiven Muhlethaler",
+    "ea_id": "80411",
+    "ca": 58.31696339267854
+  },
+  {
+    "id": "jamil-engels-de",
+    "real_name": "Jannic Ehlers",
+    "ea_id": "79756",
+    "ca": 58.259
+  },
+  {
+    "id": "jefte-berenguer-es",
+    "real_name": "Jorge Benito",
+    "ea_id": "277825",
+    "ca": 58.25
+  },
+  {
+    "id": "ethan-mena-ec",
+    "real_name": "Eddy Mejía",
+    "ea_id": "255817",
+    "ca": 58.22222222222223
+  },
+  {
+    "id": "cristian-sequera-ve",
+    "real_name": "Carlos Sosa",
+    "ea_id": "267888",
+    "ca": 58.15343068613722
+  },
+  {
+    "id": "frans-papela-de",
+    "real_name": "Fabian Pekruhl",
+    "ea_id": "274489",
+    "ca": 58.15
+  },
+  {
+    "id": "cory-kelly-ie",
+    "real_name": "Conor Keeley",
+    "ea_id": "273027",
+    "ca": 58.125
+  },
+  {
+    "id": "joe-bawa-ng",
+    "real_name": "James Bello",
+    "ea_id": "74630",
+    "ca": 58.1184
+  },
+  {
+    "id": "andy-travers-ie",
+    "real_name": "Adrien Thibaut",
+    "ea_id": "75261",
+    "ca": 58.1183
+  },
+  {
+    "id": "dimitri-petratos-cancar-au",
+    "real_name": "Dylan Peraić-Cullen",
+    "ea_id": "277571",
+    "ca": 58.1
+  },
+  {
+    "id": "anselmo-bazunu-ie",
+    "real_name": "Anthony Breslin",
+    "ea_id": "227182",
+    "ca": 58.0625
+  },
+  {
+    "id": "elder-sabja-bo",
+    "real_name": "Erwin Sánchez",
+    "ea_id": "231574",
+    "ca": 58.05840584058405
+  },
+  {
+    "id": "damian-flores-py",
+    "real_name": "Diego Fernández",
+    "ea_id": "255866",
+    "ca": 58.0336
+  },
+  {
+    "id": "rani-pavlovic-pauli-de",
+    "real_name": "Rafael Pinto Pedrosa",
+    "ea_id": "72128",
+    "ca": 58
+  },
+  {
+    "id": "antonio-langbraten-gundersen-no",
+    "real_name": "Alf Grønneberg",
+    "ea_id": "275000",
+    "ca": 57.95
+  },
+  {
+    "id": "jon-farinez-curiel-ve",
+    "real_name": "Jean Castillo",
+    "ea_id": "259979",
+    "ca": 57.94668933786757
+  },
+  {
+    "id": "casey-guthrie-uk",
+    "real_name": "Che Gardner",
+    "ea_id": "74363",
+    "ca": 57.9257851570314
+  },
+  {
+    "id": "nathan-dornelly-uk",
+    "real_name": "Neo Dobson",
+    "ea_id": "278988",
+    "ca": 57.8836
+  },
+  {
+    "id": "morgan-doughty-uk",
+    "real_name": "Marcus Dinanga",
+    "ea_id": "235218",
+    "ca": 57.8244
+  },
+  {
+    "id": "amin-haaland-guddal-no",
+    "real_name": "Andreas Gundersen",
+    "ea_id": "71423",
+    "ca": 57.7656
+  },
+  {
+    "id": "merveille-mistl-de",
+    "real_name": "Mohammad Mahmoud",
+    "ea_id": "73005",
+    "ca": 57.76439999999999
+  },
+  {
+    "id": "jay-melia-ie",
+    "real_name": "James McManus",
+    "ea_id": "271618",
+    "ca": 57.6875
+  },
+  {
+    "id": "tyrick-austerfield-uk",
+    "real_name": "Taine Anderson",
+    "ea_id": "79434",
+    "ca": 57.55555555555556
+  },
+  {
+    "id": "lauri-redondo-de",
+    "real_name": "Lio Rothenhagen",
+    "ea_id": "279022",
+    "ca": 57.5
+  },
+  {
+    "id": "deibys-coitto-uy",
+    "real_name": "Diego Capdevila",
+    "ea_id": "77950",
+    "ca": 57.5
+  },
+  {
+    "id": "stuart-dornelly-uk",
+    "real_name": "Sadou Diallo",
+    "ea_id": "230081",
+    "ca": 57.4375
+  },
+  {
+    "id": "mitchell-bethke-de",
+    "real_name": "Malte Brüning",
+    "ea_id": "79320",
+    "ca": 57.3
+  },
+  {
+    "id": "kilian-franke-de",
+    "real_name": "Kenny Freßle",
+    "ea_id": "79291",
+    "ca": 57.29475895179036
+  },
+  {
+    "id": "nick-piol-au",
+    "real_name": "Nathan Paull",
+    "ea_id": "277522",
+    "ca": 57.22222222222224
+  },
+  {
+    "id": "maverick-reinhardt-ar",
+    "real_name": "Matías Rosales",
+    "ea_id": "73945",
+    "ca": 57.22222222222223
+  },
+  {
+    "id": "fynn-bohme-de",
+    "real_name": "Fiete Bock",
+    "ea_id": "75952",
+    "ca": 57.21924384876975
+  },
+  {
+    "id": "sergio-diez-ar",
+    "real_name": "Santiago Daniele",
+    "ea_id": "78015",
+    "ca": 57.1875
+  },
+  {
+    "id": "luke-porath-de",
+    "real_name": "Lorenzo Paldino",
+    "ea_id": "79083",
+    "ca": 57.1175
+  },
+  {
+    "id": "fredy-delmas-py",
+    "real_name": "Fernando Díaz",
+    "ea_id": "271025",
+    "ca": 57.11111111111111
+  },
+  {
+    "id": "cory-wilson-ie",
+    "real_name": "Conor Walsh",
+    "ea_id": "264764",
+    "ca": 57.1
+  },
+  {
+    "id": "jiano-moravio-hn",
+    "real_name": "Julián Martinez",
+    "ea_id": "80598",
+    "ca": 57.0625
+  },
+  {
+    "id": "victorio-encinas-ar",
+    "real_name": "Valentín Escalante",
+    "ea_id": "77026",
+    "ca": 57.00000000000001
+  },
+  {
+    "id": "jay-cannon-ie",
+    "real_name": "James Clarke",
+    "ea_id": "261276",
+    "ca": 57
+  },
+  {
+    "id": "herman-skjaervik-no",
+    "real_name": "Håkon Sjåtil",
+    "ea_id": "71867",
+    "ca": 57
+  },
+  {
+    "id": "marcus-oppermann-de",
+    "real_name": "Melvin Onos",
+    "ea_id": "79366",
+    "ca": 56.98910000000001
+  },
+  {
+    "id": "daniel-hidalgo-bo",
+    "real_name": "Diego Hoyos",
+    "ea_id": "260267",
+    "ca": 56.94119411941193
+  },
+  {
+    "id": "juan-mitchell-us",
+    "real_name": "Jacob Murrell",
+    "ea_id": "70045",
+    "ca": 56.94109999999999
+  },
+  {
+    "id": "regan-grimmer-sc",
+    "real_name": "Ross Graham",
+    "ea_id": "259147",
+    "ca": 56.9375
+  },
+  {
+    "id": "yassine-obuz-de",
+    "real_name": "Yannick Onohiol",
+    "ea_id": "78435",
+    "ca": 56.85
+  },
+  {
+    "id": "benicio-hjulsager-dk",
+    "real_name": "Bastian Holm",
+    "ea_id": "79551",
+    "ca": 56.8
+  },
+  {
+    "id": "velmiro-runica-py",
+    "real_name": "Víctor Rojas",
+    "ea_id": "75874",
+    "ca": 56.8
+  },
+  {
+    "id": "ahmed-itter-de",
+    "real_name": "Altin Ibisi",
+    "ea_id": "79379",
+    "ca": 56.77777777777778
+  },
+  {
+    "id": "rhys-shipley-ie",
+    "real_name": "Robert Slevin",
+    "ea_id": "251416",
+    "ca": 56.77777777777778
+  },
+  {
+    "id": "vinicius-schmahl-de",
+    "real_name": "Valentin Schmitt",
+    "ea_id": "78652",
+    "ca": 56.71914382876575
+  },
+  {
+    "id": "fabricio-villaseca-cl",
+    "real_name": "Francisco Valdés",
+    "ea_id": "77975",
+    "ca": 56.65000000000001
+  },
+  {
+    "id": "nicolo-berger-de",
+    "real_name": "Noah Brdar",
+    "ea_id": "276993",
+    "ca": 56.65
+  },
+  {
+    "id": "robert-ellery-burgess-wilmot-uk",
+    "real_name": "Ra'ees Bangura-Williams",
+    "ea_id": "76196",
+    "ca": 56.64786478647865
+  },
+  {
+    "id": "wiktor-jaroszek-pl",
+    "real_name": "Wojciech Jakubik",
+    "ea_id": "78564",
+    "ca": 56.6116
+  },
+  {
+    "id": "dario-ramos-py",
+    "real_name": "Derlis Rodríguez",
+    "ea_id": "273683",
+    "ca": 56.5886
+  },
+  {
+    "id": "ebenezer-mukairu-ng",
+    "real_name": "Emmanuel Michael",
+    "ea_id": "77161",
+    "ca": 56.55555555555555
+  },
+  {
+    "id": "reiner-rincones-ve",
+    "real_name": "Rubén Rojas",
+    "ea_id": "255135",
+    "ca": 56.50050010002001
+  },
+  {
+    "id": "theo-lykke-dk",
+    "real_name": "Tobias Lykkebak",
+    "ea_id": "79862",
+    "ca": 56.474
+  },
+  {
+    "id": "enzo-grodowski-de",
+    "real_name": "Emmanuel Gyamfi",
+    "ea_id": "72378",
+    "ca": 56.44444444444445
+  },
+  {
+    "id": "cory-keating-ie",
+    "real_name": "Conor Kane",
+    "ea_id": "236845",
+    "ca": 56.44444444444445
+  },
+  {
+    "id": "karim-scheller-mohya-de",
+    "real_name": "King Manu",
+    "ea_id": "278832",
+    "ca": 56.4375
+  },
+  {
+    "id": "francesco-milans-uy",
+    "real_name": "Facundo Muñoa",
+    "ea_id": "77359",
+    "ca": 56.35383538353835
+  },
+  {
+    "id": "danny-murphy-ie",
+    "real_name": "Darragh Markey",
+    "ea_id": "227082",
+    "ca": 56.33333333333334
+  },
+  {
+    "id": "jonas-valderrama-ar",
+    "real_name": "Juan Villalba",
+    "ea_id": "76480",
+    "ca": 56.3125
+  },
+  {
+    "id": "samuel-sorlokk-no",
+    "real_name": "Syver Skeide",
+    "ea_id": "73037",
+    "ca": 56.29402940294029
+  },
+  {
+    "id": "axel-torres-bo",
+    "real_name": "Andrés Torrico",
+    "ea_id": "274195",
+    "ca": 56.259
+  },
+  {
+    "id": "sol-anderson-uk",
+    "real_name": "Sonny Aljofree",
+    "ea_id": "278121",
+    "ca": 56.25
+  },
+  {
+    "id": "anuar-cheddira-ma",
+    "real_name": "Ayoub Chaikhoun",
+    "ea_id": "79267",
+    "ca": 56.23552355235523
+  },
+  {
+    "id": "pulvio-valdez-py",
+    "real_name": "Pedro Villalba",
+    "ea_id": "72247",
+    "ca": 56.21864372874575
+  },
+  {
+    "id": "limberg-poveda-bo",
+    "real_name": "Luis Pavia",
+    "ea_id": "253522",
+    "ca": 56.17641764176417
+  },
+  {
+    "id": "lukas-kempf-de",
+    "real_name": "Leonard Krasniqi",
+    "ea_id": "79368",
+    "ca": 56.15323064612922
+  },
+  {
+    "id": "bukayo-knibbs-uk",
+    "real_name": "Billy Kirkman",
+    "ea_id": "74338",
+    "ca": 56.11111111111111
+  },
+  {
+    "id": "mohamed-thornes-no",
+    "real_name": "Mathias Tønnessen",
+    "ea_id": "279738",
+    "ca": 56
+  },
+  {
+    "id": "giovanni-provenzano-ve",
+    "real_name": "Gerardo Padrón",
+    "ea_id": "274896",
+    "ca": 55.95769153830765
+  },
+  {
+    "id": "leigh-hoare-ie",
+    "real_name": "Lorcan Healy",
+    "ea_id": "267736",
+    "ca": 55.95
+  },
+  {
+    "id": "yaya-bouzaiene-fr",
+    "real_name": "Yahya Bathily",
+    "ea_id": "80623",
+    "ca": 55.94089408940894
+  },
+  {
+    "id": "killian-brady-ie",
+    "real_name": "Keith Buckley",
+    "ea_id": "202881",
+    "ca": 55.9375
+  },
+  {
+    "id": "fabio-heike-de",
+    "real_name": "Finn Hetzsch",
+    "ea_id": "272538",
+    "ca": 55.9263
+  },
+  {
+    "id": "morris-rolke-de",
+    "real_name": "Mats Remberg",
+    "ea_id": "73129",
+    "ca": 55.9
+  },
+  {
+    "id": "callum-o-bazunu-ie",
+    "real_name": "Connor O'Brien",
+    "ea_id": "275300",
+    "ca": 55.88888888888889
+  },
+  {
+    "id": "patricio-alario-ar",
+    "real_name": "Pablo Altamirano",
+    "ea_id": "75189",
+    "ca": 55.85520000000001
+  },
+  {
+    "id": "chilwell-walker-uk",
+    "real_name": "Charlie Warren",
+    "ea_id": "79114",
+    "ca": 55.8186
+  },
+  {
+    "id": "francesco-arfsten-us",
+    "real_name": "Obafemi Awodesu",
+    "ea_id": "76912",
+    "ca": 55.8125
+  },
+  {
+    "id": "ewen-martot-fr",
+    "real_name": "Enzo Montet",
+    "ea_id": "77539",
+    "ca": 55.75
+  },
+  {
+    "id": "benjamin-svenningsen-gronn-no",
+    "real_name": "Brage Skaret",
+    "ea_id": "254750",
+    "ca": 55.75
+  },
+  {
+    "id": "liam-apold-aasen-arnstad-no",
+    "real_name": "Lorents Apold-Aasen",
+    "ea_id": "76655",
+    "ca": 55.70590000000001
+  },
+  {
+    "id": "cain-iriarte-ar",
+    "real_name": "Celías Ingenthron",
+    "ea_id": "78267",
+    "ca": 55.66666666666667
+  },
+  {
+    "id": "kamari-dixon-uk",
+    "real_name": "Kane Drummond",
+    "ea_id": "72582",
+    "ca": 55.6482
+  },
+  {
+    "id": "anselmo-waweru-ie",
+    "real_name": "Andrew Wogan",
+    "ea_id": "274852",
+    "ca": 55.6
+  },
+  {
+    "id": "zaidu-bazee-ng",
+    "real_name": "Steve Bawa",
+    "ea_id": "71134",
+    "ca": 55.58899999999999
+  },
+  {
+    "id": "edwin-vargas-bo",
+    "real_name": "Ervin Vaca",
+    "ea_id": "279686",
+    "ca": 55.5625
+  },
+  {
+    "id": "wainer-cedeno-ve",
+    "real_name": "Wilfred Correa",
+    "ea_id": "71671",
+    "ca": 55.52160000000001
+  },
+  {
+    "id": "larson-annese-ve",
+    "real_name": "Leonardo Aponte",
+    "ea_id": "254826",
+    "ca": 55.5
+  },
+  {
+    "id": "edgar-hidalgo-ve",
+    "real_name": "Eduardo Herrera",
+    "ea_id": "260298",
+    "ca": 55.45
+  },
+  {
+    "id": "naygers-hoz-ve",
+    "real_name": "Nelson Hernández",
+    "ea_id": "252096",
+    "ca": 55.44444444444445
+  },
+  {
+    "id": "erick-valle-ec",
+    "real_name": "Eric Valencia",
+    "ea_id": "78103",
+    "ca": 55.44444444444444
+  },
+  {
+    "id": "danny-paton-ie",
+    "real_name": "Darragh Power",
+    "ea_id": "253760",
+    "ca": 55.44444444444444
+  },
+  {
+    "id": "halvor-sorlokk-no",
+    "real_name": "Henri Sørlie",
+    "ea_id": "72121",
+    "ca": 55.4
+  },
+  {
+    "id": "jacob-zawieschitzky-at",
+    "real_name": "Jakob Zickler",
+    "ea_id": "74984",
+    "ca": 55.3991
+  },
+  {
+    "id": "rocco-browne-ie",
+    "real_name": "Rhys Brennan",
+    "ea_id": "72986",
+    "ca": 55.3678
+  },
+  {
+    "id": "tomas-mathisen-aleesami-no",
+    "real_name": "Theodor Agelin",
+    "ea_id": "74730",
+    "ca": 55.33333333333334
+  },
+  {
+    "id": "travian-hopkins-us",
+    "real_name": "Taha Habroune",
+    "ea_id": "70155",
+    "ca": 55.2554
+  },
+  {
+    "id": "jon-vergara-ve",
+    "real_name": "Juan Vegas",
+    "ea_id": "77974",
+    "ca": 55.25
+  },
+  {
+    "id": "grant-bowery-uk",
+    "real_name": "George Birch",
+    "ea_id": "80232",
+    "ca": 55.22944588917783
+  },
+  {
+    "id": "antonito-losada-es",
+    "real_name": "Adri Lopes",
+    "ea_id": "75551",
+    "ca": 55.22222222222223
+  },
+  {
+    "id": "jeitroro-cuniju-ag",
+    "real_name": "Jalmaro Calvin",
+    "ea_id": "80082",
+    "ca": 55.19713942788557
+  },
+  {
+    "id": "afeez-asagidgbi-ng",
+    "real_name": "Abbati Abdullahi",
+    "ea_id": "76733",
+    "ca": 55.1944
+  },
+  {
+    "id": "kane-woolfenden-uk",
+    "real_name": "Kyle White",
+    "ea_id": "276927",
+    "ca": 55.1178
+  },
+  {
+    "id": "hermes-conde-ve",
+    "real_name": "Harrison Contreras",
+    "ea_id": "272330",
+    "ca": 55.05850585058506
+  },
+  {
+    "id": "elato-yihufa-at",
+    "real_name": "Erkin Yalcin",
+    "ea_id": "75740",
+    "ca": 55.01140228045608
+  },
+  {
+    "id": "aslak-kvile-rye-no",
+    "real_name": "Adrian Rønning",
+    "ea_id": "74923",
+    "ca": 54.95620000000001
+  },
+  {
+    "id": "shilow-anderson-uk",
+    "real_name": "Sebastian Auton",
+    "ea_id": "75302",
+    "ca": 54.95
+  },
+  {
+    "id": "kieffer-woodburn-wa",
+    "real_name": "Kai Whitmore",
+    "ea_id": "72953",
+    "ca": 54.94089408940894
+  },
+  {
+    "id": "ben-niko-de",
+    "real_name": "Ben Nink",
+    "ea_id": "279657",
+    "ca": 54.88888888888889
+  },
+  {
+    "id": "colm-connolly-ie",
+    "real_name": "Charlie Cummins",
+    "ea_id": "74164",
+    "ca": 54.88888888888889
+  },
+  {
+    "id": "james-forrester-ie",
+    "real_name": "Joshua Fitzpatrick",
+    "ea_id": "277345",
+    "ca": 54.8833
+  },
+  {
+    "id": "darragh-madden-ie",
+    "real_name": "Dean McMenamy",
+    "ea_id": "71148",
+    "ca": 54.88228822882287
+  },
+  {
+    "id": "rokas-saldana-us",
+    "real_name": "Ryan Sailor",
+    "ea_id": "267801",
+    "ca": 54.875
+  },
+  {
+    "id": "bryan-requena-ve",
+    "real_name": "Brayan Rodríguez",
+    "ea_id": "272373",
+    "ca": 54.875
+  },
+  {
+    "id": "henry-ihionvien-uk",
+    "real_name": "Harry Ibbitson",
+    "ea_id": "73737",
+    "ca": 54.7647
+  },
+  {
+    "id": "ossama-ehibhatiomhan-uk",
+    "real_name": "Owen Elding",
+    "ea_id": "277997",
+    "ca": 54.7068706870687
+  },
+  {
+    "id": "fikayo-stansfield-uk",
+    "real_name": "Freddie Sass",
+    "ea_id": "79203",
+    "ca": 54.66666666666668
+  },
+  {
+    "id": "zobel-zogba-fr",
+    "real_name": "Zakaria Ztouti",
+    "ea_id": "80554",
+    "ca": 54.64809999999999
+  },
+  {
+    "id": "norbert-majchrzak-pl",
+    "real_name": "Noah Mrosek",
+    "ea_id": "78559",
+    "ca": 54.57780000000001
+  },
+  {
+    "id": "khiry-habroune-us",
+    "real_name": "Keegan Hughes",
+    "ea_id": "273552",
+    "ca": 54.5625
+  },
+  {
+    "id": "baltazar-otamendi-ar",
+    "real_name": "Brandon Oviedo",
+    "ea_id": "75709",
+    "ca": 54.5625
+  },
+  {
+    "id": "shedrach-de-lammers-nl",
+    "real_name": "Sam de Laat",
+    "ea_id": "80556",
+    "ca": 54.52915291529153
+  },
+  {
+    "id": "juan-viscarra-bo",
+    "real_name": "Jaime Villamil",
+    "ea_id": "259617",
+    "ca": 54.44444444444444
+  },
+  {
+    "id": "naim-gaya-es",
+    "real_name": "Nico González",
+    "ea_id": "74556",
+    "ca": 54.4375
+  },
+  {
+    "id": "jorge-cacciabue-ar",
+    "real_name": "Jeremías Chavero",
+    "ea_id": "78077",
+    "ca": 54.4127
+  },
+  {
+    "id": "ibufe-oho-au",
+    "real_name": "Ivan Ozzi",
+    "ea_id": "75451",
+    "ca": 54.4119
+  },
+  {
+    "id": "ichiro-sakai-jp",
+    "real_name": "Issai Sakamoto",
+    "ea_id": "263496",
+    "ca": 54.35580000000001
+  },
+  {
+    "id": "ensar-zieler-de",
+    "real_name": "Emil Zorn",
+    "ea_id": "78522",
+    "ca": 54.35000000000001
+  },
+  {
+    "id": "zane-de-james-au",
+    "real_name": "Zachary De Jesus",
+    "ea_id": "276656",
+    "ca": 54.33333333333334
+  },
+  {
+    "id": "cristian-montanez-ve",
+    "real_name": "Chris Martinez",
+    "ea_id": "78176",
+    "ca": 54.31696339267853
+  },
+  {
+    "id": "joel-burgos-py",
+    "real_name": "Joaquín Bogarin",
+    "ea_id": "79421",
+    "ca": 54.3035
+  },
+  {
+    "id": "david-lisbie-uk",
+    "real_name": "Daeshon Lawrence",
+    "ea_id": "78298",
+    "ca": 54.2362
+  },
+  {
+    "id": "abdelnour-loris-n-gervais-fr",
+    "real_name": "Ange N'Gatta",
+    "ea_id": "277938",
+    "ca": 54.22222222222223
+  },
+  {
+    "id": "mateus-dornelly-uk",
+    "real_name": "Mamadou Diallo",
+    "ea_id": "75440",
+    "ca": 54.15000000000001
+  },
+  {
+    "id": "jordan-engelmann-de",
+    "real_name": "Jakob Engel",
+    "ea_id": "76066",
+    "ca": 54.125
+  },
+  {
+    "id": "thilo-kubler-de",
+    "real_name": "Tim Köhler",
+    "ea_id": "278751",
+    "ca": 54.125
+  },
+  {
+    "id": "shayden-sheaf-uk",
+    "real_name": "Shay Spencer",
+    "ea_id": "75407",
+    "ca": 54.125
+  },
+  {
+    "id": "joel-serrano-bo",
+    "real_name": "Jesús Sagredo",
+    "ea_id": "255798",
+    "ca": 54.11111111111111
+  },
+  {
+    "id": "kian-mountney-ie",
+    "real_name": "Kyle McDonagh",
+    "ea_id": "278642",
+    "ca": 54.11111111111111
+  },
+  {
+    "id": "tom-jeltsch-de",
+    "real_name": "Theo Janotta",
+    "ea_id": "270023",
+    "ca": 54.0625
+  },
+  {
+    "id": "suheyel-azevedo-de",
+    "real_name": "Samuel Althaus",
+    "ea_id": "76596",
+    "ca": 54
+  },
+  {
+    "id": "jannich-hojer-dk",
+    "real_name": "Jacob Haahr",
+    "ea_id": "247490",
+    "ca": 54
+  },
+  {
+    "id": "amin-bakeng-rogne-romsaas-no",
+    "real_name": "Andreas Bakeng-Rogne",
+    "ea_id": "72122",
+    "ca": 53.99939993999399
+  },
+  {
+    "id": "denilzon-rioja-bo",
+    "real_name": "Dico Roca",
+    "ea_id": "260275",
+    "ca": 53.88888888888889
+  },
+  {
+    "id": "luca-kudsk-dk",
+    "real_name": "Lukas Kirkegaard",
+    "ea_id": "278367",
+    "ca": 53.875
+  },
+  {
+    "id": "dakota-hoefsloot-au",
+    "real_name": "Diesel Herrington",
+    "ea_id": "272355",
+    "ca": 53.77777777777778
+  },
+  {
+    "id": "reno-wong-au",
+    "real_name": "Ryan White",
+    "ea_id": "75510",
+    "ca": 53.77777777777778
+  },
+  {
+    "id": "andre-vallys-dk",
+    "real_name": "Alberto Vogtmann",
+    "ea_id": "78910",
+    "ca": 53.77777777777778
+  },
+  {
+    "id": "emrecan-elmali-tr",
+    "real_name": "Emre Erdoğan",
+    "ea_id": "78543",
+    "ca": 53.701
+  },
+  {
+    "id": "celmiro-onelio-ar",
+    "real_name": "Cristian Ortíz",
+    "ea_id": "70709",
+    "ca": 53.625
+  },
+  {
+    "id": "fidencio-barrios-py",
+    "real_name": "Fernando Benítez",
+    "ea_id": "254754",
+    "ca": 53.625
+  },
+  {
+    "id": "liam-temple-ie",
+    "real_name": "Luke Turner",
+    "ea_id": "70744",
+    "ca": 53.5625
+  },
+  {
+    "id": "dioner-trompetera-ve",
+    "real_name": "Deivid Tegues",
+    "ea_id": "273583",
+    "ca": 53.52979999999999
+  },
+  {
+    "id": "mika-ohlenschlaeger-dk",
+    "real_name": "Mikkel Øxenberg",
+    "ea_id": "79957",
+    "ca": 53.5
+  },
+  {
+    "id": "macauley-turns-wa",
+    "real_name": "Matthew Turner",
+    "ea_id": "277586",
+    "ca": 53.45
+  },
+  {
+    "id": "tyrell-kilgour-uk",
+    "real_name": "Tom King",
+    "ea_id": "277860",
+    "ca": 53.41310000000001
+  },
+  {
+    "id": "rolando-torres-ec",
+    "real_name": "Rooney Troya",
+    "ea_id": "71795",
+    "ca": 53.4117411741174
+  },
+  {
+    "id": "fabio-lomb-de",
+    "real_name": "Finn Ludwig",
+    "ea_id": "79258",
+    "ca": 53.40000000000001
+  },
+  {
+    "id": "nils-serra-de",
+    "real_name": "Nick Seidel",
+    "ea_id": "74417",
+    "ca": 53.375
+  },
+  {
+    "id": "federico-silva-ar",
+    "real_name": "Facundo Sanchez",
+    "ea_id": "78076",
+    "ca": 53.35243524352435
+  },
+  {
+    "id": "gilmar-macias-ec",
+    "real_name": "Glendys Mina",
+    "ea_id": "266084",
+    "ca": 53.33333333333334
+  },
+  {
+    "id": "hiram-burrell-uk",
+    "real_name": "Henry Brown",
+    "ea_id": "77789",
+    "ca": 53.3137
+  },
+  {
+    "id": "jamir-vaca-bo",
+    "real_name": "Jhon Velásquez",
+    "ea_id": "71646",
+    "ca": 53.2702
+  },
+  {
+    "id": "sirlord-diehl-de",
+    "real_name": "Sammy Dudek",
+    "ea_id": "76918",
+    "ca": 53.23552355235523
+  },
+  {
+    "id": "jesse-o-scales-ie",
+    "real_name": "John O'Reilly-O'Sullivan",
+    "ea_id": "271556",
+    "ca": 53.22222222222223
+  },
+  {
+    "id": "ben-bruce-sc",
+    "real_name": "Ben Brannan",
+    "ea_id": "74149",
+    "ca": 53.22222222222223
+  },
+  {
+    "id": "joey-michel-brull-de",
+    "real_name": "Jan Becker",
+    "ea_id": "79803",
+    "ca": 53.18493698739748
+  },
+  {
+    "id": "maxime-ndiaye-fr",
+    "real_name": "Mathis N'Tessa",
+    "ea_id": "80240",
+    "ca": 53.15
+  },
+  {
+    "id": "bukayo-boateng-uk",
+    "real_name": "Billy Blacker",
+    "ea_id": "71129",
+    "ca": 53.1418
+  },
+  {
+    "id": "hassan-elder-au",
+    "real_name": "Haine Eames",
+    "ea_id": "73096",
+    "ca": 53.125
+  },
+  {
+    "id": "jacob-sjovold-no",
+    "real_name": "Jakob Swift",
+    "ea_id": "78057",
+    "ca": 53.11741174117412
+  },
+  {
+    "id": "levin-kubler-de",
+    "real_name": "Luka Kalandia",
+    "ea_id": "79380",
+    "ca": 52.99959995999599
+  },
+  {
+    "id": "adam-fryer-au",
+    "real_name": "Abdelelah Faisal",
+    "ea_id": "73109",
+    "ca": 52.9151
+  },
+  {
+    "id": "lenni-revell-uk",
+    "real_name": "Liam Roberts",
+    "ea_id": "76137",
+    "ca": 52.8515
+  },
+  {
+    "id": "stephan-buckley-ie",
+    "real_name": "Scott Brady",
+    "ea_id": "72988",
+    "ca": 52.78295659131826
+  },
+  {
+    "id": "emanuel-burgan-ar",
+    "real_name": "Elías Brito",
+    "ea_id": "77022",
+    "ca": 52.77777777777779
+  },
+  {
+    "id": "callum-barrett-ie",
+    "real_name": "Cian Byrne",
+    "ea_id": "272877",
+    "ca": 52.77777777777779
+  },
+  {
+    "id": "pacome-matondo-fr",
+    "real_name": "Pierre Mbemba",
+    "ea_id": "72028",
+    "ca": 52.6875
+  },
+  {
+    "id": "darragh-phillips-ie",
+    "real_name": "Daire Patton",
+    "ea_id": "278643",
+    "ca": 52.6875
+  },
+  {
+    "id": "will-duffy-ie",
+    "real_name": "Warren Davis",
+    "ea_id": "274456",
+    "ca": 52.66666666666666
+  },
+  {
+    "id": "agustin-richards-us",
+    "real_name": "Alexander Rando",
+    "ea_id": "69982",
+    "ca": 52.65
+  },
+  {
+    "id": "kenny-guadalupe-us",
+    "real_name": "Kyle Gabbidon",
+    "ea_id": "278164",
+    "ca": 52.65
+  },
+  {
+    "id": "arion-retre-au",
+    "real_name": "Ashton Rinaldo",
+    "ea_id": "74652",
+    "ca": 52.55
+  },
+  {
+    "id": "keelan-wright-sc",
+    "real_name": "Kieran Wilson",
+    "ea_id": "80233",
+    "ca": 52.5292
+  },
+  {
+    "id": "felix-rieder-at",
+    "real_name": "Fabian Rossdorfer",
+    "ea_id": "78795",
+    "ca": 52.5
+  },
+  {
+    "id": "lucas-colombo-ar",
+    "real_name": "Leonel Cardozo",
+    "ea_id": "74825",
+    "ca": 52.4375
+  },
+  {
+    "id": "guille-es",
+    "real_name": "Gabri",
+    "ea_id": "73394",
+    "ca": 52.33333333333334
+  },
+  {
+    "id": "genaro-torancio-ar",
+    "real_name": "Gonzalo Trindade",
+    "ea_id": "279174",
+    "ca": 52.32390000000001
+  },
+  {
+    "id": "josha-ebnoutalib-de",
+    "real_name": "Julian Etse",
+    "ea_id": "79218",
+    "ca": 52.3125
+  },
+  {
+    "id": "sinclair-thibaut-ie",
+    "real_name": "Sam Todd",
+    "ea_id": "235704",
+    "ca": 52.3125
+  },
+  {
+    "id": "luca-jefferies-wa",
+    "real_name": "Lee Jenkins",
+    "ea_id": "79202",
+    "ca": 52.3125
+  },
+  {
+    "id": "fabian-dickmann-it",
+    "real_name": "Federico Davi",
+    "ea_id": "74080",
+    "ca": 52.22222222222223
+  },
+  {
+    "id": "gary-mcnamara-ie",
+    "real_name": "Gareth McElroy",
+    "ea_id": "278511",
+    "ca": 52.1875
+  },
+  {
+    "id": "kian-charsley-ie",
+    "real_name": "Kieran Cruise",
+    "ea_id": "270706",
+    "ca": 52.1875
+  },
+  {
+    "id": "glenn-muirhead-sc",
+    "real_name": "George Morrison",
+    "ea_id": "78047",
+    "ca": 52.1875
+  },
+  {
+    "id": "frazer-piergianni-uk",
+    "real_name": "Frankie Phillips",
+    "ea_id": "78401",
+    "ca": 52.14999999999999
+  },
+  {
+    "id": "johan-dagga-soler-ve",
+    "real_name": "Juan Sánchez",
+    "ea_id": "75410",
+    "ca": 52.125
+  },
+  {
+    "id": "massiel-de-lovera-bo",
+    "real_name": "Marcelo de Lima",
+    "ea_id": "75362",
+    "ca": 52.11920000000001
+  },
+  {
+    "id": "cory-thibaut-ie",
+    "real_name": "Cillian Tollett",
+    "ea_id": "75447",
+    "ca": 52.11879999999999
+  },
+  {
+    "id": "cristian-curiel-ve",
+    "real_name": "Carlos Calzadilla",
+    "ea_id": "262752",
+    "ca": 52.11711171117111
+  },
+  {
+    "id": "saidt-azogue-bo",
+    "real_name": "Santiago Arce",
+    "ea_id": "260770",
+    "ca": 52.0625
+  },
+  {
+    "id": "kylian-mullin-uk",
+    "real_name": "Kyrell Malcolm",
+    "ea_id": "279236",
+    "ca": 52.05650000000001
+  },
+  {
+    "id": "mateus-whitfield-uk",
+    "real_name": "Max Woodford",
+    "ea_id": "279183",
+    "ca": 52.05
+  },
+  {
+    "id": "mike-gurgul-pl",
+    "real_name": "Michal Głogowski",
+    "ea_id": "76967",
+    "ca": 52
+  },
+  {
+    "id": "livu-uk",
+    "real_name": "Liam Oakes",
+    "ea_id": "74525",
+    "ca": 51.94059405940594
+  },
+  {
+    "id": "moveau-fr",
+    "real_name": "Matys Donavin",
+    "ea_id": "74732",
+    "ca": 51.875
+  },
+  {
+    "id": "rafiu-sadiq-ng",
+    "real_name": "Rilwanu Sarki",
+    "ea_id": "71653",
+    "ca": 51.8735
+  },
+  {
+    "id": "matty-ahui-woodhouse-uk",
+    "real_name": "Moses Alexander-Walker",
+    "ea_id": "78305",
+    "ca": 51.82449999999999
+  },
+  {
+    "id": "naygers-jaimes-ve",
+    "real_name": "Néstor Jiménez",
+    "ea_id": "271880",
+    "ca": 51.80496099219844
+  },
+  {
+    "id": "john-offord-uk",
+    "real_name": "Jake Oram",
+    "ea_id": "274479",
+    "ca": 51.8
+  },
+  {
+    "id": "adrien-noonan-ie",
+    "real_name": "Alex Nolan",
+    "ea_id": "267425",
+    "ca": 51.77777777777779
+  },
+  {
+    "id": "patrick-koutroumbis-au",
+    "real_name": "Pearson Kasawaya",
+    "ea_id": "75141",
+    "ca": 51.77777777777778
+  },
+  {
+    "id": "millenic-kelly-ie",
+    "real_name": "Matthew Kiernan",
+    "ea_id": "77430",
+    "ca": 51.77777777777778
+  },
+  {
+    "id": "zico-hill-uk",
+    "real_name": "Zachariah Hadi",
+    "ea_id": "73736",
+    "ca": 51.75000000000001
+  },
+  {
+    "id": "gianni-hamill-au",
+    "real_name": "Gus Hoefsloot",
+    "ea_id": "276187",
+    "ca": 51.65
+  },
+  {
+    "id": "gabriel-perri-de",
+    "real_name": "Gianluca Pelzer",
+    "ea_id": "79364",
+    "ca": 51.625
+  },
+  {
+    "id": "christopher-velazquez-ve",
+    "real_name": "Charly Vegas",
+    "ea_id": "81446",
+    "ca": 51.58999999999999
+  },
+  {
+    "id": "henry-simms-uk",
+    "real_name": "Harry Sidwell",
+    "ea_id": "74126",
+    "ca": 51.58775877587759
+  },
+  {
+    "id": "yahya-kanoute-dekoke-fr",
+    "real_name": "Yann Kembo Diantela",
+    "ea_id": "262070",
+    "ca": 51.5625
+  },
+  {
+    "id": "sandro-mora-py",
+    "real_name": "Sebastián Maldonado",
+    "ea_id": "259511",
+    "ca": 51.5625
+  },
+  {
+    "id": "musen-aobji-lae-no",
+    "real_name": "Martin Lye",
+    "ea_id": "78032",
+    "ca": 51.52895289528952
+  },
+  {
+    "id": "fahem-bellon-fr",
+    "real_name": "Florian Boulet",
+    "ea_id": "80744",
+    "ca": 51.51090218043608
+  },
+  {
+    "id": "thilo-neuer-de",
+    "real_name": "Tim Neubert",
+    "ea_id": "76794",
+    "ca": 51.4375
+  },
+  {
+    "id": "godfrey-okine-peters-uk",
+    "real_name": "Gbolahan Okewoye",
+    "ea_id": "279182",
+    "ca": 51.41134113411341
+  },
+  {
+    "id": "james-bakinson-uk",
+    "real_name": "Jack Blower",
+    "ea_id": "78411",
+    "ca": 51.375
+  },
+  {
+    "id": "henry-tanganga-uk",
+    "real_name": "Harry Tustin",
+    "ea_id": "78122",
+    "ca": 51.35313531353135
+  },
+  {
+    "id": "gaetano-barinaga-ar",
+    "real_name": "Gastón Bouhier",
+    "ea_id": "80074",
+    "ca": 51.35273527352734
+  },
+  {
+    "id": "isaias-videla-ar",
+    "real_name": "Ivo Visona",
+    "ea_id": "78268",
+    "ca": 51.33333333333334
+  },
+  {
+    "id": "anderson-baez-py",
+    "real_name": "Ángel Brizuela",
+    "ea_id": "76691",
+    "ca": 51.3125
+  },
+  {
+    "id": "phil-mcadam-uk",
+    "real_name": "Patrick Matejko",
+    "ea_id": "78412",
+    "ca": 51.25
+  },
+  {
+    "id": "craig-cowan-uk",
+    "real_name": "Connor Cook",
+    "ea_id": "72431",
+    "ca": 51.22222222222223
+  },
+  {
+    "id": "joelson-rivas-py",
+    "real_name": "Jonathan Ramos",
+    "ea_id": "77796",
+    "ca": 51.13039999999999
+  },
+  {
+    "id": "brendan-bouman-au",
+    "real_name": "Bailey Brandtman",
+    "ea_id": "70063",
+    "ca": 51.125
+  },
+  {
+    "id": "romal-diamond-uk",
+    "real_name": "Ryan Doherty",
+    "ea_id": "75514",
+    "ca": 51.125
+  },
+  {
+    "id": "isaac-alfaro-cl",
+    "real_name": "Ian Alegría",
+    "ea_id": "80616",
+    "ca": 51.03430686137227
+  },
+  {
+    "id": "cauley-etete-uk",
+    "real_name": "Corey Evans",
+    "ea_id": "278829",
+    "ca": 51.01150000000001
+  },
+  {
+    "id": "ezequiel-delpadre-py",
+    "real_name": "Eduardo Delmas",
+    "ea_id": "81473",
+    "ca": 51.0009
+  },
+  {
+    "id": "reda-forkel-de",
+    "real_name": "Robin Fabinski",
+    "ea_id": "79383",
+    "ca": 51.00000000000001
+  },
+  {
+    "id": "younes-hagemann-de",
+    "real_name": "Yannis Hör",
+    "ea_id": "78440",
+    "ca": 51
+  },
+  {
+    "id": "johnny-hoare-ie",
+    "real_name": "Jason Healy",
+    "ea_id": "75962",
+    "ca": 50.84999999999999
+  },
+  {
+    "id": "federico-borgo-ve",
+    "real_name": "Frankarlos Benítez",
+    "ea_id": "269251",
+    "ca": 50.75
+  },
+  {
+    "id": "sam-mcnally-ie",
+    "real_name": "Shea Malone",
+    "ea_id": "72715",
+    "ca": 50.6875
+  },
+  {
+    "id": "edilson-chancay-ec",
+    "real_name": "Elián Caicedo",
+    "ea_id": "77446",
+    "ca": 50.6484
+  },
+  {
+    "id": "adrien-nugent-ie",
+    "real_name": "Alex Noonan",
+    "ea_id": "77335",
+    "ca": 50.6
+  },
+  {
+    "id": "ivan-martinez-ec",
+    "real_name": "Ignacio Mosquera",
+    "ea_id": "71791",
+    "ca": 50.5625
+  },
+  {
+    "id": "logan-birch-uk",
+    "real_name": "Lucas Barnes",
+    "ea_id": "76261",
+    "ca": 50.5625
+  },
+  {
+    "id": "kevin-hudson-odoi-uk",
+    "real_name": "Kayden Hughes",
+    "ea_id": "74158",
+    "ca": 50.55555555555556
+  },
+  {
+    "id": "seheyi-ooperi-tr",
+    "real_name": "Ş. Öztürk",
+    "ea_id": "277763",
+    "ca": 50.5
+  },
+  {
+    "id": "millenic-mccormack-ie",
+    "real_name": "Matthew Murray",
+    "ea_id": "77436",
+    "ca": 50.4969
+  },
+  {
+    "id": "romeo-appiah-be",
+    "real_name": "Ryan Adewusi",
+    "ea_id": "80125",
+    "ca": 50.44520000000001
+  },
+  {
+    "id": "cory-rafferty-ie",
+    "real_name": "Conor Reynolds",
+    "ea_id": "278641",
+    "ca": 50.44444444444446
+  },
+  {
+    "id": "milosz-grzesik-pl",
+    "real_name": "Mateusz Głowiński",
+    "ea_id": "79830",
+    "ca": 50.42270000000001
+  },
+  {
+    "id": "tyrell-farrar-uk",
+    "real_name": "Tom Finch",
+    "ea_id": "276386",
+    "ca": 50.39999999999999
+  },
+  {
+    "id": "henrry-lovera-ve",
+    "real_name": "Heiber Linares",
+    "ea_id": "274897",
+    "ca": 50.33333333333334
+  },
+  {
+    "id": "geremias-lanza-ve",
+    "real_name": "Gustavo Lozano",
+    "ea_id": "276828",
+    "ca": 50.29452945294529
+  },
+  {
+    "id": "sergio-fretel-pe",
+    "real_name": "Sebastian Flores",
+    "ea_id": "81451",
+    "ca": 50.125
+  },
+  {
+    "id": "reiss-warren-uk",
+    "real_name": "Robson Woodcock",
+    "ea_id": "80347",
+    "ca": 50
+  },
+  {
+    "id": "illies-robin-fr",
+    "real_name": "Ibrahim Raache",
+    "ea_id": "80543",
+    "ca": 49.94430000000001
+  },
+  {
+    "id": "asger-stuker-dk",
+    "real_name": "Anders Sønderskov",
+    "ea_id": "71220",
+    "ca": 49.8888888888889
+  },
+  {
+    "id": "robbie-maher-ie",
+    "real_name": "Ronan Mansfield",
+    "ea_id": "78231",
+    "ca": 49.875
+  },
+  {
+    "id": "arlo-quigley-ie",
+    "real_name": "Adam Queally",
+    "ea_id": "71149",
+    "ca": 49.625
+  },
+  {
+    "id": "mohamed-borchgrevink-mork-no",
+    "real_name": "Mathias Myklebust",
+    "ea_id": "71860",
+    "ca": 49.625
+  },
+  {
+    "id": "francis-westbrooke-uk",
+    "real_name": "Freddy Willcox",
+    "ea_id": "275323",
+    "ca": 49.52935293529352
+  },
+  {
+    "id": "lucas-karacic-au",
+    "real_name": "Luka Kolic",
+    "ea_id": "73150",
+    "ca": 49.5
+  },
+  {
+    "id": "osman-akinyemi-uk",
+    "real_name": "Oliver Armstrong",
+    "ea_id": "77405",
+    "ca": 49.47074707470747
+  },
+  {
+    "id": "dylan-rogers-ie",
+    "real_name": "Daniel Ring",
+    "ea_id": "72037",
+    "ca": 49.4126
+  },
+  {
+    "id": "lucien-martin-uk",
+    "real_name": "Luca Moore",
+    "ea_id": "77298",
+    "ca": 49.41164116411641
+  },
+  {
+    "id": "zachary-duffy-ie",
+    "real_name": "Zach Dunne",
+    "ea_id": "279145",
+    "ca": 49.39980000000001
+  },
+  {
+    "id": "tobias-garrido-ar",
+    "real_name": "Thiago Gigena",
+    "ea_id": "77726",
+    "ca": 49.35290000000001
+  },
+  {
+    "id": "sam-devlin-au",
+    "real_name": "Sebastian Despotovski",
+    "ea_id": "78393",
+    "ca": 49.29382938293829
+  },
+  {
+    "id": "kavian-necovski-au",
+    "real_name": "Khoa Ngo",
+    "ea_id": "71988",
+    "ca": 49.1854
+  },
+  {
+    "id": "zane-lino-au",
+    "real_name": "Zach Lisolajski",
+    "ea_id": "70518",
+    "ca": 49
+  },
+  {
+    "id": "tyler-hamilton-ie",
+    "real_name": "Theo Hennessy",
+    "ea_id": "76094",
+    "ca": 49
+  },
+  {
+    "id": "lee-roy-borrie-nl",
+    "real_name": "Luca Blondeau",
+    "ea_id": "79037",
+    "ca": 49
+  },
+  {
+    "id": "malik-endeley-us",
+    "real_name": "Matthew Edwards",
+    "ea_id": "74622",
+    "ca": 49
+  },
+  {
+    "id": "arlo-nevin-ie",
+    "real_name": "AJ Nash",
+    "ea_id": "77434",
+    "ca": 48.95
+  },
+  {
+    "id": "jaziel-ragen-us",
+    "real_name": "Justin Reynolds",
+    "ea_id": "277619",
+    "ca": 48.88888888888889
+  },
+  {
+    "id": "facundo-otero-ve",
+    "real_name": "Franyer Oliveros",
+    "ea_id": "274525",
+    "ca": 48.77777777777779
+  },
+  {
+    "id": "etienne-adu-poku-uk",
+    "real_name": "Elicha Ahui",
+    "ea_id": "271099",
+    "ca": 48.75680000000001
+  },
+  {
+    "id": "alex-pinheiro-pt",
+    "real_name": "Afonso Patrão",
+    "ea_id": "77730",
+    "ca": 48.6875
+  },
+  {
+    "id": "paris-chrisene-uk",
+    "real_name": "Phil Croker",
+    "ea_id": "80135",
+    "ca": 48.625
+  },
+  {
+    "id": "jack-kellyman-uk",
+    "real_name": "Jenson Kilroy",
+    "ea_id": "79570",
+    "ca": 48.55
+  },
+  {
+    "id": "jaiden-ikonomidis-au",
+    "real_name": "Joshua Inserra",
+    "ea_id": "276622",
+    "ca": 48.33333333333334
+  },
+  {
+    "id": "morgan-ejaria-uk",
+    "real_name": "Marcus Etherington",
+    "ea_id": "75774",
+    "ca": 48.25
+  },
+  {
+    "id": "romal-mchugh-uk",
+    "real_name": "Rohat Matyar",
+    "ea_id": "78409",
+    "ca": 48
+  },
+  {
+    "id": "nick-bovalina-au",
+    "real_name": "Nathan Barrie",
+    "ea_id": "71563",
+    "ca": 47.8125
+  },
+  {
+    "id": "miqueas-rochet-uy",
+    "real_name": "Mateo Rivero",
+    "ea_id": "77356",
+    "ca": 47.75
+  },
+  {
+    "id": "alessandro-fretel-pe",
+    "real_name": "Arnold Flores",
+    "ea_id": "77586",
+    "ca": 47.66666666666667
+  },
+  {
+    "id": "qoton-maverley-au",
+    "real_name": "Quinn MacNicol",
+    "ea_id": "278158",
+    "ca": 47.47204720472047
+  },
+  {
+    "id": "lucien-yates-uk",
+    "real_name": "Leo Young",
+    "ea_id": "74125",
+    "ca": 47.3125
+  },
+  {
+    "id": "elliot-broome-uk",
+    "real_name": "Ellis Bates",
+    "ea_id": "78304",
+    "ca": 47.25
+  },
+  {
+    "id": "indiana-schewe-us",
+    "real_name": "Ian Smith",
+    "ea_id": "77660",
+    "ca": 46.998699869987
+  },
+  {
+    "id": "siriki-curtis-sc",
+    "real_name": "Sam Culbert",
+    "ea_id": "70483",
+    "ca": 46.53045304530452
+  },
+  {
+    "id": "robert-machuca-py",
+    "real_name": "Ronaldo Martínez",
+    "ea_id": "260140",
+    "ca": 46.5
+  },
+  {
+    "id": "wilson-jones-uk",
+    "real_name": "Will Johnson",
+    "ea_id": "279856",
+    "ca": 46.00000000000001
+  },
+  {
+    "id": "argel-franco-ve",
+    "real_name": "Ángel Figueroa",
+    "ea_id": "78175",
+    "ca": 45.74460000000001
+  },
+  {
+    "id": "oliver-sharp-sc",
+    "real_name": "Owen Stirton",
+    "ea_id": "74161",
+    "ca": 45.11111111111111
+  },
+  {
+    "id": "matt-keating-ie",
+    "real_name": "Max Kovalevskis",
+    "ea_id": "72106",
+    "ca": 45
+  },
+  {
+    "id": "ajowe-bepuzuta-ch",
+    "real_name": "Ashvin Balaruban",
+    "ea_id": "255378",
+    "ca": 44.55555555555556
+  },
+  {
+    "id": "alexis-akologo-bo",
+    "real_name": "Anderson Ayhuana",
+    "ea_id": "77656",
+    "ca": 43.875
+  },
+  {
+    "id": "seamus-mcgoldrick-ie",
+    "real_name": "Sean McCarthy",
+    "ea_id": "74123",
+    "ca": 43.84766953390678
+  },
+  {
+    "id": "anselmo-hamilton-ie",
+    "real_name": "Aaron Heaney",
+    "ea_id": "74353",
+    "ca": 43.75
+  },
+  {
+    "id": "shola-lookman-ng",
+    "real_name": "Samson Lawal",
+    "ea_id": "278606",
+    "ca": 43.625
+  },
+  {
+    "id": "anselmo-queally-ie",
+    "real_name": "Andrew Quinn",
+    "ea_id": "259300",
+    "ca": 43.37907581516303
+  },
+  {
+    "id": "fabricio-mellado-cl",
+    "real_name": "Francisco Montes",
+    "ea_id": "74979",
+    "ca": 43.125
+  },
+  {
+    "id": "steven-mollica-ve",
+    "real_name": "Sebastián Mendoza",
+    "ea_id": "78121",
+    "ca": 42.7053705370537
+  },
+  {
+    "id": "jay-ryan-ie",
+    "real_name": "James Roche",
+    "ea_id": "72568",
+    "ca": 42.22222222222223
+  },
+  {
+    "id": "simen-bakke-palumbo-no",
+    "real_name": "Storm Pettersen",
+    "ea_id": "278702",
+    "ca": 41.5
+  },
+  {
+    "id": "matthias-ndukwe-at",
+    "real_name": "Michael Neuner",
+    "ea_id": "79776",
+    "ca": 41.46814681468147
+  },
+  {
+    "id": "adam-ali-maluenda-se",
+    "real_name": "Alieu Atlee Manneh",
+    "ea_id": "72112",
+    "ca": 41.2942
+  }
+]

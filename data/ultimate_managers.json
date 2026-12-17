@@ -1,0 +1,1976 @@
+[
+  {
+    "id": "antonio-marcel-uy",
+    "real_name": "Alexander Medina",
+    "fictional_name": "Antonio Marcel",
+    "source": "reep_dob"
+  },
+  {
+    "id": "agostino-bonacci-ar",
+    "real_name": "Alfredo Jesús Berti",
+    "fictional_name": "Agostino Bonacci",
+    "source": "reep_dob"
+  },
+  {
+    "id": "camilo-tisera-ar",
+    "real_name": "Carlos Tevez",
+    "fictional_name": "Camilo Tisera",
+    "source": "reep_dob"
+  },
+  {
+    "id": "celias-unrein-ar",
+    "real_name": "Jesús Sillero",
+    "fictional_name": "Celias Unrein",
+    "source": "reep_sid"
+  },
+  {
+    "id": "diago-fretes-ar",
+    "real_name": "Mirjamol Qosimov",
+    "fictional_name": "Diago Fretes",
+    "source": "reep_sid"
+  },
+  {
+    "id": "estanislao-contin-ar",
+    "real_name": "Eduardo Coudet",
+    "fictional_name": "Estanislao Contín",
+    "source": "reep_dob"
+  },
+  {
+    "id": "fabio-strey-ar",
+    "real_name": "Facundo Sava",
+    "fictional_name": "Fabio Strey",
+    "source": "reep_sid"
+  },
+  {
+    "id": "fabricio-kahl-ar",
+    "real_name": "Frank Darío Kudelka",
+    "fictional_name": "Fabricio Kahl",
+    "source": "wikidata"
+  },
+  {
+    "id": "german-santini-ar",
+    "real_name": "Guillermo Barros Schelotto",
+    "fictional_name": "Germán Santini",
+    "source": "reep_sid"
+  },
+  {
+    "id": "inti-devecchi-ar",
+    "real_name": "Israel Damonte",
+    "fictional_name": "Inti Devecchi",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jeronimo-alario-ar",
+    "real_name": "Jorge Almirón",
+    "fictional_name": "Jerónimo Alario",
+    "source": "reep_dob"
+  },
+  {
+    "id": "leandro-ciccioli-mansilla-ar",
+    "real_name": "Leonardo Madelón",
+    "fictional_name": "Leandro Ciccioli Mansilla",
+    "source": "reep_dob"
+  },
+  {
+    "id": "marcelo-porro-ar",
+    "real_name": "Mauricio Pellegrino",
+    "fictional_name": "Marcelo Porro",
+    "source": "reep_sid"
+  },
+  {
+    "id": "nelson-degiovanni-ar",
+    "real_name": "Nicolás Diez",
+    "fictional_name": "Nelson Degiovanni",
+    "source": "reep_dob"
+  },
+  {
+    "id": "raul-zappacosta-ar",
+    "real_name": "Ricardo Zielinski",
+    "fictional_name": "Raúl Zappacosta",
+    "source": "reep_dob"
+  },
+  {
+    "id": "rolando-damonte-ingravidi-ar",
+    "real_name": "Rubén Darío Insúa",
+    "fictional_name": "Rolando Damonte Ingravidi",
+    "source": "wikidata"
+  },
+  {
+    "id": "williams-antonini-zenobio-ar",
+    "real_name": "Selim Ilgaz",
+    "fictional_name": "Williams Antonini Zenobio",
+    "source": "reep_sid"
+  },
+  {
+    "id": "joaquin-puch-varela-ar",
+    "real_name": "Juan Pablo Vojvoda",
+    "fictional_name": "Joaquín Puch Varela",
+    "source": "reep_dob"
+  },
+  {
+    "id": "osvaldo-hila-br",
+    "real_name": "Odair Hellmann",
+    "fictional_name": "Osvaldo Hila",
+    "source": "reep_dob"
+  },
+  {
+    "id": "estanislao-dionisio-ar",
+    "real_name": "Eduardo Domínguez",
+    "fictional_name": "Estanislao Dionisio",
+    "source": "reep_dob"
+  },
+  {
+    "id": "rayne-carrijo-br",
+    "real_name": "Alin Dudea",
+    "fictional_name": "Rayne Carrijo",
+    "source": "reep_sid"
+  },
+  {
+    "id": "felix-carraca-pt",
+    "real_name": "Franclim Carvalho",
+    "fictional_name": "Félix Carraça",
+    "source": "reep_dob"
+  },
+  {
+    "id": "flavio-dawhan-br",
+    "real_name": "Fernando Diniz",
+    "fictional_name": "Flavio Dawhan",
+    "source": "reep_dob"
+  },
+  {
+    "id": "adilson-jesus-pt",
+    "real_name": "Shinya Awatari",
+    "fictional_name": "Adilson Jesus",
+    "source": "reep_sid"
+  },
+  {
+    "id": "lagartinho-jaiminho-pt",
+    "real_name": "Leonardo Jardim",
+    "fictional_name": "Lagartinho Jaiminho",
+    "source": "wikidata"
+  },
+  {
+    "id": "reginaldo-giovane-br",
+    "real_name": "Rafael Guanaes",
+    "fictional_name": "Reginaldo Giovane",
+    "source": "reep_dob"
+  },
+  {
+    "id": "abdu-filipe-pt",
+    "real_name": "Abel Ferreira",
+    "fictional_name": "Abdu Filipe",
+    "source": "wikidata"
+  },
+  {
+    "id": "vivico-masson-br",
+    "real_name": "Vagner Mancini",
+    "fictional_name": "Vivico Masson",
+    "source": "reep_dob"
+  },
+  {
+    "id": "alan-cosmo-br",
+    "real_name": "Cuca",
+    "fictional_name": "Alan Cosmo",
+    "source": "wikidata"
+  },
+  {
+    "id": "alan-danielzinho-br",
+    "real_name": "Dorival Júnior",
+    "fictional_name": "Alan Danielzinho",
+    "source": "wikidata"
+  },
+  {
+    "id": "alan-carral-br",
+    "real_name": "Rintaro Yajima",
+    "fictional_name": "Alan Carral",
+    "source": "reep_sid"
+  },
+  {
+    "id": "caick-talison-br",
+    "real_name": "Mohammed Al-Owais",
+    "fictional_name": "Caick Talison",
+    "source": "reep_sid"
+  },
+  {
+    "id": "edivandro-baranha-br",
+    "real_name": "Eduardo Baptista",
+    "fictional_name": "Edivandro Baranha",
+    "source": "reep_dob"
+  },
+  {
+    "id": "thierri-chu-br",
+    "real_name": "Thiago Carpini",
+    "fictional_name": "Thierri Chú",
+    "source": "reep_dob"
+  },
+  {
+    "id": "darley-passos-br",
+    "real_name": "Kevin Ellis",
+    "fictional_name": "Darley Passos",
+    "source": "reep_sid"
+  },
+  {
+    "id": "mayk-benevenuto-br",
+    "real_name": "Bryan Carvallo Utreras",
+    "fictional_name": "Mayk Benevenuto",
+    "source": "reep_sid"
+  },
+  {
+    "id": "uchoa-lenza-br",
+    "real_name": "Daniel Fernández Fernández",
+    "fictional_name": "Uchoa Lenza",
+    "source": "reep_sid"
+  },
+  {
+    "id": "reginaldo-prior-br",
+    "real_name": "Dimitar Mitov",
+    "fictional_name": "Reginaldo Prior",
+    "source": "reep_sid"
+  },
+  {
+    "id": "alan-luccas-br",
+    "real_name": "Daniel Franco",
+    "fictional_name": "Alan Luccas",
+    "source": "reep_sid"
+  },
+  {
+    "id": "alan-rhuan-br",
+    "real_name": "Leonardo Godoy",
+    "fictional_name": "Alan Rhuan",
+    "source": "reep_sid"
+  },
+  {
+    "id": "welberty-de-michell-br",
+    "real_name": "Hayato Nukui",
+    "fictional_name": "Welberty de Michell",
+    "source": "reep_sid"
+  },
+  {
+    "id": "luann-gleydisson-br",
+    "real_name": "Luca Ravanelli",
+    "fictional_name": "Luann Gleydisson",
+    "source": "reep_sid"
+  },
+  {
+    "id": "patric-klayvert-br",
+    "real_name": "Leonardo Capezzi",
+    "fictional_name": "Patric Klayvert",
+    "source": "reep_sid"
+  },
+  {
+    "id": "jhony-sobral-crystopher-br",
+    "real_name": "Youssef Aït Bennasser",
+    "fictional_name": "Jhony Sobral Crystopher",
+    "source": "reep_sid"
+  },
+  {
+    "id": "alan-azzi-br",
+    "real_name": "Alon Netzer",
+    "fictional_name": "Alan Azzi",
+    "source": "reep_sid"
+  },
+  {
+    "id": "jonas-cerisoli-arilson-da-sobral-br",
+    "real_name": "Niklas Jokelainen",
+    "fictional_name": "Jonas Cerisoli Arilson da Sobral",
+    "source": "reep_sid"
+  },
+  {
+    "id": "francisco-crecci-br",
+    "real_name": "Andriy Klishchuk",
+    "fictional_name": "Francisco Crecci",
+    "source": "reep_sid"
+  },
+  {
+    "id": "wellerson-dede-br",
+    "real_name": "Frenkie de Jong",
+    "fictional_name": "Wellerson Dedé",
+    "source": "reep_sid"
+  },
+  {
+    "id": "patric-holanda-musse-br",
+    "real_name": "Petros Kanakoudis",
+    "fictional_name": "Patric Holanda Musse",
+    "source": "reep_sid"
+  },
+  {
+    "id": "airton-felisberto-br",
+    "real_name": "Argel Fuchs",
+    "fictional_name": "Airton Felisberto",
+    "source": "reep_sid"
+  },
+  {
+    "id": "romailson-fuhr-br",
+    "real_name": "Rayan Yaslam",
+    "fictional_name": "Romailson Führ",
+    "source": "reep_sid"
+  },
+  {
+    "id": "romailson-lotto-guerreiro-da-sobral-br",
+    "real_name": "Dwayne Leo",
+    "fictional_name": "Romailson Lotto Guerreiro da Sobral",
+    "source": "reep_sid"
+  },
+  {
+    "id": "gleydisson-nink-br",
+    "real_name": "Carlos Chávez Ospina",
+    "fictional_name": "Gleydisson Nink",
+    "source": "reep_sid"
+  },
+  {
+    "id": "camargo-rene-chiqueti-br",
+    "real_name": "Danny Robinson",
+    "fictional_name": "Camargo Renê Chiqueti",
+    "source": "reep_sid"
+  },
+  {
+    "id": "lipe-furlan-br",
+    "real_name": "Vincent Marchetti",
+    "fictional_name": "Lipe Furlan",
+    "source": "reep_sid"
+  },
+  {
+    "id": "adsson-maldinni-br",
+    "real_name": "Marco Aurélio de Oliveira",
+    "fictional_name": "Adsson Maldinni",
+    "source": "wikidata"
+  },
+  {
+    "id": "arijon-bethke-de",
+    "real_name": "Alexander Blessin",
+    "fictional_name": "Arijon Bethke",
+    "source": "wikidata"
+  },
+  {
+    "id": "christopher-ingolitsch-at",
+    "real_name": "Christian Ilzer",
+    "fictional_name": "Christopher Ingolitsch",
+    "source": "wikidata"
+  },
+  {
+    "id": "jerik-stuhlmacher-de",
+    "real_name": "Julian Schuster",
+    "fictional_name": "Jerik Stuhlmacher",
+    "source": "wikidata"
+  },
+  {
+    "id": "malek-pruhs-de",
+    "real_name": "Merlin Polzin",
+    "fictional_name": "Malek Pruhs",
+    "source": "wikidata"
+  },
+  {
+    "id": "nediljko-kulenovic-hr",
+    "real_name": "Niko Kovač",
+    "fictional_name": "Nediljko Kulenović",
+    "source": "wikidata"
+  },
+  {
+    "id": "preston-soederhuizen-nl",
+    "real_name": "Paul Simonis",
+    "fictional_name": "Preston Soederhuizen",
+    "source": "reep_dob"
+  },
+  {
+    "id": "silas-wekesser-de",
+    "real_name": "Sandro Wagner",
+    "fictional_name": "Silas Wekesser",
+    "source": "reep_dob"
+  },
+  {
+    "id": "seen-hetzsch-de",
+    "real_name": "Sebastian Hoeneß",
+    "fictional_name": "Seen Hetzsch",
+    "source": "wikidata"
+  },
+  {
+    "id": "viktor-kutlu-be",
+    "real_name": "Vincent Kompany",
+    "fictional_name": "Viktor Kutlu",
+    "source": "wikidata"
+  },
+  {
+    "id": "mattia-dybala-ar",
+    "real_name": "Martín Demichelis",
+    "fictional_name": "Mattia Dybala",
+    "source": "wikidata"
+  },
+  {
+    "id": "andreas-hamzic-at",
+    "real_name": "Adi Hütter",
+    "fictional_name": "Andreas. Hamzić",
+    "source": "wikidata"
+  },
+  {
+    "id": "eryk-polak-pl",
+    "real_name": "Eugen Polanski",
+    "fictional_name": "Eryk Polak",
+    "source": "reep_dob"
+  },
+  {
+    "id": "diago-pintos-scarpino-ar",
+    "real_name": "Diego Simeone",
+    "fictional_name": "Diago Pintos Scarpino",
+    "source": "wikidata"
+  },
+  {
+    "id": "antony-letizia-it",
+    "real_name": "Alessio Lisci",
+    "fictional_name": "Antony Letizia",
+    "source": "reep_dob"
+  },
+  {
+    "id": "cristian-gutierrez-goudani-es",
+    "real_name": "Claudio Giráldez González",
+    "fictional_name": "Cristian Gutiérrez Goudani",
+    "source": "wikidata"
+  },
+  {
+    "id": "egiluz-svensson-albiach-es",
+    "real_name": "Eder Sarabia",
+    "fictional_name": "Isma Sangalli",
+    "source": "wikidata"
+  },
+  {
+    "id": "hendrick-duhring-fischer-de",
+    "real_name": "Hansi Flick",
+    "fictional_name": "Hendrick Dühring Fischer",
+    "source": "wikidata"
+  },
+  {
+    "id": "juanmi-badia-jairo-es",
+    "real_name": "José Bordalás",
+    "fictional_name": "Juanmi Badia Jairo",
+    "source": "wikidata"
+  },
+  {
+    "id": "juanlu-corredera-fanne-es",
+    "real_name": "Julián Calero Fernández",
+    "fictional_name": "Juanlu Corredera Fanne",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jauregi-aitor-edgar-es",
+    "real_name": "Jagoba Arrasate",
+    "fictional_name": "Babacar Femenía",
+    "source": "wikidata"
+  },
+  {
+    "id": "vlade-pavlovic-rs",
+    "real_name": "Veljko Paunović",
+    "fictional_name": "Vlade Pavlović",
+    "source": "reep_dob"
+  },
+  {
+    "id": "israel-pena-sangalli-es",
+    "real_name": "Iñigo Pérez",
+    "fictional_name": "Israel Peña Sangalli",
+    "source": "wikidata"
+  },
+  {
+    "id": "mateo-llanten-puch-cl",
+    "real_name": "Manuel Pellegrini",
+    "fictional_name": "Mateo Llantén Puch",
+    "source": "wikidata"
+  },
+  {
+    "id": "jaiminho-medeiro-pt",
+    "real_name": "José Mourinho",
+    "fictional_name": "Jaiminho Medeiro",
+    "source": "wikidata"
+  },
+  {
+    "id": "mauricio-johnston-albertengo-ar",
+    "real_name": "Matías Almendra",
+    "fictional_name": "Mauricio Johnston Albertengo",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ekin-toppmoller-de",
+    "real_name": "Edin Terzić",
+    "fictional_name": "Ekin Toppmöller",
+    "source": "wikidata"
+  },
+  {
+    "id": "paulo-mihailovic-us",
+    "real_name": "Pellegrino Matarazzo",
+    "fictional_name": "Paulo Mihailovic",
+    "source": "wikidata"
+  },
+  {
+    "id": "bicho-soriano-jauregizar-es",
+    "real_name": "Beñat San José",
+    "fictional_name": "Bicho Soriano Jauregizar",
+    "source": "wikidata"
+  },
+  {
+    "id": "lucas-gamez-pepelu-es",
+    "real_name": "Luis García Plaza",
+    "fictional_name": "Lucas Gámez Pepelu",
+    "source": "wikidata"
+  },
+  {
+    "id": "domenico-adamo-it",
+    "real_name": "Davide Ancelotti",
+    "fictional_name": "Domenico Adamo",
+    "source": "wikidata"
+  },
+  {
+    "id": "florent-hbouch-fr",
+    "real_name": "Franck Haise",
+    "fictional_name": "Florent Hbouch",
+    "source": "reep_dob"
+  },
+  {
+    "id": "lee-ramsay-uk",
+    "real_name": "Liam Rosenior",
+    "fictional_name": "Lee Ramsay",
+    "source": "wikidata"
+  },
+  {
+    "id": "latasa-elejalde-es",
+    "real_name": "Luis Enrique",
+    "fictional_name": "Lamine Zarraga",
+    "source": "wikidata"
+  },
+  {
+    "id": "lucas-montez-carvalhito-pt",
+    "real_name": "Luís Manuel Ferreira de Castro",
+    "fictional_name": "Lucas Montez Carvalhito",
+    "source": "wikidata"
+  },
+  {
+    "id": "pite-figueiredo-pt",
+    "real_name": "Paulo Fonseca",
+    "fictional_name": "Pité Figueiredo",
+    "source": "wikidata"
+  },
+  {
+    "id": "benzema-goncalves-fr",
+    "real_name": "Bruno Génésio",
+    "fictional_name": "Yvan Goncalves",
+    "source": "wikidata"
+  },
+  {
+    "id": "favero-lopes-br",
+    "real_name": "Filipe Luís",
+    "fictional_name": "Favero Lopes",
+    "source": "wikidata"
+  },
+  {
+    "id": "igor-jurak-hr",
+    "real_name": "Ivan Jurić",
+    "fictional_name": "Igor Jurak",
+    "source": "wikidata"
+  },
+  {
+    "id": "valerio-immobile-it",
+    "real_name": "Vincenzo Italiano",
+    "fictional_name": "Valerio Immobile",
+    "source": "reep_dob"
+  },
+  {
+    "id": "fabrizio-prati-it",
+    "real_name": "Fabio Pisacane",
+    "fictional_name": "Fabrizio Prati",
+    "source": "wikidata"
+  },
+  {
+    "id": "chapela-femenia-es",
+    "real_name": "Cesc Fàbregas",
+    "fictional_name": "Jonny Raya",
+    "source": "wikidata"
+  },
+  {
+    "id": "domenico-ndour-it",
+    "real_name": "Davide Nicola",
+    "fictional_name": "Domenico Ndour",
+    "source": "wikidata"
+  },
+  {
+    "id": "peyo-vitelli-fr",
+    "real_name": "Patrick Vieira",
+    "fictional_name": "Peyo Vitelli",
+    "source": "reep_dob"
+  },
+  {
+    "id": "pierluigi-zaro-it",
+    "real_name": "Paolo Zanetti",
+    "fictional_name": "Pierluigi Zaro",
+    "source": "wikidata"
+  },
+  {
+    "id": "camacho-colin-ro",
+    "real_name": "Cristian Chivu",
+    "fictional_name": "Ionuţ Mihăilă",
+    "source": "wikidata"
+  },
+  {
+    "id": "ivan-topic-hr",
+    "real_name": "Igor Tudor",
+    "fictional_name": "Ivan Topić",
+    "source": "reep_dob"
+  },
+  {
+    "id": "michael-sgarbi-it",
+    "real_name": "Maurizio Sarri",
+    "fictional_name": "Michael Sgarbi",
+    "source": "wikidata"
+  },
+  {
+    "id": "emanuel-di-fortini-it",
+    "real_name": "Eusebio Di Francesco",
+    "fictional_name": "Emanuel di Fortini",
+    "source": "reep_dob"
+  },
+  {
+    "id": "mario-anderson-it",
+    "real_name": "Massimiliano Allegri",
+    "fictional_name": "Mario Anderson",
+    "source": "wikidata"
+  },
+  {
+    "id": "arturo-chiesa-it",
+    "real_name": "Antonio Conte",
+    "fictional_name": "Arturo Chiesa",
+    "source": "reep_dob"
+  },
+  {
+    "id": "alessio-grosso-it",
+    "real_name": "Alberto Gilardino",
+    "fictional_name": "Alessio Grosso",
+    "source": "wikidata"
+  },
+  {
+    "id": "gianluigi-pizzignacco-gnonto-it",
+    "real_name": "Gian Piero Gasperini",
+    "fictional_name": "Gianluigi Pizzignacco Gnonto",
+    "source": "wikidata"
+  },
+  {
+    "id": "fabrizio-gelli-it",
+    "real_name": "Fabio Grosso",
+    "fictional_name": "Fabrizio Gelli",
+    "source": "reep_dob"
+  },
+  {
+    "id": "manolo-bisoli-it",
+    "real_name": "Marco Baroni",
+    "fictional_name": "Manolo Bisoli",
+    "source": "reep_dob"
+  },
+  {
+    "id": "lorenzo-shaarawy-it",
+    "real_name": "Luciano Spalletti",
+    "fictional_name": "Lorenzo Shaarawy",
+    "source": "wikidata"
+  },
+  {
+    "id": "diego-toloi-it",
+    "real_name": "Domenico Tedesco",
+    "fictional_name": "Diego Tolói",
+    "source": "reep_dob"
+  },
+  {
+    "id": "renato-amador-pt",
+    "real_name": "Ruben Amorim",
+    "fictional_name": "Renato Amador",
+    "source": "wikidata"
+  },
+  {
+    "id": "giovanni-gabbia-it",
+    "real_name": "Gennaro Gattuso",
+    "fictional_name": "Giovanni Gabbia",
+    "source": "wikidata"
+  },
+  {
+    "id": "antonino-artioli-it",
+    "real_name": "Alberto Aquilani",
+    "fictional_name": "Antonino Artioli",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ivan-adorante-it",
+    "real_name": "Ignazio Abate",
+    "fictional_name": "Ivan Adorante",
+    "source": "wikidata"
+  },
+  {
+    "id": "dimitri-de-ruggeri-it",
+    "real_name": "Daniele De Rossi",
+    "fictional_name": "Dimitri De Ruggeri",
+    "source": "wikidata"
+  },
+  {
+    "id": "gaetano-shaarawy-it",
+    "real_name": "Giovanni Stroppa",
+    "fictional_name": "Gaetano Shaarawy",
+    "source": "reep_dob"
+  },
+  {
+    "id": "michael-artistico-it",
+    "real_name": "Massimiliano Alvini",
+    "fictional_name": "Michael Artistico",
+    "source": "reep_dob"
+  },
+  {
+    "id": "brian-lopes-pt",
+    "real_name": "Bruno Lage",
+    "fictional_name": "Brian Lopes",
+    "source": "reep_dob"
+  },
+  {
+    "id": "brian-pedrito-pt",
+    "real_name": "Bruno Pinheiro",
+    "fictional_name": "Brian Pedrito",
+    "source": "reep_dob"
+  },
+  {
+    "id": "claude-carvalhito-pt",
+    "real_name": "Custódio Castro",
+    "fictional_name": "Claude Carvalhito",
+    "source": "reep_dob"
+  },
+  {
+    "id": "filippo-furlanetto-it",
+    "real_name": "Francesco Farioli",
+    "fictional_name": "Filippo Furlanetto",
+    "source": "wikidata"
+  },
+  {
+    "id": "teles-marie-pt",
+    "real_name": "Tiago Margarido",
+    "fictional_name": "Teles Marie",
+    "source": "reep_dob"
+  },
+  {
+    "id": "vivaldo-braganca-da-cafe-pt",
+    "real_name": "Vasco Botelho da Costa",
+    "fictional_name": "Vivaldo Bragança da Café",
+    "source": "wikidata"
+  },
+  {
+    "id": "vivaldo-silveira-pt",
+    "real_name": "Vasco Seabra",
+    "fictional_name": "Vivaldo Silveira",
+    "source": "reep_dob"
+  },
+  {
+    "id": "mateus-sousa-pt",
+    "real_name": "Marco Silva",
+    "fictional_name": "Mateus Sousa",
+    "source": "wikidata"
+  },
+  {
+    "id": "aaron-nesbitt-sc",
+    "real_name": "Alex Neil",
+    "fictional_name": "Aaron Nesbitt",
+    "source": "reep_sid"
+  },
+  {
+    "id": "abel-aguado-es",
+    "real_name": "Álvaro Arbeloa",
+    "fictional_name": "Abel Aguado",
+    "source": "wikidata"
+  },
+  {
+    "id": "ansu-isi-es",
+    "real_name": "Andoni Iraola",
+    "fictional_name": "Ansu Isi",
+    "source": "wikidata"
+  },
+  {
+    "id": "diego-fabinski-de",
+    "real_name": "Daniel Farke",
+    "fictional_name": "Diego Fabinski",
+    "source": "wikidata"
+  },
+  {
+    "id": "doak-morrison-sc",
+    "real_name": "David Moyes",
+    "fictional_name": "Doak Morrison",
+    "source": "wikidata"
+  },
+  {
+    "id": "emanuele-marchizza-it",
+    "real_name": "Enzo Maresca",
+    "fictional_name": "Emanuele Marchizza",
+    "source": "wikidata"
+  },
+  {
+    "id": "fridolin-hinnenkamp-de",
+    "real_name": "Fabian Hürzeler",
+    "fictional_name": "Fridolin Hinnenkamp",
+    "source": "wikidata"
+  },
+  {
+    "id": "frankie-lingard-uk",
+    "real_name": "Frank Lampard",
+    "fictional_name": "Frankie Lingard",
+    "source": "wikidata"
+  },
+  {
+    "id": "george-adebayo-rowling-uk",
+    "real_name": "Gareth Ainsworth",
+    "fictional_name": "George Adebayo-Rowling",
+    "source": "reep_sid"
+  },
+  {
+    "id": "garrity-o-nketiah-uk",
+    "real_name": "Gary O'Neil",
+    "fictional_name": "Garrity O Nketiah",
+    "source": "wikidata"
+  },
+  {
+    "id": "gabriel-armer-sc",
+    "real_name": "Graham Alexander",
+    "fictional_name": "Gabriel Armer",
+    "source": "reep_sid"
+  },
+  {
+    "id": "gatlin-phillips-uk",
+    "real_name": "Graham Potter",
+    "fictional_name": "Gatlin Phillips",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jadon-moore-uk",
+    "real_name": "James Husband",
+    "fictional_name": "Jadon Moore",
+    "source": "reep_sid"
+  },
+  {
+    "id": "kevin-azaz-ie",
+    "real_name": "Keith Andrews",
+    "fictional_name": "Kevin Azaz",
+    "source": "wikidata"
+  },
+  {
+    "id": "kerim-henriksson-se",
+    "real_name": "Mehdi Badrlou",
+    "fictional_name": "Kerim Henriksson",
+    "source": "reep_sid"
+  },
+  {
+    "id": "louie-balcombe-uk",
+    "real_name": "Rene Seebacher",
+    "fictional_name": "Louie Balcombe",
+    "source": "reep_sid"
+  },
+  {
+    "id": "lee-mccabe-uk",
+    "real_name": "Nanda Kyaw",
+    "fictional_name": "Lee McCabe",
+    "source": "reep_sid"
+  },
+  {
+    "id": "mirek-pastenes-ni",
+    "real_name": "Matthew Woo Ling",
+    "fictional_name": "Louis Gallagher",
+    "source": "reep_sid"
+  },
+  {
+    "id": "mark-barlaser-uk",
+    "real_name": "Tomáš Souček",
+    "fictional_name": "Mark Barlaser",
+    "source": "reep_sid"
+  },
+  {
+    "id": "mickey-cleverley-uk",
+    "real_name": "Michael Carrick",
+    "fictional_name": "Mickey Cleverley",
+    "source": "reep_dob"
+  },
+  {
+    "id": "mickey-dornelly-uk",
+    "real_name": "Kiatprawut Saiwaeo",
+    "fictional_name": "Mickey Dornelly",
+    "source": "reep_sid"
+  },
+  {
+    "id": "marvin-atienza-es",
+    "real_name": "Mikel Arteta",
+    "fictional_name": "Marvin Atienza",
+    "source": "wikidata"
+  },
+  {
+    "id": "osimuja-godubu-at",
+    "real_name": "Oliver Glasner",
+    "fictional_name": "Osimujä Gödübu",
+    "source": "wikidata"
+  },
+  {
+    "id": "romain-le-billemaz-fr",
+    "real_name": "Régis Le Bris",
+    "fictional_name": "Romain le Billemaz",
+    "source": "wikidata"
+  },
+  {
+    "id": "romano-de-zampano-it",
+    "real_name": "Roberto De Zerbi",
+    "fictional_name": "Romano de Zampano",
+    "source": "wikidata"
+  },
+  {
+    "id": "shawn-lynch-uk",
+    "real_name": "Tsubasa Shibuya",
+    "fictional_name": "Shawn Lynch",
+    "source": "reep_sid"
+  },
+  {
+    "id": "shawn-piesold-uk",
+    "real_name": "Scott Parker",
+    "fictional_name": "Shawn Piesold",
+    "source": "reep_dob"
+  },
+  {
+    "id": "samet-joecio-ba",
+    "real_name": "Sergej Jakirović",
+    "fictional_name": "Ademin Cvjetinović",
+    "source": "wikidata"
+  },
+  {
+    "id": "urko-egiluz-es",
+    "real_name": "Unai Emery",
+    "fictional_name": "Urko Egiluz",
+    "source": "wikidata"
+  },
+  {
+    "id": "vitinha-pinheiro-pt",
+    "real_name": "Vítor Pereira",
+    "fictional_name": "Vitinha Pinheiro",
+    "source": "reep_dob"
+  },
+  {
+    "id": "xavi-alba-osazuwa-es",
+    "real_name": "Xabi Alonso",
+    "fictional_name": "Xavi Alba Osazuwa",
+    "source": "wikidata"
+  },
+  {
+    "id": "marko-reitz-de",
+    "real_name": "Marco Rose",
+    "fictional_name": "Marko Reitz",
+    "source": "wikidata"
+  },
+  {
+    "id": "paul-sifflet-fr",
+    "real_name": "Pierre Sage",
+    "fictional_name": "Paul Sifflet",
+    "source": "reep_dob"
+  },
+  {
+    "id": "marko-janes-de",
+    "real_name": "Matthias Jaissle",
+    "fictional_name": "Marko Janeš",
+    "source": "wikidata"
+  },
+  {
+    "id": "yilo-tuze-ci",
+    "real_name": "Yaya Touré",
+    "fictional_name": "Yilo Tuze",
+    "source": "reep_dob"
+  },
+  {
+    "id": "vouel-deloraor-lt",
+    "real_name": "Valdas Dambrauskas",
+    "fictional_name": "Vouel Deloraor",
+    "source": "reep_dob"
+  },
+  {
+    "id": "visaldo-celmiro-pt",
+    "real_name": "Vítor Campelos",
+    "fictional_name": "Visaldo Celmiro",
+    "source": "reep_dob"
+  },
+  {
+    "id": "roi-kahaho-il",
+    "real_name": "Ran Kojok",
+    "fictional_name": "Roi Kahaho",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jale-valmiro-es",
+    "real_name": "Julio Velázquez",
+    "fictional_name": "Jale Valmiro",
+    "source": "reep_dob"
+  },
+  {
+    "id": "cumeis-kispe-gr",
+    "real_name": "Christos Kontis",
+    "fictional_name": "Cumeis Kispe",
+    "source": "reep_dob"
+  },
+  {
+    "id": "hufina-sasen-bala-no",
+    "real_name": "Henning Berg",
+    "fictional_name": "Hufina Säsen Balå",
+    "source": "reep_dob"
+  },
+  {
+    "id": "vajazu-majjovesapo-ba",
+    "real_name": "Vinko Marinović",
+    "fictional_name": "Vajazu Majjovesapo",
+    "source": "reep_dob"
+  },
+  {
+    "id": "hazafa-yibuzi-bg",
+    "real_name": "Hristo Yanev",
+    "fictional_name": "Hažafa Yibuzi",
+    "source": "reep_dob"
+  },
+  {
+    "id": "nuteja-degasi-al",
+    "real_name": "Nevil Dede",
+    "fictional_name": "Nuteja Degasi",
+    "source": "reep_dob"
+  },
+  {
+    "id": "akofo-dazusemu-ua",
+    "real_name": "Andriy Demchenko",
+    "fictional_name": "Akofo Dazusemu",
+    "source": "reep_dob"
+  },
+  {
+    "id": "fade-olmiro-es",
+    "real_name": "Felip Ortiz",
+    "fictional_name": "Fade Olmiro",
+    "source": "reep_dob"
+  },
+  {
+    "id": "lazi-kacki-cz",
+    "real_name": "Luboš Kozel",
+    "fictional_name": "Lazi Kacki",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ryipre-uniduzato-kz",
+    "real_name": "Rafael Urazbakhtin",
+    "fictional_name": "Ryipre Uniduzato",
+    "source": "reep_dob"
+  },
+  {
+    "id": "zifubi-seic-hr",
+    "real_name": "Željko Sopić",
+    "fictional_name": "Žifubi Seić",
+    "source": "reep_dob"
+  },
+  {
+    "id": "juvi-monelio-padenio-es",
+    "real_name": "Juan Manuel Pavón",
+    "fictional_name": "Juvi Monelio Padenio",
+    "source": "reep_dob"
+  },
+  {
+    "id": "mokamo-coha-tutufu-ch",
+    "real_name": "Mattia Croci-Torti",
+    "fictional_name": "Mökamö Cöha-Tutufu",
+    "source": "reep_dob"
+  },
+  {
+    "id": "roravio-marenio-da-sima-so-pisa-pt",
+    "real_name": "Ricardo Sá Pinto",
+    "fictional_name": "Roravio Marenio Da Sima So Pisa",
+    "source": "reep_dob"
+  },
+  {
+    "id": "akuek-gohesi-sk",
+    "real_name": "Adrián Guľa",
+    "fictional_name": "Akuek Góhesi",
+    "source": "reep_dob"
+  },
+  {
+    "id": "tochi-faghir-dk",
+    "real_name": "Thomas Frank",
+    "fictional_name": "Tochi Faghir",
+    "source": "wikidata"
+  },
+  {
+    "id": "matco-pelozo-ar",
+    "real_name": "Mauricio Pochettino",
+    "fictional_name": "Matco Pelozo",
+    "source": "wikidata"
+  },
+  {
+    "id": "aaron-hermoso-es",
+    "real_name": "Antonio Hidalgo",
+    "fictional_name": "Aarón Hermoso",
+    "source": "wikidata"
+  },
+  {
+    "id": "javi-fati-fontan-aguilar-es",
+    "real_name": "Juan Francisco Funes Arjona",
+    "fictional_name": "Javi Fati Fontán Aguilar",
+    "source": "wikidata"
+  },
+  {
+    "id": "julian-arroyo-mx",
+    "real_name": "Javier Aguirre",
+    "fictional_name": "Julian Arroyo",
+    "source": "wikidata"
+  },
+  {
+    "id": "maicol-arro-ar",
+    "real_name": "Martín Anselmi",
+    "fictional_name": "Maicol Arro",
+    "source": "wikidata"
+  },
+  {
+    "id": "jonny-alonso-llonch-mendes-es",
+    "real_name": "José Alberto López Menéndez",
+    "fictional_name": "Jonny Alonso Llonch Mendes",
+    "source": "wikidata"
+  },
+  {
+    "id": "lalo-galilea-franquesa-es",
+    "real_name": "Luis García Fernández",
+    "fictional_name": "Lalo Galilea Franquesa",
+    "source": "reep_dob"
+  },
+  {
+    "id": "gaoussou-petrot-fr",
+    "real_name": "Grégory Poirier",
+    "fictional_name": "Gaoussou Pétrot",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ron-robert-weiser-de",
+    "real_name": "René Wagner",
+    "fictional_name": "Ron-Robert Weiser",
+    "source": "wikidata"
+  },
+  {
+    "id": "milo-lotomba-ch",
+    "real_name": "Mauro Lustrinelli",
+    "fictional_name": "Milo Lotomba",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ulisses-furrer-ch",
+    "real_name": "Urs Fischer",
+    "fictional_name": "Ulisses Furrer",
+    "source": "wikidata"
+  },
+  {
+    "id": "mio-beck-de",
+    "real_name": "Manuel Baum",
+    "fictional_name": "Mio Beck",
+    "source": "reep_dob"
+  },
+  {
+    "id": "martin-mwene-at",
+    "real_name": "Miron Muslić",
+    "fictional_name": "Martin Mwene",
+    "source": "wikidata"
+  },
+  {
+    "id": "ruben-kalandia-de",
+    "real_name": "Ralf Kettemann",
+    "fictional_name": "Ruben Kalandia",
+    "source": "wikidata"
+  },
+  {
+    "id": "volkan-weiser-de",
+    "real_name": "Vincent Wagner",
+    "fictional_name": "Volkan Weiser",
+    "source": "reep_dob"
+  },
+  {
+    "id": "denis-toljan-de",
+    "real_name": "Daniel Thioune",
+    "fictional_name": "Denis Toljan",
+    "source": "wikidata"
+  },
+  {
+    "id": "maxwell-rolke-de",
+    "real_name": "Marcel Rapp",
+    "fictional_name": "Maxwell Rölke",
+    "source": "reep_dob"
+  },
+  {
+    "id": "raoul-piscopo-it",
+    "real_name": "Raffaele Palladino",
+    "fictional_name": "Raoul Piscopo",
+    "source": "wikidata"
+  },
+  {
+    "id": "pirlo-viti-it",
+    "real_name": "Paolo Vanoli",
+    "fictional_name": "Mirko Viti",
+    "source": "wikidata"
+  },
+  {
+    "id": "rachid-d-altare-it",
+    "real_name": "Roberto D'Aversa",
+    "fictional_name": "Rachid D'Altare",
+    "source": "reep_dob"
+  },
+  {
+    "id": "flavio-pisacane-it",
+    "real_name": "Fabio Pecchia",
+    "fictional_name": "Flavio Pisacane",
+    "source": "reep_dob"
+  },
+  {
+    "id": "vitinha-marques-pt",
+    "real_name": "Vítor Matos",
+    "fictional_name": "Vitinha Marques",
+    "source": "wikidata"
+  },
+  {
+    "id": "samba-deuff-fr",
+    "real_name": "Stéphane Dumont",
+    "fictional_name": "Samba Deuff",
+    "source": "wikidata"
+  },
+  {
+    "id": "jean-luc-lagnon-fr",
+    "real_name": "Julien Lachuer",
+    "fictional_name": "Jean-Luc Lagnon",
+    "source": "wikidata"
+  },
+  {
+    "id": "victor-ifnaoui-fr",
+    "real_name": "Valérien Ismaël",
+    "fictional_name": "Victor Ifnaoui",
+    "source": "wikidata"
+  },
+  {
+    "id": "winterburn-stokes-uk",
+    "real_name": "Will Still",
+    "fictional_name": "Winterburn Stokes",
+    "source": "wikidata"
+  },
+  {
+    "id": "tiotonio-br",
+    "real_name": "Tite",
+    "fictional_name": "Tiotônio",
+    "source": "wikidata"
+  },
+  {
+    "id": "pedrito-pt",
+    "real_name": "Pepa",
+    "fictional_name": "Pedrito",
+    "source": "wikidata"
+  },
+  {
+    "id": "jair-huja-pt",
+    "real_name": "João Henriques",
+    "fictional_name": "Jair Huja",
+    "source": "reep_dob"
+  },
+  {
+    "id": "pinheiro-pt",
+    "real_name": "Petit",
+    "fictional_name": "Pinheiro",
+    "source": "wikidata"
+  },
+  {
+    "id": "maik-van-der-gunyar-nl",
+    "real_name": "Mitchell van der Gaag",
+    "fictional_name": "Maik van der Günyar",
+    "source": "reep_dob"
+  },
+  {
+    "id": "riquelme-galo-br",
+    "real_name": "Renato Gaúcho",
+    "fictional_name": "Riquelme Galo",
+    "source": "wikidata"
+  },
+  {
+    "id": "veraldo-bill-br",
+    "real_name": "Vinícius Bergantin",
+    "fictional_name": "Veraldo Bill",
+    "source": "reep_dob"
+  },
+  {
+    "id": "reverson-lemos-br",
+    "real_name": "Rafael dos Santos Lacerda",
+    "fictional_name": "Reverson Lemos",
+    "source": "reep_dob"
+  },
+  {
+    "id": "peter-essugo-pt",
+    "real_name": "Pedro Emanuel",
+    "fictional_name": "Peter Essugo",
+    "source": "reep_dob"
+  },
+  {
+    "id": "chahid-staring-nl",
+    "real_name": "Clarence Seedorf",
+    "fictional_name": "Chahid Staring",
+    "source": "wikidata"
+  },
+  {
+    "id": "gabrielzinho-faustino-br",
+    "real_name": "Guto Ferreira",
+    "fictional_name": "Gabrielzinho Faustino",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jonas-servetto-ar",
+    "real_name": "Javier Sanguinetti",
+    "fictional_name": "Jonás Servetto",
+    "source": "reep_dob"
+  },
+  {
+    "id": "dalmiro-alcorcel-ar",
+    "real_name": "Damián Ayude",
+    "fictional_name": "Dalmiro Alcorcel",
+    "source": "reep_dob"
+  },
+  {
+    "id": "rafael-aguiar-ar",
+    "real_name": "Rodolfo Arruabarrena",
+    "fictional_name": "Rafael Aguiar",
+    "source": "wikidata"
+  },
+  {
+    "id": "joaquin-velurtas-ar",
+    "real_name": "Julio Vaccari",
+    "fictional_name": "Joaquín Velurtas",
+    "source": "reep_dob"
+  },
+  {
+    "id": "gaston-barrionuevo-ar",
+    "real_name": "Gustavo Benítez",
+    "fictional_name": "Gastón Barrionuevo",
+    "source": "reep_dob"
+  },
+  {
+    "id": "andres-pignani-ar",
+    "real_name": "Ariel Gustavo Pereyra",
+    "fictional_name": "Andrés Pignani",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jory-viturino-br",
+    "real_name": "Jadson Viera",
+    "fictional_name": "Jory Viturino",
+    "source": "wikidata"
+  },
+  {
+    "id": "miqueas-pacheco-ar",
+    "real_name": "Martín Palermo",
+    "fictional_name": "Miqueas Pacheco",
+    "source": "reep_dob"
+  },
+  {
+    "id": "lautaro-paulini-ar",
+    "real_name": "Leonardo Ponzio",
+    "fictional_name": "Lautaro Paulini",
+    "source": "wikidata"
+  },
+  {
+    "id": "octavio-de-fumo-ar",
+    "real_name": "Omar De Felippe",
+    "fictional_name": "Octavio de Fumo",
+    "source": "reep_dob"
+  },
+  {
+    "id": "arsenio-sarzedas-pt",
+    "real_name": "Alexandre Santos",
+    "fictional_name": "Arsénio Sarzedas",
+    "source": "reep_dob"
+  },
+  {
+    "id": "mahamoud-ghazal-eg",
+    "real_name": "Motamed Gamal",
+    "fictional_name": "Mahamoud Ghazal",
+    "source": "reep_dob"
+  },
+  {
+    "id": "fortune-dubula-za",
+    "real_name": "Fadlu Davids",
+    "fictional_name": "Fortune Dubula",
+    "source": "reep_dob"
+  },
+  {
+    "id": "malek-khelifi-tn",
+    "real_name": "Maher Kanzari",
+    "fictional_name": "Malek Khelifi",
+    "source": "reep_dob"
+  },
+  {
+    "id": "sabelo-brown-za",
+    "real_name": "Steve Barker",
+    "fictional_name": "Sabelo Brown",
+    "source": "reep_dob"
+  },
+  {
+    "id": "anas-ouazrhari-ma",
+    "real_name": "Abdeslam Ouaddou",
+    "fictional_name": "Anas Ouazrhari",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jose-enrique-zimmermann-de",
+    "real_name": "Josef Zinnbauer",
+    "fictional_name": "José-Enrique Zimmermann",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jalalaldin-nazari-ir",
+    "real_name": "Javad Nekounam",
+    "fictional_name": "Jalalaldin Nazari",
+    "source": "reep_dob"
+  },
+  {
+    "id": "rares-lungu-ro",
+    "real_name": "Răzvan Lucescu",
+    "fictional_name": "Rareş Lungu",
+    "source": "reep_dob"
+  },
+  {
+    "id": "paulite-monteiro-pt",
+    "real_name": "Pedro Martins",
+    "fictional_name": "Paulité Monteiro",
+    "source": "reep_dob"
+  },
+  {
+    "id": "marvel-2-es",
+    "real_name": "Míchel",
+    "fictional_name": "Marvel",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ricardo-viljoen-pt",
+    "real_name": "Rui Vitória",
+    "fictional_name": "Ricardo Viljoen",
+    "source": "reep_dob"
+  },
+  {
+    "id": "keseruku-tuorda-uz",
+    "real_name": "Kamoliddin Tajiev",
+    "fictional_name": "Keseruku Tuorda",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ranimo-juan-om",
+    "real_name": "Rashid Jaber",
+    "fictional_name": "Ranimo Juan",
+    "source": "reep_dob"
+  },
+  {
+    "id": "heber-bassani-ar",
+    "real_name": "Héctor Pablo Bidoglio",
+    "fictional_name": "Heber Bassani",
+    "source": "reep_dob"
+  },
+  {
+    "id": "bogdan-bjelica-me",
+    "real_name": "Božidar Bandović",
+    "fictional_name": "Bogdan Bjelica",
+    "source": "reep_dob"
+  },
+  {
+    "id": "wefemin-safubiqo-th",
+    "real_name": "Worrawoot Srimaka",
+    "fictional_name": "Wefemin Safubiqo",
+    "source": "reep_dob"
+  },
+  {
+    "id": "tatsuhiro-okada-jp",
+    "real_name": "Toru Oniki",
+    "fictional_name": "Tatsuhiro Okada",
+    "source": "reep_dob"
+  },
+  {
+    "id": "marwin-strobl-de",
+    "real_name": "Michael Skibbe",
+    "fictional_name": "Marwin Strobl",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ramon-rueda-es",
+    "real_name": "Ricardo Rodríguez",
+    "fictional_name": "Ramón Rueda",
+    "source": "reep_dob"
+  },
+  {
+    "id": "rajko-panic-rs",
+    "real_name": "Ranko Popović",
+    "fictional_name": "Rajko Panić",
+    "source": "reep_dob"
+  },
+  {
+    "id": "takayuki-matsuzawa-jp",
+    "real_name": "Tomokazu Myōjin",
+    "fictional_name": "Takayuki Matsuzawa",
+    "source": "reep_dob"
+  },
+  {
+    "id": "alex-mercau-ar",
+    "real_name": "Antonio Mohamed",
+    "fictional_name": "Alex Mercau",
+    "source": "reep_dob"
+  },
+  {
+    "id": "john-grandoli-ar",
+    "real_name": "Javier Gandolfi",
+    "fictional_name": "John Grandoli",
+    "source": "reep_dob"
+  },
+  {
+    "id": "javier-herrera-mx",
+    "real_name": "Joel Huiqui",
+    "fictional_name": "Javier Herrera",
+    "source": "reep_dob"
+  },
+  {
+    "id": "vadenio-voravio-mx",
+    "real_name": "Víctor Manuel Vucetich",
+    "fictional_name": "Vadenio Voravio",
+    "source": "reep_dob"
+  },
+  {
+    "id": "emanuel-salle-ar",
+    "real_name": "Esteban Solari",
+    "fictional_name": "Emanuel Salle",
+    "source": "reep_dob"
+  },
+  {
+    "id": "gianluca-amado-uy",
+    "real_name": "Guillermo Almada",
+    "fictional_name": "Gianluca Amado",
+    "source": "reep_dob"
+  },
+  {
+    "id": "gian-mino-ar",
+    "real_name": "Gabriel Milito",
+    "fictional_name": "Gian Miño",
+    "source": "reep_dob"
+  },
+  {
+    "id": "tola-warne-jr-uk",
+    "real_name": "Tommy Wheeldon Jr.",
+    "fictional_name": "Tola Warne Jr.",
+    "source": "reep_dob"
+  },
+  {
+    "id": "gaspar-luan-br",
+    "real_name": "Gustavo Leal",
+    "fictional_name": "Gaspar Luan",
+    "source": "reep_dob"
+  },
+  {
+    "id": "osmi-remiro-cr",
+    "real_name": "Óscar Ramírez",
+    "fictional_name": "Ósmi Remiro",
+    "source": "reep_dob"
+  },
+  {
+    "id": "hadenio-madenio-cr",
+    "real_name": "Hernán Medford",
+    "fictional_name": "Hadenio Madenio",
+    "source": "reep_dob"
+  },
+  {
+    "id": "erik-espinosa-uy",
+    "real_name": "Eduardo Espinel",
+    "fictional_name": "Erik Espinosa",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jon-leal-es",
+    "real_name": "Javier López López",
+    "fictional_name": "Jon Leal",
+    "source": "reep_dob"
+  },
+  {
+    "id": "tyreek-walker-jm",
+    "real_name": "Theodore Whitmore",
+    "fictional_name": "Tyreek Walker",
+    "source": "reep_dob"
+  },
+  {
+    "id": "ravel-addai-jm",
+    "real_name": "Rodolph Austin",
+    "fictional_name": "Ravel Addai",
+    "source": "reep_dob"
+  },
+  {
+    "id": "aleix-rincon-es",
+    "real_name": "Albert Riera",
+    "fictional_name": "Aleix Rincón",
+    "source": "reep_dob"
+  },
+  {
+    "id": "jordan-roberts-wa",
+    "real_name": "Jamie Reed",
+    "fictional_name": "Jordan Roberts",
+    "source": "reep_dob"
+  },
+  {
+    "id": "diago-dybala-ar",
+    "real_name": "Diego Alberto Olsina",
+    "fictional_name": "Diago Dybala",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "alexis-bigo-ar",
+    "real_name": "Agustín Javier Gómez",
+    "fictional_name": "Alexis Bigo",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "alen-becker-ar",
+    "real_name": "Daniel Bilos",
+    "fictional_name": "Alen Becker",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adis-bratschko-at",
+    "real_name": "Sandrine Baumgartner",
+    "fictional_name": "Adis Bratschko",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "murillo-falcao-br",
+    "real_name": "Mazinho Oliveira",
+    "fictional_name": "Murillo Falcão",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "mailton-ciel-br",
+    "real_name": "Marlon Ventura Rodrigues",
+    "fictional_name": "Maílton Ciel",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "alan-markovic-br",
+    "real_name": "Everson Maciel",
+    "fictional_name": "Alan Markovic",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "felipinho-tardelli-br",
+    "real_name": "Felipe Dias da Silva",
+    "fictional_name": "Felipinho Tardelli",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "liedson-ariel-iago-br",
+    "real_name": "Leandro Niehues",
+    "fictional_name": "Liedson Ariel Iago",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "dijalma-ayrton-br",
+    "real_name": "Danilo Fernando",
+    "fictional_name": "Dijalma Ayrton",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "albano-balardin-br",
+    "real_name": "Sérgio Henrique Saboia Bernardes",
+    "fictional_name": "Albano Balardin",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "felipinho-maximiano-br",
+    "real_name": "Fabiano de Freitas Santos",
+    "fictional_name": "Felipinho Maximiano",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "mailton-vianna-e-lacerda-leonan-br",
+    "real_name": "Marco Antônio",
+    "fictional_name": "Maílton Vianna e Lacerda Leonan",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "americano-bartholdy-br",
+    "real_name": "Amarildo Souza do Amaral",
+    "fictional_name": "Americano Bartholdy",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "armindo-barbieri-br",
+    "real_name": "Jean Michel de Sousa Bertasso",
+    "fictional_name": "Armindo Barbieri",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "allef-benevenuto-br",
+    "real_name": "Wellington Paulo da Silva Barros",
+    "fictional_name": "Allef Benevenuto",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adriel-binho-br",
+    "real_name": "Júlio César Oliveira Bonfim",
+    "fictional_name": "Adriel Binho",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "aiyran-baralhas-br",
+    "real_name": "Alexandré Pölking",
+    "fictional_name": "Aiyran Baralhas",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "abraao-belao-br",
+    "real_name": "Adilson Cândido de Souza",
+    "fictional_name": "Abraão Belão",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "athos-belezi-br",
+    "real_name": "Allyson Araújo Santos",
+    "fictional_name": "Athos Belezi",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adenilson-breno-br",
+    "real_name": "Cláudio Vinícius dos Santos Britto",
+    "fictional_name": "Adenilson Breno",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adao-ball-br",
+    "real_name": "Fábio Braz",
+    "fictional_name": "Adão Ball",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "aloisio-barroca-br",
+    "real_name": "Antonio Araujo Silva",
+    "fictional_name": "Aloisio Barroca",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "ariel-bernard-br",
+    "real_name": "Antônio Givanildo da Silva Santos",
+    "fictional_name": "Ariel Bernard",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "andinho-black-br",
+    "real_name": "Allan Barreto da Silva",
+    "fictional_name": "Andinho Black",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adrian-bahamonde-cl",
+    "real_name": "Arturo Vidal",
+    "fictional_name": "Adrián Bahamonde",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "anderson-botia-co",
+    "real_name": "Arley Dinas",
+    "fictional_name": "Anderson Botia",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "andreas-beyer-de",
+    "real_name": "Alexander Jaenisch",
+    "fictional_name": "Andreas Beyer",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adriano-baum-de",
+    "real_name": "Nadine Beck",
+    "fictional_name": "Adriano Baum",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "ayrton-bucaram-ec",
+    "real_name": "Máximo Banguera",
+    "fictional_name": "Ayrton Bucaram",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "adel-pitchecanin-fr",
+    "real_name": "Anthony Soubervie",
+    "fictional_name": "Adel Pitchecanin",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "anto-bazunu-ie",
+    "real_name": "Conan Byrne",
+    "fictional_name": "Anto Bazunu",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "andrea-barcella-it",
+    "real_name": "Roberto Beni",
+    "fictional_name": "Andrea Barcella",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "andrzej-bielik-pl",
+    "real_name": "Agnieszka Winczo",
+    "fictional_name": "Andrzej Bielik",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "ibane-culbert-sc",
+    "real_name": "Sean Clohessy",
+    "fictional_name": "Ibane. Culbert",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "aidan-butterfield-sc",
+    "real_name": "Andy Thomas",
+    "fictional_name": "Aidan Butterfield",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "amadeus-bjorklund-se",
+    "real_name": "Andreas Ingel",
+    "fictional_name": "Amadeus Björklund",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "altay-bakis-tr",
+    "real_name": "Erdinç Sözer",
+    "fictional_name": "Altay Bakış",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "aidan-wright-uk",
+    "real_name": "Russell Williamson",
+    "fictional_name": "Aidan Wright",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "dilan-cook-uk",
+    "real_name": "Thomas Crossley",
+    "fictional_name": "Dilan Cook",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "mithat-o-ntumi-ni",
+    "real_name": "Shirley Martin",
+    "fictional_name": "Leon McKinney",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "sadou-wade-uk",
+    "real_name": "Jimmy Walker",
+    "fictional_name": "Sadou Wade",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "axel-brizuela-uy",
+    "real_name": "Alejandro Cappuccio",
+    "fictional_name": "Axel Brizuela",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "quality-manager-022-uk",
+    "real_name": "Jay Richardson",
+    "fictional_name": "Jobe Turton",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "quality-manager-044-sc",
+    "real_name": "Dave McEwen",
+    "fictional_name": "Gary McCrorie",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "quality-manager-054-br",
+    "real_name": "Anderson Mineiro",
+    "fictional_name": "Jan Militão",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "quality-manager-068-uk",
+    "real_name": "Michael Chopra",
+    "fictional_name": "Romaine Coulson",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "telmiro-pt",
+    "real_name": "Tulipa",
+    "fictional_name": "Telmiro",
+    "source": "wd_club_coach"
+  },
+  {
+    "id": "haeva-ejaja-oajohu-no",
+    "real_name": "Hans Erik Ødegaard",
+    "fictional_name": "Haevä Ejåjå Øäjöhu",
+    "source": "wd_club_coach"
+  },
+  {
+    "id": "pirlo-bouah-it",
+    "real_name": "Paolo Bianco",
+    "fictional_name": "Matteo Bouah",
+    "source": "wd_club_coach"
+  },
+  {
+    "id": "peru-fali-es",
+    "real_name": "Pablo Franco Martín",
+    "fictional_name": "Peru Fali",
+    "source": "reep_dob_relaxed"
+  },
+  {
+    "id": "bebe-cv",
+    "real_name": "Bubista",
+    "fictional_name": "Bébé",
+    "source": "wd_club_coach"
+  },
+  {
+    "id": "sakarias-berglie-no",
+    "real_name": "Azar Karadaş",
+    "fictional_name": "Sakarias Berglie",
+    "source": "wd_club_coach"
+  },
+  {
+    "id": "ary-boer-br",
+    "real_name": "Sérgio Baresi",
+    "fictional_name": "Ary Boer",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "eric-vesga-turrientes-es",
+    "real_name": "Ernesto Valverde",
+    "fictional_name": "Eric Vesga Turrientes",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "selvi-fresneda-rincon-es",
+    "real_name": "Sergio Francisco",
+    "fictional_name": "Selvi Fresneda Rincón",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "antonio-banjaqui-pt",
+    "real_name": "Alberto Cabral",
+    "fictional_name": "António Banjaqui",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "aziel-baird-us",
+    "real_name": "Andy Schmetzer",
+    "fictional_name": "Aziel Baird",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "quality-manager-062-br",
+    "real_name": "Dyego Coelho",
+    "fictional_name": "Roberto Chinha",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "ricardo-mudau-za",
+    "real_name": "Rulani Mokwena",
+    "fictional_name": "Ricardo Mudau",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "dela-pedrola-es",
+    "real_name": "David Prats Rocero",
+    "fictional_name": "Dela Pedrola",
+    "source": "wd_mgr_dob"
+  },
+  {
+    "id": "xavi-melendo-es",
+    "real_name": "Xisco",
+    "fictional_name": "Xavi Melendo",
+    "source": "wd_mgr_dob"
+  }
+]

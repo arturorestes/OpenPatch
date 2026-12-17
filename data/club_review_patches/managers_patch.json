@@ -1,0 +1,34 @@
+[
+  {
+    "id": "felipe-candeias-pt",
+    "club_id": "lisboa-gansos-pt",
+    "fictional_name": "Felipe Candeias",
+    "real_name": "Filipe Coelho",
+    "birth_date": "1985-01-26",
+    "source": "wiki_infobox:en:Q141304540"
+  },
+  {
+    "id": "stevan-fisun-pt",
+    "club_id": "vila-franca-ribatejo-pt",
+    "fictional_name": "Stevan Fisun",
+    "real_name": "Sérgio Ferreira",
+    "birth_date": "1987-09-03",
+    "source": "wiki_infobox:en:Q141304052"
+  },
+  {
+    "id": "victor-seruca-pt",
+    "club_id": "arouca-serra-pt",
+    "fictional_name": "Victor Seruca",
+    "real_name": "Vítor Severino",
+    "birth_date": "1983-08-16",
+    "source": "wiki_infobox:en:Q141887249"
+  },
+  {
+    "id": "roka-sobrino-pt",
+    "club_id": "famalicao-azul-pt",
+    "fictional_name": "Roka Sobrino",
+    "real_name": "Ricardo Silva",
+    "birth_date": "1980-08-19",
+    "source": "wiki_infobox:en:Q1085129"
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "id": "aron-lorenzon-ar",
+    "kept_id": "adolfo-lungarzo-ar",
+    "real_name": "Aníbal Leguizamón",
+    "club_id": "esperanza-ec",
+    "birth_date": "1992-01-10"
+  },
+  {
+    "id": "bruno-manganelli-ar",
+    "kept_id": "bernabe-minhondo-ar",
+    "real_name": "Braian Martínez",
+    "club_id": "encanto-de-voda-del-mogi-cl",
+    "birth_date": "1999-08-18"
+  },
+  {
+    "id": "baltazar-atum-ar",
+    "kept_id": "blas-amicone-ar",
+    "real_name": "Brian Aguilar",
+    "club_id": "club-social-buenos-aires-ar",
+    "birth_date": "2003-04-13"
+  },
+  {
+    "id": "dalmiro-buralli-ar",
+    "kept_id": "dylan-barcelo-ar",
+    "real_name": "Darío Benedetto",
+    "club_id": "buenavista-sc-granada-ec",
+    "birth_date": "1990-05-17"
+  },
+  {
+    "id": "danilo-torrejon-ar",
+    "kept_id": "dylan-tripichio-ar",
+    "real_name": "Diego Tarzia",
+    "club_id": "salvador-leao-clube-br",
+    "birth_date": "2003-04-26"
+  },
+  {
+    "id": "felix-gizzi-ar",
+    "kept_id": "florian-guille-ar",
+    "real_name": "Fausto Grillo",
+    "club_id": "dorado-corvacho-cl",
+    "birth_date": "1993-02-20"
+  },
+  {
+    "id": "fausto-galardi-ar",
+    "kept_id": "francesco-grana-ar",
+    "real_name": "Federico Girotti",
+    "club_id": "aurenas-laguna-pe",
+    "birth_date": "1999-06-02"
+  },
+  {
+    "id": "fabian-mamani-azame-ar",
+    "kept_id": "facundo-molinari-aliseda-ar",
+    "real_name": "Francis Mac Allister",
+    "club_id": "dorado-la-serraluz-cl",
+    "birth_date": "1995-10-30"
+  },
+  {
+    "id": "jonas-max-ar",
+    "kept_id": "jonas-bednarek-max-ar",
+    "real_name": "Juan Miritello",
+    "club_id": "ferroviario-fortaleza-br",
+    "birth_date": "1999-02-08"
+  },
+  {
+    "id": "jorge-chiguer-gobetto-ar",
+    "kept_id": "jonas-cuesta-guiacobini-ar",
+    "real_name": "Juan Cruz Guasone",
+    "club_id": "ca-caete-uy",
+    "birth_date": "2001-03-27"
+  },
+  {
+    "id": "leandro-kovacs-ar",
+    "kept_id": "lautaro-koot-ar",
+    "real_name": "Luca Klimowicz",
+    "club_id": "esperanza-ec",
+    "birth_date": "2004-05-19"
+  },
+  {
+    "id": "rolando-godoy-ar",
+    "kept_id": "rubens-garzon-ar",
+    "real_name": "Román Agustín Gómez",
+    "club_id": "salvador-bahia-clube-br",
+    "birth_date": "2004-07-14"
+  },
+  {
+    "id": "teo-celso-ar",
+    "kept_id": "tobias-carlucci-ar",
+    "real_name": "Tomás Cardona",
+    "club_id": "ferroviario-fortaleza-br",
+    "birth_date": "1995-10-10"
+  },
+  {
+    "id": "tobias-casalnuovo-ar",
+    "kept_id": "teo-campestrini-ar",
+    "real_name": "Tomás Cavanagh",
+    "club_id": "dourado-uy",
+    "birth_date": "2001-01-05"
+  },
+  {
+    "id": "ticiano-pisano-ar",
+    "kept_id": "tomi-paredes-ar",
+    "real_name": "Tomás Pérez",
+    "club_id": "atletico-de-minas-br",
+    "birth_date": "2005-08-26"
+  },
+  {
+    "id": "cicero-cerqueira-souza-br",
+    "kept_id": "cicero-souza-br",
+    "real_name": "Cauã Soares",
+    "club_id": "atletico-de-minas-br",
+    "birth_date": "2008-06-30"
+  },
+  {
+    "id": "ivanildo-marcel-br",
+    "kept_id": "ivo-fogaca-br",
+    "real_name": "Igor Formiga",
+    "club_id": "atletico-mirassol-br",
+    "birth_date": "1999-01-08"
+  },
+  {
+    "id": "felype-annes-br",
+    "kept_id": "fellipinho-adriel-br",
+    "real_name": "Fábio Alemão",
+    "club_id": "esporte-clube-maceio-br",
+    "birth_date": "1996-10-08"
+  },
+  {
+    "id": "lipao-hayner-franklin-souza-br",
+    "kept_id": "londres-br",
+    "real_name": "Luis Soares",
+    "club_id": "popular-de-cuiaba-br",
+    "birth_date": "2005-07-17"
+  },
+  {
+    "id": "jonas-br",
+    "kept_id": "janeudo-velasque-da-soriano-br",
+    "real_name": "Jhonata Varela",
+    "club_id": "atletico-joao-pessoa-br",
+    "birth_date": "2000-07-04"
+  },
+  {
+    "id": "marley-viana-da-soriano-br",
+    "kept_id": "mansano-br",
+    "real_name": "Marquinhos",
+    "club_id": "esporte-clube-volta-redonda-br",
+    "birth_date": "1998-06-01"
+  },
+  {
+    "id": "deivity-lotto-soriano-br",
+    "kept_id": "dombroski-br",
+    "real_name": "David",
+    "club_id": "alvinegro-de-manaus-br",
+    "birth_date": "2003-03-02"
+  },
+  {
+    "id": "dellatorre-adriano-baianinho-br",
+    "kept_id": "disardo-br",
+    "real_name": "Dionatan",
+    "club_id": "operario-ouvidor-br",
+    "birth_date": "2004-12-02"
+  },
+  {
+    "id": "eliseu-scarpa-solidade-br",
+    "kept_id": "eliseu-canela-br",
+    "real_name": "Eric",
+    "club_id": "sao-luis-rubro-br",
+    "birth_date": "2003-12-07"
+  },
+  {
+    "id": "ganso-novaes-br",
+    "kept_id": "geisandro-br",
+    "real_name": "Gui Nascimento",
+    "club_id": "esporte-clube-rio-do-sul-br",
+    "birth_date": "2002-02-13"
+  },
+  {
+    "id": "cryzan-caike-januario-br",
+    "kept_id": "cauari-br",
+    "real_name": "Caio Cavaletti",
+    "club_id": "esporte-clube-rio-do-sul-br",
+    "birth_date": "2002-08-11"
+  },
+  {
+    "id": "german-fory-chaux-co",
+    "kept_id": "german-chaux-co",
+    "real_name": "Gian Franco Cabezas",
+    "club_id": "tricolor-de-sao-joao-del-rei-br",
+    "birth_date": "2003-01-01"
+  },
+  {
+    "id": "ansu-pina-es",
+    "kept_id": "adu-perea-es",
+    "real_name": "Alfonso Pastor",
+    "club_id": "funchal-verde-rubro-pt",
+    "birth_date": "2000-10-04"
+  },
+  {
+    "id": "dorard-moveau-fr",
+    "kept_id": "djylian-niflore-fr",
+    "real_name": "David Mokwa",
+    "club_id": "saarland-black-whites-de",
+    "birth_date": "2004-05-03"
+  },
+  {
+    "id": "luiggi-aliaga-pe",
+    "kept_id": "luizao-amasifuen-pe",
+    "real_name": "Luis Advíncula",
+    "club_id": "aurenas-laguna-pe",
+    "birth_date": "1990-03-02"
+  },
+  {
+    "id": "dinis-freitas-pt",
+    "kept_id": "didi-ferrao-pt",
+    "real_name": "Diogo Ferreira",
+    "club_id": "seixal-tricolor-pt",
+    "birth_date": "2007-02-10"
+  },
+  {
+    "id": "nene-fracassa-pt",
+    "kept_id": "nora-pt",
+    "real_name": "Nuno Félix",
+    "club_id": "seixal-tricolor-pt",
+    "birth_date": "2004-03-16"
+  },
+  {
+    "id": "rafa-forbs-pt",
+    "kept_id": "rony-farioli-pt",
+    "real_name": "Rafael Fernandes",
+    "club_id": "funchal-verde-rubro-pt",
+    "birth_date": "2002-06-28"
+  },
+  {
+    "id": "christian-gauto-py",
+    "kept_id": "charly-garcete-py",
+    "real_name": "Carlos González",
+    "club_id": "independiente-del-viana-ec",
+    "birth_date": "1993-02-04"
+  },
+  {
+    "id": "harry-soderberg-se",
+    "kept_id": "martin-henriksson-se",
+    "real_name": "Melker Heier",
+    "club_id": "ik-shoreham-se",
+    "birth_date": "2001-05-08"
+  },
+  {
+    "id": "alejandro-gressel-us",
+    "kept_id": "alejandro-guadalupe-amaya-gressel-us",
+    "real_name": "Adrien Graffin",
+    "club_id": "ferroviario-manaus-br",
+    "birth_date": "2004-01-02"
+  },
+  {
+    "id": "javi-uy",
+    "kept_id": "jesus-poiso-uy",
+    "real_name": "Juan Pintado",
+    "club_id": "tatengues-de-santa-fe-ar",
+    "birth_date": "1997-07-28"
+  },
+  {
+    "id": "junior-mariano-ve",
+    "kept_id": "junior-martin-ve",
+    "real_name": "Junior Moreno",
+    "club_id": "arboleda-pouso-cielito-ve",
+    "birth_date": "1993-07-20"
+  }
+]

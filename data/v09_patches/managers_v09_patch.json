@@ -1,0 +1,569 @@
+[
+  {
+    "id": "gregorio-celiz-ar",
+    "club_id": null,
+    "fictional_name": "Gregorio Céliz",
+    "real_name": "Gustavo Costas",
+    "birth_date": "1963-02-01",
+    "wd_dob": "1963-02-28",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "orestis-wessels-de",
+    "club_id": null,
+    "fictional_name": "Orestis. Wessels",
+    "real_name": "Ole Werner",
+    "birth_date": "1988-05-21",
+    "wd_dob": "1988-05-04",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "housine-bouabre-fr",
+    "club_id": null,
+    "fictional_name": "Housine Bouabré",
+    "real_name": "Habib Beye",
+    "birth_date": "1977-01-14",
+    "wd_dob": "1977-10-19",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "ronaldo-brito-pt",
+    "club_id": null,
+    "fictional_name": "Ronaldo. Brito",
+    "real_name": "Rui Borges",
+    "birth_date": "1981-07-26",
+    "wd_dob": "1981-07-07",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "amil-bakatukanda-de",
+    "club_id": "athletik-magdeburg-de",
+    "fictional_name": "Amil Bakatukanda",
+    "real_name": "Alexander Bugera",
+    "birth_date": "1978-06-04",
+    "wd_dob": "1978-08-08",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "simon-becker-de",
+    "club_id": null,
+    "fictional_name": "Simon Becker",
+    "real_name": "Steffen Baumgart",
+    "birth_date": "1972-02-05",
+    "wd_dob": "1972-01-05",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "chris-morcillo-nono-es",
+    "club_id": "leverkusen-werkself-de",
+    "fictional_name": "Chris Morcillo Nono",
+    "real_name": "Carles Martínez Novell",
+    "birth_date": "1984-05-18",
+    "wd_dob": "1984-01-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "dennis-demoncy-fr",
+    "club_id": "lens-sang-et-or-fr",
+    "fictional_name": "Dennis Demoncy",
+    "real_name": "Didier Digard",
+    "birth_date": "1986-01-14",
+    "wd_dob": "1986-07-12",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "antony-baselli-it",
+    "club_id": null,
+    "fictional_name": "Antony Baselli",
+    "real_name": "Alberto Bollini",
+    "birth_date": "1966-11-13",
+    "wd_dob": "1966-06-16",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "adriano-barreto-pe",
+    "club_id": "club-sporting-cielito-pe",
+    "fictional_name": "Adriano Barreto",
+    "real_name": "Adan Balbín",
+    "birth_date": "1986-04-04",
+    "wd_dob": "1986-10-13",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "joshua-pinheiro-pt",
+    "club_id": null,
+    "fictional_name": "Joshua Pinheiro",
+    "real_name": "João Pereira",
+    "birth_date": "1984-07-10",
+    "wd_dob": "1984-02-25",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "ataberk-bingol-tr",
+    "club_id": "fozayopri-tr",
+    "fictional_name": "Ataberk Bingöl",
+    "real_name": "Ali Beykoz",
+    "birth_date": "1964-05-27",
+    "wd_dob": "1964-11-14",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "armindo-batzner-de",
+    "club_id": "rot-wei-furth-de",
+    "fictional_name": "Armindo Bätzner",
+    "real_name": "Achim Beierlorzer",
+    "birth_date": "1967-07-27",
+    "wd_dob": "1967-11-20",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "amin-bogado-py",
+    "club_id": "esperanza-fc-py",
+    "fictional_name": "Amín Bogado",
+    "real_name": "Aldo Bobadilla",
+    "birth_date": "1976-12-17",
+    "wd_dob": "1976-04-20",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "aaron-bustamente-py",
+    "club_id": "noreno-aurenas-py",
+    "fictional_name": "Aarón Bustamente",
+    "real_name": "Aldo Barreto",
+    "birth_date": "1981-11-22",
+    "wd_dob": "1981-03-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alex-banks-sc",
+    "club_id": "cascavel-sc",
+    "fictional_name": "Alex Banks",
+    "real_name": "Aidy Boothroyd",
+    "birth_date": "1971-06-17",
+    "wd_dob": "1971-02-08",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "ali-balci-tr",
+    "club_id": "gazidor-tr",
+    "fictional_name": "Ali Balcı",
+    "real_name": "Aysun Boyacı",
+    "birth_date": "1972-06-08",
+    "wd_dob": "1972-01-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "dara-bazunu-ie",
+    "club_id": "railway-athletic-of-london-uk",
+    "fictional_name": "Dara Bazunu",
+    "real_name": "Derek Brazil",
+    "birth_date": "1968-06-08",
+    "wd_dob": "1968-12-14",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "dylan-falkiewicz-ar",
+    "club_id": null,
+    "fictional_name": "Dylan Falkiewicz",
+    "real_name": "Darío Franco",
+    "birth_date": "1969-01-20",
+    "wd_dob": "1969-01-17",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "andi-blando-ar",
+    "club_id": "buenos-aires-deportivo-ar",
+    "fictional_name": "Andi Blando",
+    "real_name": "Ariel Broggi",
+    "birth_date": "1983-04-06",
+    "wd_dob": "1983-01-15",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alexi-balmaceda-ar",
+    "club_id": "club-social-salta-ar",
+    "fictional_name": "Alexi Balmaceda",
+    "real_name": "Alejandro Bejarano",
+    "birth_date": "1984-10-27",
+    "wd_dob": "1984-06-21",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "paulo-turletti-ar",
+    "club_id": null,
+    "fictional_name": "Paulo Turletti",
+    "real_name": "Pedro Troglio",
+    "birth_date": "1965-05-28",
+    "wd_dob": "1965-07-28",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "amara-bethke-de",
+    "club_id": "fc-schweinfurt-de",
+    "fictional_name": "Amara Bethke",
+    "real_name": "Angelo Barletta",
+    "birth_date": "1977-06-05",
+    "wd_dob": "1977-02-11",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alan-bielik-pl",
+    "club_id": "aly-gyawa-pl",
+    "fictional_name": "Alan Bielik",
+    "real_name": "Arkadiusz Bilski",
+    "birth_date": "1973-05-08",
+    "wd_dob": "1973-02-15",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "lucas-paulite-pt",
+    "club_id": "barcelos-galos-pt",
+    "fictional_name": "Lucas Paulité",
+    "real_name": "Luís Pinto",
+    "birth_date": "1989-04-01",
+    "wd_dob": "1989-01-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "abel-barro-py",
+    "club_id": "tabasco-py",
+    "fictional_name": "Abel Barro",
+    "real_name": "Ariel Bogado",
+    "birth_date": "1983-05-08",
+    "wd_dob": "1983-12-24",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "antwoine-rossi-uk",
+    "club_id": "stevenage-civic-uk",
+    "fictional_name": "Antwoine Rossi",
+    "real_name": "Ally Ridgers",
+    "birth_date": "1982-03-14",
+    "wd_dob": "1982-06-30",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "kaelan-rodgers-uk",
+    "club_id": "salford-riverside-uk",
+    "fictional_name": "Kaelan Rodgers",
+    "real_name": "Kevin Rogers",
+    "birth_date": "1963-12-20",
+    "wd_dob": "1963-09-23",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "anthony-bycroft-uk",
+    "club_id": "cardiff-rovers-uk",
+    "fictional_name": "Anthony Bycroft",
+    "real_name": "Andy Bishop",
+    "birth_date": "1982-11-11",
+    "wd_dob": "1982-10-19",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "nathaniel-coleman-uk",
+    "club_id": "mansfield-united-uk",
+    "fictional_name": "Nathaniel Coleman",
+    "real_name": "Nigel Clough",
+    "birth_date": "1966-11-15",
+    "wd_dob": "1966-03-19",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "german-degiovanni-ar",
+    "club_id": null,
+    "fictional_name": "Germán Degiovanni",
+    "real_name": "Gustavo Dalsasso",
+    "birth_date": "1976-09-08",
+    "wd_dob": "1976-09-25",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alexis-bianciotti-ar",
+    "club_id": "lomas-de-zamora-atletico-ar",
+    "fictional_name": "Alexis Bianciotti",
+    "real_name": "Abel Balbo",
+    "birth_date": "1966-06-20",
+    "wd_dob": "1966-06-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "andreas-behounek-at",
+    "club_id": "sv-osnabr-rating-at",
+    "fictional_name": "Andreas Behounek",
+    "real_name": "Anton Blajs",
+    "birth_date": "1970-06-19",
+    "wd_dob": "1970-01-12",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "guty-dongo-pingo-br",
+    "club_id": null,
+    "fictional_name": "Guty Dongo Pingo",
+    "real_name": "Gilmar Dal Pozzo",
+    "birth_date": "1969-07-19",
+    "wd_dob": "1969-09-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "kevin-martial-fr",
+    "club_id": "populaire-aubagne-fr",
+    "fictional_name": "Kévin Martial",
+    "real_name": "Karim Mokeddem",
+    "birth_date": "1973-05-21",
+    "wd_dob": "1973-11-24",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alexander-bareiro-py",
+    "club_id": "independiente-fbc-py",
+    "fictional_name": "Alexander Bareiro",
+    "real_name": "Arsenio Benítez",
+    "birth_date": "1971-11-02",
+    "wd_dob": "1971-12-14",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "mickey-smalls-uk",
+    "club_id": "northern-united-of-lincoln-uk",
+    "fictional_name": "Mickey Smalls",
+    "real_name": "Martin Scott",
+    "birth_date": "1968-06-24",
+    "wd_dob": "1968-01-07",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alexi-bonacci-ar",
+    "club_id": "maipu-club-social-ar",
+    "fictional_name": "Alexi Bonacci",
+    "real_name": "Ángel Bernuncio",
+    "birth_date": "1965-04-09",
+    "wd_dob": "1965-06-16",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "manicore-sidney-br",
+    "club_id": "operario-fortaleza-br",
+    "fictional_name": "Manicoré Sidney",
+    "real_name": "Marcelo Salles",
+    "birth_date": "1978-05-20",
+    "wd_dob": "1978-02-06",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "amorim-brown-br",
+    "club_id": "operario-rio-branco-br",
+    "fictional_name": "Amorim Brown",
+    "real_name": "Adaílton Martins Bolzan",
+    "birth_date": "1977-03-04",
+    "wd_dob": "1977-01-24",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "ailton-bispo-br",
+    "club_id": "popular-de-macapa-br",
+    "fictional_name": "Ailton Bispo",
+    "real_name": "Adilson Batista",
+    "birth_date": "1968-04-25",
+    "wd_dob": "1968-03-16",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "adilson-bugs-br",
+    "club_id": "porto-velho-tricolor-br",
+    "fictional_name": "Adilson Bugs",
+    "real_name": "Alan Bahia",
+    "birth_date": "1983-08-01",
+    "wd_dob": "1983-01-14",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "americano-binho-br",
+    "club_id": "operario-boa-vista-br",
+    "fictional_name": "Americano Binho",
+    "real_name": "Alexandre Barroso",
+    "birth_date": "1963-07-10",
+    "wd_dob": "1963-02-02",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alex-bretas-br",
+    "club_id": "uniao-belem-br",
+    "fictional_name": "Alex Bretas",
+    "real_name": "Anderson Batatais",
+    "birth_date": "1972-06-23",
+    "wd_dob": "1972-12-22",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alexandre-black-br",
+    "club_id": "nacional-de-palmas-br",
+    "fictional_name": "Alexandre Black",
+    "real_name": "Aguinaldo Braga",
+    "birth_date": "1974-01-04",
+    "wd_dob": "1974-08-09",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "soiyir-doumbouya-fr",
+    "club_id": "regional-le-puy-en-velay-fr",
+    "fictional_name": "Soiyir Doumbouya",
+    "real_name": "Sylvain Deplace",
+    "birth_date": "1972-12-28",
+    "wd_dob": "1972-01-04",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "valentin-hainaut-fr",
+    "club_id": "montbeliard-noir-blanc-fr",
+    "fictional_name": "Valentin Hainaut",
+    "real_name": "Vincent Hognon",
+    "birth_date": "1974-11-15",
+    "wd_dob": "1974-08-16",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "ged-chukwuemeka-uk",
+    "club_id": "county-athletic-of-shrewsbury-uk",
+    "fictional_name": "Ged Chukwuemeka",
+    "real_name": "Graham Connell",
+    "birth_date": "1974-04-24",
+    "wd_dob": "1974-10-31",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "max-mclennan-sc",
+    "club_id": "oldham-vale-uk",
+    "fictional_name": "Max McLennan",
+    "real_name": "Mo Marley",
+    "birth_date": "1967-12-14",
+    "wd_dob": "1967-01-31",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "hu-wei-cn",
+    "club_id": "chongqing-peaks-cn",
+    "fictional_name": "Hu Wei",
+    "real_name": "Hao Wei",
+    "birth_date": "1976-10-04",
+    "wd_dob": "1976-12-27",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "jese-leal-es",
+    "club_id": "orange-du-cap-mr",
+    "fictional_name": "Jesé Leal",
+    "real_name": "Joseba Agirre López",
+    "birth_date": "1964-03-03",
+    "wd_dob": "1964-03-17",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "santiago-romeo-ar",
+    "club_id": "verde-del-valle-hn",
+    "fictional_name": "Santiago Romeo",
+    "real_name": "Silvio Rudman",
+    "birth_date": "1969-05-03",
+    "wd_dob": "1969-11-07",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "antony-bidon-br",
+    "club_id": "ferroviario-sape-br",
+    "fictional_name": "Antony Bidon",
+    "real_name": "Anderson Cléber Beraldo",
+    "birth_date": "1980-11-22",
+    "wd_dob": "1980-04-27",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "andu-bakatukanda-de",
+    "club_id": "hamm-adler-de",
+    "fictional_name": "Andu Bakatukanda",
+    "real_name": "André Breitenreiter",
+    "birth_date": "1973-03-24",
+    "wd_dob": "1973-10-02",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "josef-devonport-uk",
+    "club_id": "accrington-riverside-uk",
+    "fictional_name": "Josef Devonport",
+    "real_name": "Jimmy Dack",
+    "birth_date": "1972-03-09",
+    "wd_dob": "1972-06-02",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "alan-moreira-br",
+    "club_id": "rubro-de-itu-br",
+    "fictional_name": "Alan Moreira",
+    "real_name": "Armandinho Manjate",
+    "birth_date": "1970-07-08",
+    "wd_dob": "1970-06-30",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "jemmes-marcio-rato-br",
+    "club_id": "uniao-rio-branco-br",
+    "fictional_name": "Jemmes Márcio Rato",
+    "real_name": "Jorge Cláudio Conceição Rodrigues",
+    "birth_date": "1975-04-15",
+    "wd_dob": "1975-10-01",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "patric-robinho-dos-sidney-br",
+    "club_id": "manaus-metropolitano-br",
+    "fictional_name": "Patric Robinho dos Sidney",
+    "real_name": "Paulo Silva",
+    "birth_date": "1966-09-06",
+    "wd_dob": "1966-05-24",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "weslem-kappel-neneca-lawan-br",
+    "club_id": "ferroviario-sao-luis-br",
+    "fictional_name": "Weslem Kappel Neneca Lawan",
+    "real_name": "Wagner Lopes",
+    "birth_date": "1969-04-05",
+    "wd_dob": "1969-01-29",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "patric-manzoli-br",
+    "club_id": "campo-grande-alvinegro-br",
+    "fictional_name": "Patric Manzoli",
+    "real_name": "Paulinho McLaren",
+    "birth_date": "1963-07-10",
+    "wd_dob": "1963-09-28",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "calegari-becker-br",
+    "club_id": "rubro-de-cascavel-br",
+    "fictional_name": "Calegari Becker",
+    "real_name": "China Balbino",
+    "birth_date": "1979-09-15",
+    "wd_dob": "1979-06-20",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "josimar-coser-br",
+    "club_id": "associacao-diadema-br",
+    "fictional_name": "Josimar Cóser",
+    "real_name": "José Sinval de Campos",
+    "birth_date": "1967-07-28",
+    "wd_dob": "1967-04-06",
+    "source": "wd_mgr_year_unique"
+  },
+  {
+    "id": "rodrigues-calbergue-br",
+    "club_id": "verde-do-cariri-br",
+    "fictional_name": "Rodrigues Calbergue",
+    "real_name": "Ricardo Colbachini",
+    "birth_date": "1985-11-03",
+    "wd_dob": "1985-03-23",
+    "source": "wd_mgr_year_unique"
+  }
+]

@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "parque-de-san-salvador-de-jujuy-ar",
+    "real_name": "Estadio 23 de Agosto"
+  },
+  {
+    "id": "altavista-arboleda-stadium-ar",
+    "real_name": "Estadio Ofelia Rosenzuaig"
+  },
+  {
+    "id": "arena-de-santiago-del-estero-ar",
+    "real_name": "Estadio Arturo Jiya Miranda"
+  },
+  {
+    "id": "atletico-de-riberalta-stadium-ar",
+    "real_name": "Estadio Nuevo Monumental"
+  },
+  {
+    "id": "ca-mogi-stadium-ar",
+    "real_name": "Estadio Doctores José y Antonio Castiglione"
+  },
+  {
+    "id": "parque-del-sur-de-jose-maria-ezeiza-ar",
+    "real_name": "Estadio 20 de Octubre"
+  },
+  {
+    "id": "arena-de-puerto-madryn-ar",
+    "real_name": "Estadio Abel Sastre"
+  },
+  {
+    "id": "parque-criollo-de-temperley-ar",
+    "real_name": "Estadio Alfredo Beranger"
+  },
+  {
+    "id": "estadio-de-buenos-aires-ar",
+    "real_name": "Estadio Arquitecto Ricardo Etcheverri"
+  },
+  {
+    "id": "estadio-del-parque-de-santa-fe-ar",
+    "real_name": "Estadio Brigadier General Estanislao López"
+  },
+  {
+    "id": "fortaleza-criollo-de-quilmes-ar",
+    "real_name": "Estadio Centenario Ciudad de Quilmes"
+  },
+  {
+    "id": "estadio-de-libertad-ar",
+    "real_name": "Estadio Ciudad de Libertad"
+  },
+  {
+    "id": "arena-del-sur-de-san-martin-ar",
+    "real_name": "Estadio de Chacarita Juniors"
+  },
+  {
+    "id": "fortaleza-de-florida-ar",
+    "real_name": "Estadio Libertarios Unidos"
+  },
+  {
+    "id": "fortaleza-de-buenos-aires-ar",
+    "real_name": "Estadio Don León Kolbowski"
+  },
+  {
+    "id": "arena-federal-de-buenos-aires-ar",
+    "real_name": "Estadio Dr. Osvaldo Baletto"
+  },
+  {
+    "id": "arena-de-lomas-de-zamora-ar",
+    "real_name": "Estadio Eduardo Gallardón"
+  },
+  {
+    "id": "parque-de-isidro-casanova-ar",
+    "real_name": "Estadio Fragata Presidente Sarmiento"
+  },
+  {
+    "id": "fortaleza-central-de-buenos-aires-ar",
+    "real_name": "Estadio Islas Malvinas"
+  },
+  {
+    "id": "arena-de-resistencia-ar",
+    "real_name": "Estadio Juan Alberto García"
+  },
+  {
+    "id": "arena-del-parque-de-la-plata-ar",
+    "real_name": "Estadio Juan Carmelo Zerillo"
+  },
+  {
+    "id": "arena-metropolitano-de-san-miguel-de-tucuman-ar",
+    "real_name": "Estadio La Ciudadela"
+  },
+  {
+    "id": "arena-de-san-isidro-ar",
+    "real_name": "Estadio La Quema"
+  },
+  {
+    "id": "arena-central-de-buenos-aires-ar",
+    "real_name": "Estadio Malvinas Argentinas"
+  },
+  {
+    "id": "parque-de-san-carlos-de-bolivar-ar",
+    "real_name": "Estadio Municipal Eva Perón"
+  },
+  {
+    "id": "parque-de-buenos-aires-ar",
+    "real_name": "Estadio República de Mataderos"
+  },
+  {
+    "id": "fortaleza-de-moron-ar",
+    "real_name": "Estadio Nuevo Francisco Urbano"
+  },
+  {
+    "id": "fortaleza-criollo-de-maipu-ar",
+    "real_name": "Estadio Omar Higinio Sperdutti"
+  },
+  {
+    "id": "fortaleza-central-de-parana-ar",
+    "real_name": "Estadio Presbítero Bartolomé Grella"
+  },
+  {
+    "id": "esperanza-de-boquero-avela-stadium-ar",
+    "real_name": "Estadio Ciudad de Caseros"
+  },
+  {
+    "id": "granada-y-tiete-de-solano-stadium-ar",
+    "real_name": "Estadio El Gigante del Norte"
+  },
+  {
+    "id": "arena-criollo-de-salta-ar",
+    "real_name": "Estadio Padre Ernesto Martearena"
+  },
+  {
+    "id": "racing-de-campana-stadium-ar",
+    "real_name": "Estadio Miguel Sancho"
+  },
+  {
+    "id": "fortaleza-de-ramallo-ar",
+    "real_name": "Estadio Salomón Boeseldín"
+  },
+  {
+    "id": "fortaleza-de-caseros-ar",
+    "real_name": "Estadio Tres de Febrero"
+  },
+  {
+    "id": "altavista-stadium-ar",
+    "real_name": "Estadio La Quema"
+  },
+  {
+    "id": "ame-boys-stadium-ar",
+    "real_name": "Estadio Islas Malvinas"
+  },
+  {
+    "id": "abicana-stadium-ar",
+    "real_name": "Estadio Tres de Febrero"
+  },
+  {
+    "id": "alameda-brejo-stadium-ar",
+    "real_name": "Estadio Fragata Presidente Sarmiento"
+  },
+  {
+    "id": "cambui-noreno-de-solano-stadium-ar",
+    "real_name": "Estadio Padre Ernesto Martearena"
+  },
+  {
+    "id": "corrente-de-belmiro-stadium-ar",
+    "real_name": "Estadio Municipal Eva Perón"
+  },
+  {
+    "id": "club-atletico-cajueiro-juniors-stadium-ar",
+    "real_name": "Estadio de Chacarita Juniors"
+  },
+  {
+    "id": "club-atletico-caete-stadium-ar",
+    "real_name": "Estadio Brigadier General Estanislao López"
+  },
+  {
+    "id": "club-feuela-corrente-oeiras-stadium-ar",
+    "real_name": "Estadio Arquitecto Ricardo Etcheverri"
+  },
+  {
+    "id": "cielito-stadium-ar",
+    "real_name": "Estadio Libertarios Unidos"
+  },
+  {
+    "id": "diamante-de-buenavista-stadium-ar",
+    "real_name": "Estadio Juan Pasquale"
+  },
+  {
+    "id": "deportivo-mauela-stadium-ar",
+    "real_name": "Estadio Abel Sastre"
+  },
+  {
+    "id": "deportivo-mogi-stadium-ar",
+    "real_name": "Estadio Omar Higinio Sperdutti"
+  },
+  {
+    "id": "deportivo-miramar-stadium-ar",
+    "real_name": "Estadio Nuevo Francisco Urbano"
+  },
+  {
+    "id": "parque-criollo-de-santiago-del-estero-ar",
+    "real_name": "Estadio Doctores José y Antonio Castiglione"
+  },
+  {
+    "id": "fortaleza-de-salta-ar",
+    "real_name": "Estadio El Gigante del Norte"
+  },
+  {
+    "id": "forinufu-morada-stadium-ar",
+    "real_name": "Estadio Ciudad de Libertad"
+  },
+  {
+    "id": "lapa-aurenas-stadium-ar",
+    "real_name": "Estadio Eduardo Gallardón"
+  },
+  {
+    "id": "estadio-metropolitano-de-rafaela-ar",
+    "real_name": "Estadio Nuevo Monumental"
+  },
+  {
+    "id": "estadio-del-sur-de-carlos-casares-ar",
+    "real_name": "Estadio Ofelia Rosenzuaig"
+  },
+  {
+    "id": "portela-stadium-ar",
+    "real_name": "Estadio Presbítero Bartolomé Grella"
+  },
+  {
+    "id": "queluz-atletico-club-stadium-ar",
+    "real_name": "Estadio Centenario Ciudad de Quilmes"
+  },
+  {
+    "id": "sute-morada-de-tabasco-stadium-ar",
+    "real_name": "Estadio La Ciudadela"
+  },
+  {
+    "id": "sute-miramar-stadium-ar",
+    "real_name": "Estadio Malvinas Argentinas"
+  },
+  {
+    "id": "sute-tabasco-stadium-ar",
+    "real_name": "Estadio Dr. Osvaldo Baletto"
+  },
+  {
+    "id": "tabasco-stadium-ar",
+    "real_name": "Estadio Alfredo Beranger"
+  },
+  {
+    "id": "parque-federal-de-merlo-ar",
+    "real_name": "Estadio Juan Carlos Brieva"
+  },
+  {
+    "id": "estadio-federal-de-monte-maiz-ar",
+    "real_name": "Estadio Modesto Marrone"
+  },
+  {
+    "id": "estadio-metropolitano-de-rio-cuarto-ar",
+    "real_name": "Estadio 9 de Julio"
+  },
+  {
+    "id": "estadio-de-rincon-de-los-sauces-ar",
+    "real_name": "Estadio Elías Moisés Gómez"
+  },
+  {
+    "id": "arena-federal-de-chivilcoy-ar",
+    "real_name": "Estadio José María Paz"
+  },
+  {
+    "id": "estadio-de-formosa-ar",
+    "real_name": "Estadio 17 de Octubre"
+  },
+  {
+    "id": "arena-central-de-claypole-ar",
+    "real_name": "Estadio Rodolfo Vicente Capocasa"
+  },
+  {
+    "id": "arena-del-parque-de-buenos-aires-ar",
+    "real_name": "Estadio Tres de Febrero"
+  },
+  {
+    "id": "parque-popular-de-campo-grande-br",
+    "real_name": "Estádio Jacques da Luz"
+  },
+  {
+    "id": "caldeirao-municipal-de-caxias-do-sul-br",
+    "real_name": "Estádio Centenário"
+  },
+  {
+    "id": "parque-tricolor-de-aracaju-br",
+    "real_name": "Estádio Estadual Lourival Baptista"
+  },
+  {
+    "id": "estadio-popular-de-horizonte-br",
+    "real_name": "Estádio Domingão"
+  },
+  {
+    "id": "arena-popular-de-manaus-br",
+    "real_name": "Estádio Carlos Zamith"
+  },
+  {
+    "id": "arena-municipal-de-porto-seguro-br",
+    "real_name": "Estádio Municipal Agnaldo Bento dos Santos"
+  },
+  {
+    "id": "estadio-metropolitano-de-maracanau-br",
+    "real_name": "Estádio Prefeito Almir Dutra"
+  },
+  {
+    "id": "caldeirao-municipal-de-iguatu-br",
+    "real_name": "Estádio Antônio Moreno de Mello"
+  },
+  {
+    "id": "estadio-municipal-de-taguatinga-br",
+    "real_name": "Estádio Elmo Serejo Farias"
+  },
+  {
+    "id": "parque-municipal-de-ouvidor-br",
+    "real_name": "Estádio Municipal Luiz Benedito"
+  },
+  {
+    "id": "parque-municipal-de-goiatuba-br",
+    "real_name": "Estádio Divino Garcia Rosa"
+  },
+  {
+    "id": "caldeirao-municipal-de-mato-grosso-do-sul-br",
+    "real_name": "Estádio Antônio Santo Renosto"
+  },
+  {
+    "id": "parque-municipal-de-tombos-br",
+    "real_name": "Estádio Antônio Guimarães de Almeida"
+  },
+  {
+    "id": "estadio-municipal-de-campina-grande-br",
+    "real_name": "Estádio Governador Ernani Sátyro"
+  },
+  {
+    "id": "estadio-municipal-de-pato-branco-br",
+    "real_name": "Estádio Os Pioneiros"
+  },
+  {
+    "id": "caldeirao-municipal-de-sao-lourenco-da-mata-br",
+    "real_name": "Arena de Pernambuco"
+  },
+  {
+    "id": "arena-nacional-de-altos-br",
+    "real_name": "Estádio Municipal Felipe Raulino"
+  },
+  {
+    "id": "arena-municipal-de-parnaiba-br",
+    "real_name": "Estádio Pedro Alelaf"
+  },
+  {
+    "id": "parque-nacional-de-saquarema-br",
+    "real_name": "Estádio Lourival Gomes de Almeida"
+  },
+  {
+    "id": "parque-municipal-de-itaborai-br",
+    "real_name": "Estádio Municipal Alziro de Almeida"
+  },
+  {
+    "id": "arena-municipal-de-natal-br",
+    "real_name": "Estádio Frasqueirão"
+  },
+  {
+    "id": "caldeirao-popular-de-natal-br",
+    "real_name": "Arena das Dunas"
+  },
+  {
+    "id": "caldeirao-alvinegro-de-rolim-de-moura-br",
+    "real_name": "Estádio Municipal José Ângelo Cassol"
+  },
+  {
+    "id": "parque-rubro-de-boa-vista-br",
+    "real_name": "Estádio Flamarion Vasconcelos"
+  },
+  {
+    "id": "parque-metropolitano-de-rio-do-sul-br",
+    "real_name": "Estádio Municipal Alfredo João Krieck"
+  },
+  {
+    "id": "arena-municipal-de-senador-guiomard-br",
+    "real_name": "Estádio Nabor Júnior"
+  },
+  {
+    "id": "caldeirao-municipal-de-rio-branco-br",
+    "real_name": "Arena da Floresta"
+  },
+  {
+    "id": "arena-popular-de-rio-branco-br",
+    "real_name": "Estádio Antônio Aquino Lopes"
+  },
+  {
+    "id": "caldeirao-rubro-de-santana-br",
+    "real_name": "Estádio Augusto Antunes"
+  },
+  {
+    "id": "parque-tricolor-de-macapa-br",
+    "real_name": "Estádio Municipal Glicério Marques"
+  },
+  {
+    "id": "parque-municipal-de-itacoatiara-br",
+    "real_name": "Estádio Floro de Mendonça"
+  },
+  {
+    "id": "estadio-municipal-de-manaus-br",
+    "real_name": "Estádio Ismael Benigno"
+  },
+  {
+    "id": "caldeirao-nacional-de-santarem-br",
+    "real_name": "Estádio Colosso do Tapajós"
+  },
+  {
+    "id": "caldeirao-municipal-de-capitao-poco-br",
+    "real_name": "Estádio Municipal Rufino de Souza"
+  },
+  {
+    "id": "parque-municipal-de-cameta-br",
+    "real_name": "Estádio Parque do Bacurau"
+  },
+  {
+    "id": "arena-municipal-de-santarem-br",
+    "real_name": "Estádio Colosso do Tapajós"
+  },
+  {
+    "id": "estadio-metropolitano-de-belterra-br",
+    "real_name": "Estádio Dedé Cão"
+  },
+  {
+    "id": "arena-municipal-de-tuntum-br",
+    "real_name": "Estádio Rafael Seabra"
+  },
+  {
+    "id": "arena-rubro-de-teresina-br",
+    "real_name": "Estádio Municipal Lindolfo Monteiro"
+  },
+  {
+    "id": "parque-municipal-de-floriano-br",
+    "real_name": "Estádio Tibério Nunes"
+  },
+  {
+    "id": "parque-nacional-de-oeiras-br",
+    "real_name": "Estádio Municipal Gerson Campos"
+  },
+  {
+    "id": "estadio-municipal-de-teresina-br",
+    "real_name": "Estádio Governador Alberto Tavares Silva"
+  },
+  {
+    "id": "parque-rubro-de-parnamirim-br",
+    "real_name": "Estádio Chico Ribeiro"
+  },
+  {
+    "id": "caldeirao-alvinegro-de-natal-br",
+    "real_name": "Estádio Juvenal Lamartine"
+  },
+  {
+    "id": "parque-municipal-de-sape-br",
+    "real_name": "Estádio Toca do Papão"
+  },
+  {
+    "id": "estadio-nacional-de-pombal-br",
+    "real_name": "Estádio Municipal Francisco Pereira Vieira"
+  },
+  {
+    "id": "arena-municipal-de-vitoria-de-santo-antao-br",
+    "real_name": "Estádio Municipal Severino Cândido Carneiro"
+  },
+  {
+    "id": "parque-municipal-de-coruripe-br",
+    "real_name": "Estádio Gerson Amaral"
+  },
+  {
+    "id": "arena-popular-de-arapiraca-br",
+    "real_name": "Estádio Municipal Coaracy da Mata Fonseca"
+  },
+  {
+    "id": "parque-municipal-de-penedo-br",
+    "real_name": "Estádio Dr. Alfredo Leahy"
+  },
+  {
+    "id": "caldeirao-municipal-de-jequie-br",
+    "real_name": "Estádio Waldomiro Borges"
+  },
+  {
+    "id": "caldeirao-tricolor-de-brasilia-br",
+    "real_name": "Estádio Ciro Machado do Espírito Santo"
+  },
+  {
+    "id": "arena-municipal-de-jatai-br",
+    "real_name": "Estádio Municipal Jerônimo Ferreira Fraga"
+  },
+  {
+    "id": "arena-alvinegro-de-neropolis-br",
+    "real_name": "Estádio Jaime Guerra"
+  },
+  {
+    "id": "arena-municipal-de-chapada-dos-guimaraes-br",
+    "real_name": "Estádio Apolônio Bouret de Mello"
+  },
+  {
+    "id": "estadio-municipal-de-nova-mutum-br",
+    "real_name": "Estádio Valdir Doilho Wons"
+  },
+  {
+    "id": "caldeirao-municipal-de-sinop-br",
+    "real_name": "Estádio Municipal Massami Uriu"
+  },
+  {
+    "id": "parque-metropolitano-de-rondonopolis-br",
+    "real_name": "Estádio Engenheiro Luthero Lopes"
+  },
+  {
+    "id": "parque-municipal-de-varzea-grande-br",
+    "real_name": "Estádio Dito Souza"
+  },
+  {
+    "id": "caldeirao-alvinegro-de-campo-grande-br",
+    "real_name": "Estádio Jacques da Luz"
+  },
+  {
+    "id": "estadio-alvinegro-de-dourados-br",
+    "real_name": "Estádio Fredis Saldivar"
+  },
+  {
+    "id": "arena-nacional-de-bataguassu-br",
+    "real_name": "Estádio Municipal João de Souza"
+  },
+  {
+    "id": "arena-metropolitano-de-itabirito-br",
+    "real_name": "Estádio Coronel Afonso de Moura Castro"
+  },
+  {
+    "id": "caldeirao-rubro-de-castelo-br",
+    "real_name": "Estádio Emílio Nemer"
+  },
+  {
+    "id": "caldeirao-alvinegro-de-serra-br",
+    "real_name": "Estádio Municipal Roberto Siqueira Costa"
+  },
+  {
+    "id": "parque-alvinegro-de-vila-velha-br",
+    "real_name": "Estádio Manoel de Araújo Oliveira"
+  },
+  {
+    "id": "parque-municipal-de-campo-largo-br",
+    "real_name": "Estádio Municipal Atílio Gionédis"
+  },
+  {
+    "id": "arena-alvinegro-de-capao-da-canoa-br",
+    "real_name": "Estádio Francisco Novelletto Neto"
+  },
+  {
+    "id": "arena-rubro-de-santa-maria-br",
+    "real_name": "Estádio Presidente Vargas"
+  },
+  {
+    "id": "serra-das-hortensias-arena-br",
+    "real_name": "Estádio da Vila Olímpica da Várzea Grande"
+  },
+  {
+    "id": "vale-celeste-arena-br",
+    "real_name": "Estádio Municipal Martins Pereira"
+  },
+  {
+    "id": "araras-verde-arena-br",
+    "real_name": "Estádio Dr. Hermínio Ometto"
+  },
+  {
+    "id": "verde-do-cariri-arena-br",
+    "real_name": "Estádio Mauro Sampaio"
+  },
+  {
+    "id": "tricolor-do-reboucas-arena-br",
+    "real_name": "Estádio Durival Britto e Silva"
+  },
+  {
+    "id": "mooca-grena-arena-br",
+    "real_name": "Estádio Conde Rodolfo Crespi"
+  },
+  {
+    "id": "campos-alvinegro-arena-br",
+    "real_name": "Estádio Godofredo Cruz"
+  },
+  {
+    "id": "tricolor-do-planalto-arena-br",
+    "real_name": "Estádio Vermelhão da Serra"
+  },
+  {
+    "id": "atletico-cambui-stadium-co",
+    "real_name": "Estadio Olímpico Pascual Guerrero"
+  },
+  {
+    "id": "bambu-juniors-de-cambui-stadium-co",
+    "real_name": "Estadio Olímpico Pascual Guerrero"
+  },
+  {
+    "id": "deportivo-la-encanto-stadium-co",
+    "real_name": "Estadio Metropolitano de Techo"
+  },
+  {
+    "id": "formosa-fc-stadium-co",
+    "real_name": "Estadio Metropolitano de Techo"
+  },
+  {
+    "id": "independiente-morada-stadium-co",
+    "real_name": "Estadio Atanasio Girardot"
+  },
+  {
+    "id": "idiyegozole-de-brejo-stadium-co",
+    "real_name": "Estadio Metropolitano de Techo"
+  },
+  {
+    "id": "mefayauela-stadium-co",
+    "real_name": "Estadio Nemesio Camacho El Campín"
+  },
+  {
+    "id": "atletico-buenavista-stadium-co",
+    "real_name": "Estadio Américo Montanini"
+  },
+  {
+    "id": "barreiras-cambui-fc-stadium-co",
+    "real_name": "Estadio La Independencia"
+  },
+  {
+    "id": "cielito-deportivo-stadium-co",
+    "real_name": "Estadio General Santander"
+  },
+  {
+    "id": "dorado-quatis-stadium-co",
+    "real_name": "Estadio Centenario de Armenia"
+  },
+  {
+    "id": "deportivo-puyasudri-stadium-co",
+    "real_name": "Estadio Hernán Ramírez Villegas"
+  },
+  {
+    "id": "esperanza-fc-stadium-co",
+    "real_name": "Estadio Polideportivo Sur"
+  },
+  {
+    "id": "independiente-yara-stadium-co",
+    "real_name": "Estadio Municipal Raúl Miranda"
+  },
+  {
+    "id": "idiyegozole-de-portela-stadium-co",
+    "real_name": "Estadio Doce de Octubre"
+  },
+  {
+    "id": "jacarei-de-campana-stadium-co",
+    "real_name": "Estadio Jaraguay"
+  },
+  {
+    "id": "lagoinha-fc-stadium-co",
+    "real_name": "Estadio Bello Horizonte - Rey Pelé"
+  },
+  {
+    "id": "pitanga-barreiras-stadium-co",
+    "real_name": "Estadio La Independencia"
+  },
+  {
+    "id": "real-ceimubomoge-stadium-co",
+    "real_name": "Estadio Luis Carlos Galán Sarmiento"
+  },
+  {
+    "id": "real-serrania-stadium-co",
+    "real_name": "Estadio Villa Concha"
+  },
+  {
+    "id": "ribera-altavista-diamante-stadium-co",
+    "real_name": "Estadio Alberto Grisales"
+  },
+  {
+    "id": "tiete-fc-stadium-co",
+    "real_name": "Estadio Metropolitano de Techo"
+  },
+  {
+    "id": "arboleda-pouso-cielito-stadium-ve",
+    "real_name": "Estadio Complejo Deportivo Socialista"
+  },
+  {
+    "id": "deportivo-la-granada-stadium-ve",
+    "real_name": "Estadio Olímpico de la UCV"
+  },
+  {
+    "id": "deportivo-laguna-stadium-ve",
+    "real_name": "Estadio Farid Richa"
+  },
+  {
+    "id": "mucalapije-stadium-ve",
+    "real_name": "Estadio Olímpico de la UCV"
+  },
+  {
+    "id": "uquibotefomu-cambui-stadium-ve",
+    "real_name": "Estadio Olímpico de la UCV"
+  },
+  {
+    "id": "zarco-fc-buenavista-ii-stadium-ve",
+    "real_name": "Estadio Agustín Tovar"
+  },
+  {
+    "id": "zarco-stadium-ve",
+    "real_name": "Estadio Agustín Tovar"
+  },
+  {
+    "id": "altavista-fc-stadium-ve",
+    "real_name": "Estadio José Antonio Anzoátegui"
+  },
+  {
+    "id": "arboleda-fc-stadium-ve",
+    "real_name": "Estadio Olímpico Hermanos Ghersi Páez"
+  },
+  {
+    "id": "belmiro-sc-stadium-ve",
+    "real_name": "Estadio Ricardo Tulio Maya"
+  },
+  {
+    "id": "cs-miramar-de-la-granada-stadium-ve",
+    "real_name": "Estadio Camurí Chico"
+  },
+  {
+    "id": "dynamo-pouso-fc-stadium-ve",
+    "real_name": "Estadio Francisco Massiani"
+  },
+  {
+    "id": "morada-de-gravata-stadium-ve",
+    "real_name": "Estadio Cachamay"
+  },
+  {
+    "id": "miramar-stadium-ve",
+    "real_name": "Estadio Monumental de Maturín"
+  },
+  {
+    "id": "real-formosa-sc-stadium-ve",
+    "real_name": "Estadio Pedro Rafael Chávez"
+  },
+  {
+    "id": "terraalta-fc-stadium-ve",
+    "real_name": "Estadio José Alberto Pérez"
+  },
+  {
+    "id": "urucuca-sc-stadium-ve",
+    "real_name": "Estadio Umberto Laurano"
+  },
+  {
+    "id": "yufalujo-fc-stadium-ve",
+    "real_name": "Estadio Florentino Oropeza"
+  },
+  {
+    "id": "estadio-arboleda-belmiro-ve",
+    "real_name": "Estadio Alexander Bottini"
+  },
+  {
+    "id": "cajueiro-deportivo-valverde-ve",
+    "real_name": "Estadio Complejo Deportivo Socialista"
+  },
+  {
+    "id": "club-atletico-terraalta-stadium-py",
+    "real_name": "Estadio Erico Galeano Segovia"
+  },
+  {
+    "id": "riberalta-fc-stadium-py",
+    "real_name": "Estadio Jardines del Kelito"
+  },
+  {
+    "id": "pedrera-ac-stadium-py",
+    "real_name": "Estadio Municipal de Carapeguá"
+  },
+  {
+    "id": "12-de-junio-de-viana-herval-stadium-py",
+    "real_name": "Estadio Facundo de León Fossati"
+  },
+  {
+    "id": "esperanza-fc-stadium-py",
+    "real_name": "Estadio Villa Alegre"
+  },
+  {
+    "id": "noreno-aurenas-stadium-py",
+    "real_name": "Estadio Arsenio Erico"
+  },
+  {
+    "id": "solano-sute-lagoinha-stadium-py",
+    "real_name": "Estadio Gunther Vogel"
+  },
+  {
+    "id": "solano-altavista-stadium-py",
+    "real_name": "Estadio La Fortaleza del Pikysyry"
+  },
+  {
+    "id": "granada-campana-stadium-py",
+    "real_name": "Estadio Ka'arendy"
+  },
+  {
+    "id": "ronda-ne-stadium-py",
+    "real_name": "Estadio La Arboleda"
+  },
+  {
+    "id": "sefo-de-avela-stadium-py",
+    "real_name": "Estadio Luis Alfonso Giagni"
+  },
+  {
+    "id": "solano-tabasco-stadium-py",
+    "real_name": "Estadio Martín Torres"
+  },
+  {
+    "id": "cs-2-de-mayo-stadium-py",
+    "real_name": "Estadio Río Parapití"
+  },
+  {
+    "id": "gijieda-stadium-py",
+    "real_name": "Estadio Parque del Guairá"
+  },
+  {
+    "id": "gravata-stadium-py",
+    "real_name": "Estadio Rogelio Livieres"
+  },
+  {
+    "id": "caete-portela-stadium-py",
+    "real_name": "Estadio General Pablo Rojas"
+  },
+  {
+    "id": "olaria-stadium-py",
+    "real_name": "Estadio Osvaldo Domínguez Dibb"
+  },
+  {
+    "id": "tabasco-stadium-py",
+    "real_name": "Estadio Toribio Vargas"
+  },
+  {
+    "id": "caete-fc-stadium-uy",
+    "real_name": "Estadio Parque Palermo"
+  },
+  {
+    "id": "huerto-del-piedra-de-la-arena-fc-stadium-uy",
+    "real_name": "Estadio Parque Palermo"
+  },
+  {
+    "id": "la-lapa-stadium-uy",
+    "real_name": "Estadio Parque Abraham Paladino"
+  },
+  {
+    "id": "miramar-city-tiete-stadium-uy",
+    "real_name": "Estadio Luis Franzini"
+  },
+  {
+    "id": "olaria-de-la-pogi-stadium-uy",
+    "real_name": "Estadio Parque Abraham Paladino"
+  },
+  {
+    "id": "albion-fc-stadium-uy",
+    "real_name": "Estadio Parque Federico Omar Saroldi"
+  },
+  {
+    "id": "corrente-stadium-uy",
+    "real_name": "Estadio Parque Maracaná"
+  },
+  {
+    "id": "caete-laguna-stadium-uy",
+    "real_name": "Estadio Arquitecto Antonio Eleuterio Ubilla"
+  },
+  {
+    "id": "formosa-stadium-uy",
+    "real_name": "Estadio Parque Capurro"
+  },
+  {
+    "id": "limoeiro-uy-stadium-uy",
+    "real_name": "Estadio Belvedere"
+  },
+  {
+    "id": "miramar-wanderers-stadium-uy",
+    "real_name": "Estadio Parque Alfredo Víctor Viera"
+  },
+  {
+    "id": "portela-fc-stadium-uy",
+    "real_name": "Estadio Parque Artigas"
+  },
+  {
+    "id": "pedrera-corvacho-stadium-uy",
+    "real_name": "Estadio Profesor Alberto Suppici"
+  },
+  {
+    "id": "racing-de-miramar-stadium-uy",
+    "real_name": "Estadio Parque Osvaldo Roberto"
+  },
+  {
+    "id": "ribeira-stadium-uy",
+    "real_name": "Estadio Complejo Rentistas"
+  },
+  {
+    "id": "ribeira-pedrera-uy-stadium-uy",
+    "real_name": "Estadio Parque Federico Omar Saroldi"
+  },
+  {
+    "id": "urucuca-miramar-fc-stadium-uy",
+    "real_name": "Estadio Parque ANCAP"
+  },
+  {
+    "id": "deportivo-cambui-stadium-ec",
+    "real_name": "Estadio Alejandro Serrano Aguilar"
+  },
+  {
+    "id": "granada-city-stadium-ec",
+    "real_name": "Estadio Christian Benítez Betancourt"
+  },
+  {
+    "id": "miramar-fc-stadium-ec",
+    "real_name": "Estadio Jocay"
+  },
+  {
+    "id": "sute-avela-fc-stadium-ec",
+    "real_name": "Estadio Olímpico de Ibarra"
+  },
+  {
+    "id": "tiete-uposatodefi-stadium-ec",
+    "real_name": "Estadio Bellavista"
+  },
+  {
+    "id": "22-de-julio-stadium-ec",
+    "real_name": "Estadio Folke Anderson"
+  },
+  {
+    "id": "cajueiro-fc-stadium-ec",
+    "real_name": "Estadio Olímpico Atahualpa"
+  },
+  {
+    "id": "el-noreno-stadium-ec",
+    "real_name": "Estadio Olímpico Atahualpa"
+  },
+  {
+    "id": "granada-sc-stadium-ec",
+    "real_name": "Estadio Jorge Andrade Cantos"
+  },
+  {
+    "id": "independiente-juniors-stadium-ec",
+    "real_name": "Estadio Banco Guayaquil"
+  },
+  {
+    "id": "limoeiro-del-noreno-stadium-ec",
+    "real_name": "Estadio Olímpico de Ibarra"
+  },
+  {
+    "id": "lagoinha-stadium-ec",
+    "real_name": "Estadio Federativo Reina del Cisne"
+  },
+  {
+    "id": "miramar-stadium-ec",
+    "real_name": "Estadio Bellavista"
+  },
+  {
+    "id": "morada-ronda-sc-stadium-ec",
+    "real_name": "Estadio Bellavista"
+  },
+  {
+    "id": "uquibotefomu-corrente-del-esperanza-stadium-ec",
+    "real_name": "Estadio Olímpico Atahualpa"
+  },
+  {
+    "id": "villanueva-fc-stadium-ec",
+    "real_name": "Estadio Olímpico Atahualpa"
+  },
+  {
+    "id": "club-bredaal-stadium-be",
+    "real_name": "Jan Breydelstadion"
+  },
+  {
+    "id": "deventerdorp-be",
+    "real_name": "Daknamstadion"
+  },
+  {
+    "id": "goudal-arena-b-be",
+    "real_name": "Chillax Arena"
+  },
+  {
+    "id": "kelvinside-be",
+    "real_name": "Kehrwegstadion"
+  },
+  {
+    "id": "rsca-carwood-newhaven-be",
+    "real_name": "RSCA Belfius Academy"
+  },
+  {
+    "id": "odebero-selby-be",
+    "real_name": "Olympisch Stadion"
+  },
+  {
+    "id": "pinehurst-be",
+    "real_name": "Patrostadion"
+  },
+  {
+    "id": "raal-la-linford-stadium-be",
+    "real_name": "Stade du Tivoli"
+  },
+  {
+    "id": "semeerbe-be",
+    "real_name": "Schiervelde"
+  },
+  {
+    "id": "sotuzerababurg-be",
+    "real_name": "Soevereinstadion"
+  },
+  {
+    "id": "sneeker-de-roermond-be",
+    "real_name": "Stade de Rocourt"
+  },
+  {
+    "id": "sneeker-du-purmerend-be",
+    "real_name": "Stade du Pairay"
+  },
+  {
+    "id": "sneeker-roermond-upadam-be",
+    "real_name": "Stade Robert Urbain"
+  },
+  {
+    "id": "sneeker-yosu-groenveld-be",
+    "real_name": "Stade Yvan Georges"
+  },
+  {
+    "id": "stonehaven-stonehaven-helmondal-be",
+    "real_name": "Stedelijk Sportstadion Hasselt"
+  },
+  {
+    "id": "sute-lapa-de-quitanda-stadium-cl",
+    "real_name": "Estadio Municipal Lucio Fariña Fernández"
+  },
+  {
+    "id": "uquibotefomu-de-corvacho-stadium-cl",
+    "real_name": "Estadio Ester Roa Rebolledo"
+  },
+  {
+    "id": "aurenas-ipiranga-stadium-cl",
+    "real_name": "Estadio Bicentenario de La Florida"
+  },
+  {
+    "id": "club-dorado-altavista-stadium-cl",
+    "real_name": "Estadio Regional Calvo y Bascuñán"
+  },
+  {
+    "id": "cielito-urucuca-stadium-cl",
+    "real_name": "Estadio Francisco Sánchez Rumoroso"
+  },
+  {
+    "id": "corvacho-urucuca-stadium-cl",
+    "real_name": "Estadio La Granja"
+  },
+  {
+    "id": "dorado-riberalta-stadium-cl",
+    "real_name": "Estadio Municipal Leonel Sánchez Lineros"
+  },
+  {
+    "id": "dorado-sorriso-cambui-stadium-cl",
+    "real_name": "Estadio Municipal Joaquín Muñoz García"
+  },
+  {
+    "id": "encanto-de-voda-del-mogi-stadium-cl",
+    "real_name": "Estadio Sausalito"
+  },
+  {
+    "id": "o-herval-stadium-cl",
+    "real_name": "Estadio El Teniente"
+  },
+  {
+    "id": "rangers-de-tiete-stadium-cl",
+    "real_name": "Estadio Fiscal de Talca"
+  },
+  {
+    "id": "santana-wanderers-stadium-cl",
+    "real_name": "Estadio Elías Figueroa Brander"
+  },
+  {
+    "id": "uceme-la-cambui-stadium-cl",
+    "real_name": "Estadio Municipal Nicolás Chahuán Nazar"
+  },
+  {
+    "id": "uquibotefomu-de-cambui-stadium-cl",
+    "real_name": "Estadio Nacional Julio Martínez Prádanos"
+  },
+  {
+    "id": "berlin-sportpark-de",
+    "real_name": "Olympiastadion Berlin"
+  },
+  {
+    "id": "rot-wei-stadion-aue-de",
+    "real_name": "Erzgebirgsstadion"
+  },
+  {
+    "id": "eisen-sportpark-schweinfurt-de",
+    "real_name": "Sachs-Stadion"
+  },
+  {
+    "id": "cologne-arena-de",
+    "real_name": "Südstadion"
+  },
+  {
+    "id": "blau-wei-arena-stuttgart-de",
+    "real_name": "WIRmachenDRUCK Arena"
+  },
+  {
+    "id": "kolkwitz-stadion-de",
+    "real_name": "Sportpark Krieschow"
+  },
+  {
+    "id": "blau-wei-stadion-hamburg-de",
+    "real_name": "ETV-Sportzentrum Hoheluft"
+  },
+  {
+    "id": "grun-schwarz-kampfbahn-tonisvorst-de",
+    "real_name": "YAYLA-Sportpark"
+  },
+  {
+    "id": "edewecht-kampfbahn-de",
+    "real_name": "Haskamp-Arena"
+  },
+  {
+    "id": "luneburg-stadion-de",
+    "real_name": "Sportanlage Sülzwiesen"
+  },
+  {
+    "id": "lubeck-sportpark-de",
+    "real_name": "Stadion Buniamshof"
+  },
+  {
+    "id": "stadtelf-kampfbahn-mainz-de",
+    "real_name": "Otto-Schott-Sportzentrum"
+  },
+  {
+    "id": "stadtelf-sportpark-hamm-de",
+    "real_name": "Helmut-Voss-Arena im Papenloh"
+  },
+  {
+    "id": "stade-noir-blanc-de-saint-denis-fr",
+    "real_name": "Stade de France"
+  },
+  {
+    "id": "senval-aureval-beauly-fr",
+    "real_name": "Stade Auguste-Bonal"
+  },
+  {
+    "id": "senval-aureval-grassin-fr",
+    "real_name": "Stade Auguste-Gentelet"
+  },
+  {
+    "id": "senval-cahorsin-meauxin-fr",
+    "real_name": "Stade Charles-Massot"
+  },
+  {
+    "id": "senval-de-la-poisval-fr",
+    "real_name": "Stade de Guentrange"
+  },
+  {
+    "id": "senval-de-la-senval-fr",
+    "real_name": "Stade de la Source"
+  },
+  {
+    "id": "senval-de-limval-de-tarbesin-fr",
+    "real_name": "Stade de Lattre-de-Tassigny"
+  },
+  {
+    "id": "senval-meauxin-vichyin-fr",
+    "real_name": "Stade Marcel-Verchère"
+  },
+  {
+    "id": "senval-meauxin-d-orval-fr",
+    "real_name": "Stade Michel-d'Ornano"
+  },
+  {
+    "id": "senval-ramval-duberny-fr",
+    "real_name": "Stade Robert-Diochon"
+  },
+  {
+    "id": "arene-de-boulogne-sur-mer-fr",
+    "real_name": "Stade de la Libération"
+  },
+  {
+    "id": "estadio-municipal-25-de-abril-pt",
+    "real_name": "Estádio Municipal 25 de Abril"
+  },
+  {
+    "id": "parque-alvinegro-de-aves-pt",
+    "real_name": "Estádio do Clube Desportivo das Aves"
+  },
+  {
+    "id": "estadio-do-mogi-pt",
+    "real_name": "Estádio do Mar"
+  },
+  {
+    "id": "estadio-du-miramar-de-mogi-pt",
+    "real_name": "Estádio Dr. Machado de Matos"
+  },
+  {
+    "id": "estadio-du-miramar-penha-pt",
+    "real_name": "Estádio Dr. Magalhães Pessoa"
+  },
+  {
+    "id": "estadio-do-lagoinha-de-limoeiro-pt",
+    "real_name": "Estádio do Lusitânia de Lourosa"
+  },
+  {
+    "id": "estadio-muriae-morada-pt",
+    "real_name": "Estádio Manuel Marques"
+  },
+  {
+    "id": "estadio-miramar-de-caete-pt",
+    "real_name": "Estádio Marcolino de Castro"
+  },
+  {
+    "id": "estadio-municipal-ermo-muriae-bambui-tabajara-pt",
+    "real_name": "Estádio Municipal Eng. Manuel Branco Teixeira"
+  },
+  {
+    "id": "estadio-municipal-de-portela-pt",
+    "real_name": "Estádio Municipal de Portimão"
+  },
+  {
+    "id": "estadio-de-sipo-lapa-pt",
+    "real_name": "Estádio de São Luís"
+  },
+  {
+    "id": "club-fc-uposatodefi-stadium-bo",
+    "real_name": "Estadio Félix Capriles"
+  },
+  {
+    "id": "gv-sute-jau-stadium-bo",
+    "real_name": "Estadio Jesús Bermúdez"
+  },
+  {
+    "id": "olaria-pitanga-stadium-bo",
+    "real_name": "Estadio Ramón Tahuichi Aguilera"
+  },
+  {
+    "id": "the-sorriso-stadium-bo",
+    "real_name": "Estadio Hernando Siles"
+  },
+  {
+    "id": "arboleda-de-boquero-belmiro-stadium-bo",
+    "real_name": "Estadio Municipal de El Alto"
+  },
+  {
+    "id": "cd-real-terraalta-stadium-bo",
+    "real_name": "Estadio IV Centenario"
+  },
+  {
+    "id": "cd-sute-avela-stadium-bo",
+    "real_name": "Estadio Dr. Carlos Villegas"
+  },
+  {
+    "id": "cdt-real-olivo-stadium-bo",
+    "real_name": "Estadio Jesús Bermúdez"
+  },
+  {
+    "id": "gravata-stadium-bo",
+    "real_name": "Estadio Gilberto Parada"
+  },
+  {
+    "id": "cruceno-del-norte-arena-bo",
+    "real_name": "Estadio Samuel Vaca Jiménez"
+  },
+  {
+    "id": "deportivo-granada-stadium-pe",
+    "real_name": "Estadio Inca Garcilaso de la Vega"
+  },
+  {
+    "id": "uquibotefomu-terraalta-de-cajueiro-stadium-pe",
+    "real_name": "Estadio Héroes de San Ramón"
+  },
+  {
+    "id": "aurenas-atletico-de-sorriso-stadium-pe",
+    "real_name": "Estadio Campeones del 36"
+  },
+  {
+    "id": "alameda-diamante-tiete-stadium-pe",
+    "real_name": "Estadio Unión Tarma"
+  },
+  {
+    "id": "club-atletico-gama-stadium-pe",
+    "real_name": "Estadio Miguel Grau"
+  },
+  {
+    "id": "lapa-cambui-cyc-stadium-pe",
+    "real_name": "Estadio Los Chankas"
+  },
+  {
+    "id": "sport-boys-stadium-pe",
+    "real_name": "Estadio Miguel Grau"
+  },
+  {
+    "id": "union-santa-anita-arena-pe",
+    "real_name": "Estadio Municipal de Santa Anita"
+  },
+  {
+    "id": "tricolor-del-norte-arena-pe",
+    "real_name": "Estadio Mansiche"
+  },
+  {
+    "id": "tajuto-jmt-fc-stadium-cn",
+    "real_name": "TEDA Soccer Stadium"
+  },
+  {
+    "id": "wajoso-tayama-tude-stadium-cn",
+    "real_name": "Wuhan Sports Center Stadium"
+  },
+  {
+    "id": "qohupi-hadala-stadium-cn",
+    "real_name": "Qingdao Youth Football Stadium"
+  },
+  {
+    "id": "yushan-youze-stadium-cn",
+    "real_name": "Yuxi Plateau Sports Center Stadium"
+  },
+  {
+    "id": "qohupi-w-cecho-stadium-cn",
+    "real_name": "Qingdao West Coast University City Sports Center"
+  },
+  {
+    "id": "nantong-tide-arena-cn",
+    "real_name": "Rugao Olympic Sports Center"
+  },
+  {
+    "id": "civic-arena-leicester-uk",
+    "real_name": "King Power Stadium"
+  },
+  {
+    "id": "northern-arena-sheffield-uk",
+    "real_name": "Hillsborough Stadium"
+  },
+  {
+    "id": "london-northern-ground-uk",
+    "real_name": "Wembley Stadium"
+  },
+  {
+    "id": "rochdale-riverside-park-uk",
+    "real_name": "Spotland Stadium"
+  },
+  {
+    "id": "vale-park-york-uk",
+    "real_name": "York Community Stadium"
+  },
+  {
+    "id": "hitavik-if-stadium-se",
+    "real_name": "3Arena"
+  },
+  {
+    "id": "ifk-gabudal-stadium-se",
+    "real_name": "Gamla Ullevi"
+  },
+  {
+    "id": "ifk-norwood-stadium-se",
+    "real_name": "Nya Parken"
+  },
+  {
+    "id": "orebord-if-stadium-se",
+    "real_name": "Spiris Arena"
+  },
+  {
+    "id": "hajadal-bk-stadium-se",
+    "real_name": "Örjans Vall"
+  },
+  {
+    "id": "ourinhos-fc-stadium-gr",
+    "real_name": "Karaiskakis Stadium"
+  },
+  {
+    "id": "paok-fc-stadium-gr",
+    "real_name": "Toumba Stadium"
+  },
+  {
+    "id": "aek-areias-stadium-gr",
+    "real_name": "Agia Sophia Stadium"
+  },
+  {
+    "id": "stadio-knosou-gr",
+    "real_name": "Pankritio Stadium"
+  },
+  {
+    "id": "fcsb-stadium-ro",
+    "real_name": "Arena Națională"
+  },
+  {
+    "id": "fk-cascavel-stadium-ro",
+    "real_name": "Stadionul Municipal Miercurea Ciuc"
+  },
+  {
+    "id": "umadraki-serraazul-stadium-ro",
+    "real_name": "Stadionul 1 Mai"
+  },
+  {
+    "id": "fc-areias-stadium-ro",
+    "real_name": "Stadionul Orășenesc Mioveni"
+  },
+  {
+    "id": "al-ironwood-stadium-sa",
+    "real_name": "King Abdullah Sports City"
+  },
+  {
+    "id": "al-khobador-stadium-sa",
+    "real_name": "Al-Hazem Club Stadium"
+  },
+  {
+    "id": "al-folisha-stadium-sa",
+    "real_name": "Al Majma'ah Sports City Stadium"
+  },
+  {
+    "id": "noor-stadium-sa",
+    "real_name": "King Khalid Sport City Stadium"
+  },
+  {
+    "id": "riverdale-ground-wa",
+    "real_name": "Racecourse Ground"
+  },
+  {
+    "id": "santana-cou-stadium-wa",
+    "real_name": "Swansea.com Stadium"
+  },
+  {
+    "id": "corvacho-city-stadium-wa",
+    "real_name": "Cardiff City Stadium"
+  },
+  {
+    "id": "ribeirao-palmital-wa",
+    "real_name": "Rodney Parade"
+  },
+  {
+    "id": "coliseo-realengo-de-leon-es",
+    "real_name": "Estadio Municipal Reino de León"
+  },
+  {
+    "id": "coliseo-de-donostia-es",
+    "real_name": "Instalaciones de Zubieta"
+  },
+  {
+    "id": "kotige-belmont-stadium-in",
+    "real_name": "Jawaharlal Nehru International Stadium"
+  },
+  {
+    "id": "horizonte-fc-stadium-in",
+    "real_name": "G. M. C. Balayogi Athletic Stadium"
+  },
+  {
+    "id": "afas-teelesebapra-nl",
+    "real_name": "AFAS Trainingscomplex"
+  },
+  {
+    "id": "stonehaven-zogikimi-nl",
+    "real_name": "Sportcomplex Zoudenbalch"
+  },
+  {
+    "id": "waitemata-blue-arena-nz",
+    "real_name": "Go Media Stadium"
+  },
+  {
+    "id": "canterbury-peaks-arena-nz",
+    "real_name": "United Sports Centre"
+  },
+  {
+    "id": "sk-siegach-gerach-stadium-at",
+    "real_name": "Merkur Arena"
+  },
+  {
+    "id": "menebesa-city-stadium-au",
+    "real_name": "AAMI Park"
+  },
+  {
+    "id": "selby-rovers-stadium-ie",
+    "real_name": "The Showgrounds"
+  },
+  {
+    "id": "arena-popolare-di-arese-it",
+    "real_name": "Stadio dei Marmi"
+  },
+  {
+    "id": "linford-wielkador-stadium-pl",
+    "real_name": "Polish Army Stadium"
+  },
+  {
+    "id": "erzurdor-stadium-tr",
+    "real_name": "Esenyurt Necmi Kadıoğlu Stadium"
+  },
+  {
+    "id": "abseron-meydani-az",
+    "real_name": "Bank Respublika Arena"
+  },
+  {
+    "id": "fusha-e-shkumbinit-al",
+    "real_name": "Arena Egnatia"
+  },
+  {
+    "id": "jizersky-stadion-cz",
+    "real_name": "Stadion Střelnice"
+  },
+  {
+    "id": "dar-jua-arena-tz",
+    "real_name": "Benjamin Mkapa National Stadium"
+  },
+  {
+    "id": "orange-atlas-arena-ma",
+    "real_name": "Berkane Municipal Stadium"
+  },
+  {
+    "id": "soweto-stars-arena-za",
+    "real_name": "Orlando Stadium"
+  },
+  {
+    "id": "union-du-dja-arena-cm",
+    "real_name": "Stade Municipal de Sangmélima"
+  },
+  {
+    "id": "omdurman-blue-arena-sd",
+    "real_name": "Al-Hilal Stadium"
+  },
+  {
+    "id": "verde-del-valle-arena-hn",
+    "real_name": "Estadio Francisco Morazán"
+  },
+  {
+    "id": "port-au-prince-bleu-arena-ht",
+    "real_name": "Stade Sylvio Cator"
+  },
+  {
+    "id": "papeete-rouge-arena-pf",
+    "real_name": "Stade Pater Te Hono Nui"
+  },
+  {
+    "id": "vila-palm-arena-vu",
+    "real_name": "Port Vila Municipal Stadium"
+  },
+  {
+    "id": "honiara-gold-arena-sb",
+    "real_name": "Lawson Tama Stadium"
+  },
+  {
+    "id": "moresby-red-arena-pg",
+    "real_name": "PNG Football Stadium"
+  },
+  {
+    "id": "havn-park-no",
+    "real_name": "Color Line Stadion"
+  }
+]

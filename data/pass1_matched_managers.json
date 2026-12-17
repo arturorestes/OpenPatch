@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "hendrick-duhring-fischer-de",
+    "club_id": "barcelona-blaugrana-es",
+    "fictional_name": "Hendrick Dühring Fischer",
+    "real_name": "Hansi Flick",
+    "birth_date": "1965-02-24",
+    "wikidata_qid": "Q577384",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2022%20Hansi%20Flick%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "nediljko-kulenovic-hr",
+    "club_id": "dortmund-black-yellows-de",
+    "fictional_name": "Nediljko Kulenović",
+    "real_name": "Niko Kovač",
+    "birth_date": "1971-10-15",
+    "wikidata_qid": "Q154305",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2019147182952%202019-05-27%20Fussball%201.FC%20Kaiserslautern%20vs%20FC%20Bayern%20M%C3%BCnchen%20-%20Sven%20-%201D%20X%20MK%20II%20-%200109%20-%20B70I8408%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "mateus-sousa-pt",
+    "club_id": "lisboa-aguias-pt",
+    "fictional_name": "Mateus Sousa",
+    "real_name": "Marco Silva",
+    "birth_date": "1977-07-12",
+    "wikidata_qid": "Q6757714",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Marco%20Silva%2020042025%20%282%29%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "jaiminho-medeiro-pt",
+    "club_id": "madrid-blancos-es",
+    "fictional_name": "Jaiminho Medeiro",
+    "real_name": "José Mourinho",
+    "birth_date": "1963-01-26",
+    "wikidata_qid": "Q79983",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Mourinho%2020250206%20%281%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "diago-pintos-scarpino-ar",
+    "club_id": "madrid-colchoneros-es",
+    "fictional_name": "Diago Pintos Scarpino",
+    "real_name": "Diego Simeone",
+    "birth_date": "1970-04-28",
+    "wikidata_qid": "Q258115",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/25th%20Laureus%20World%20Sports%20Awards%20-%20Red%20Carpet%20-%20Diego%20Simeone%20-%20240422%20192621-2%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "emanuele-marchizza-it",
+    "club_id": "manchester-sky-blues-uk",
+    "fictional_name": "Emanuele Marchizza",
+    "real_name": "Enzo Maresca",
+    "birth_date": "1980-02-10",
+    "wikidata_qid": "Q317282",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Maresca%20Championship%20trophy%20Leicester%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "ansu-isi-es",
+    "club_id": "mersey-reds-uk",
+    "fictional_name": "Ansu Isi",
+    "real_name": "Andoni Iraola",
+    "birth_date": "1982-06-22",
+    "wikidata_qid": "Q317216",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Andoni%20Iraola%20Liverpool%20FC%2020261103%20%283%29.JPG",
+    "pass": 1
+  },
+  {
+    "id": "camacho-colin-ro",
+    "club_id": "milano-nerazzurri-it",
+    "fictional_name": "Ionuţ Mihăilă",
+    "real_name": "Cristian Chivu",
+    "birth_date": "1980-10-26",
+    "wikidata_qid": "Q210491",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Chivu2018.jpg",
+    "pass": 1
+  },
+  {
+    "id": "renato-amador-pt",
+    "club_id": "milano-rossoneri-it",
+    "fictional_name": "Renato Amador",
+    "real_name": "Ruben Amorim",
+    "birth_date": "1985-01-27",
+    "wikidata_qid": "Q368682",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/RubenAmorim3.png",
+    "pass": 1
+  },
+  {
+    "id": "viktor-kutlu-be",
+    "club_id": "munich-bavarian-reds-de",
+    "fictional_name": "Viktor Kutlu",
+    "real_name": "Vincent Kompany",
+    "birth_date": "1986-04-10",
+    "wikidata_qid": "Q201381",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20Kompany%20Bayern%20Munich.jpg",
+    "pass": 1
+  },
+  {
+    "id": "mario-anderson-it",
+    "club_id": "napoli-azzurra-it",
+    "fictional_name": "Mario Anderson",
+    "real_name": "Massimiliano Allegri",
+    "birth_date": "1967-08-11",
+    "wikidata_qid": "Q354529",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Incontro%20con%20le%20squadre%20finaliste%20della%20Coppa%20Italia%20di%20calcio%20Frecciarossa%20Atalanta%20-%20Juventus%2001%20-%20Massimiliano%20Allegri%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "marvin-atienza-es",
+    "club_id": "north-london-gunners-uk",
+    "fictional_name": "Marvin Atienza",
+    "real_name": "Mikel Arteta",
+    "birth_date": "1982-03-26",
+    "wikidata_qid": "Q185572",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mikel%20Arteta%202021%20%28cropped%29.png",
+    "pass": 1
+  },
+  {
+    "id": "latasa-elejalde-es",
+    "club_id": "paris-rouge-bleu-fr",
+    "fictional_name": "Lamine Zarraga",
+    "real_name": "Luis Enrique",
+    "birth_date": "1970-05-08",
+    "wikidata_qid": "Q222789",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Enrique%202014.jpg",
+    "pass": 1
+  },
+  {
+    "id": "lorenzo-shaarawy-it",
+    "club_id": "torino-zebre-it",
+    "fictional_name": "Lorenzo Shaarawy",
+    "real_name": "Luciano Spalletti",
+    "birth_date": "1959-03-07",
+    "wikidata_qid": "Q310813",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Luciano%20Spalletti%202024.jpg",
+    "pass": 1
+  },
+  {
+    "id": "michael-sgarbi-it",
+    "club_id": "bergamo-nerazzurra-it",
+    "fictional_name": "Michael Sgarbi",
+    "real_name": "Maurizio Sarri",
+    "birth_date": "1959-01-10",
+    "wikidata_qid": "Q3852721",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Maurizio%20Sarri%202019%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "ekin-toppmoller-de",
+    "club_id": "bilbao-lions-es",
+    "fictional_name": "Ekin Toppmöller",
+    "real_name": "Edin Terzić",
+    "birth_date": "1982-10-30",
+    "wikidata_qid": "Q61709977",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2023-08-12%20TSV%20Schott%20Mainz%20gegen%20Borussia%20Dortmund%20%28DFB-Pokal%202023-24%29%20by%20Sandro%20Halank%E2%80%93076.jpg",
+    "pass": 1
+  },
+  {
+    "id": "urko-egiluz-es",
+    "club_id": "birmingham-villans-uk",
+    "fictional_name": "Urko Egiluz",
+    "real_name": "Unai Emery",
+    "birth_date": "1971-11-03",
+    "wikidata_qid": "Q295610",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Unai%20Emery%20-%20Sevilla%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "andreas-hamzic-at",
+    "club_id": "frankfurt-eagles-de",
+    "fictional_name": "Andreas. Hamzić",
+    "real_name": "Adi Hütter",
+    "birth_date": "1970-02-11",
+    "wikidata_qid": "Q362506",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hutter%20asse%20asm%202425.png",
+    "pass": 1
+  },
+  {
+    "id": "rafael-aguiar-ar",
+    "club_id": "la-boca-azul-y-oro-ar",
+    "fictional_name": "Rafael Aguiar",
+    "real_name": "Rodolfo Arruabarrena",
+    "birth_date": "1975-07-20",
+    "wikidata_qid": "Q371806",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arruaberra%20en%20villarreal%202007.jpg",
+    "pass": 1
+  },
+  {
+    "id": "mattia-dybala-ar",
+    "club_id": "leipzig-red-oxen-de",
+    "fictional_name": "Mattia Dybala",
+    "real_name": "Martín Demichelis",
+    "birth_date": "1980-12-20",
+    "wikidata_qid": "Q150947",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Demichelis%20Man%20City%201.jpg",
+    "pass": 1
+  },
+  {
+    "id": "matco-pelozo-ar",
+    "club_id": "manchester-red-devils-uk",
+    "fictional_name": "Matco Pelozo",
+    "real_name": "Mauricio Pochettino",
+    "birth_date": "1972-03-02",
+    "wikidata_qid": "Q313000",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauricio%20Pochettino%20USMNT%20v%20Belgium%20Mar%2028%202026-2.jpg",
+    "pass": 1
+  },
+  {
+    "id": "benzema-goncalves-fr",
+    "club_id": "marseille-phoceenne-fr",
+    "fictional_name": "Yvan Goncalves",
+    "real_name": "Bruno Génésio",
+    "birth_date": "1966-09-01",
+    "wikidata_qid": "Q2926833",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/BrunoGenesio2020.png",
+    "pass": 1
+  },
+  {
+    "id": "lautaro-paulini-ar",
+    "club_id": "millonarios-de-nunez-ar",
+    "fictional_name": "Lautaro Paulini",
+    "real_name": "Leonardo Ponzio",
+    "birth_date": "1982-01-29",
+    "wikidata_qid": "Q964030",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Palestino%20-%20River%20Plate%2020190424%2021.jpg",
+    "pass": 1
+  },
+  {
+    "id": "favero-lopes-br",
+    "club_id": "monaco-diagonale-fr",
+    "fictional_name": "Favero Lopes",
+    "real_name": "Filipe Luís",
+    "birth_date": "1985-08-09",
+    "wikidata_qid": "Q350547",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Filipe%20Lu%C3%ADs.jpg",
+    "pass": 1
+  },
+  {
+    "id": "osimuja-godubu-at",
+    "club_id": "nottingham-garibaldi-uk",
+    "fictional_name": "Osimujä Gödübu",
+    "real_name": "Oliver Glasner",
+    "birth_date": "1974-08-28",
+    "wikidata_qid": "Q874777",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2022128173931%202022-05-08%20Fussball%20Eintracht%20Frankfurt%20vs%20Borussia%20M%C3%B6nchengladbach%20-%20Sven%20-%201D%20X%20MK%20II%20-%202395%20-%20B70I8506%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "filippo-furlanetto-it",
+    "club_id": "porto-dragoes-pt",
+    "fictional_name": "Filippo Furlanetto",
+    "real_name": "Francesco Farioli",
+    "birth_date": "1989-04-10",
+    "wikidata_qid": "Q106247695",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Farioli%202025.jpg",
+    "pass": 1
+  },
+  {
+    "id": "giovanni-gabbia-it",
+    "club_id": "roma-celeste-it",
+    "fictional_name": "Giovanni Gabbia",
+    "real_name": "Gennaro Gattuso",
+    "birth_date": "1978-01-09",
+    "wikidata_qid": "Q116980",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gennaro%20Gattuso%202008.jpg",
+    "pass": 1
+  },
+  {
+    "id": "gianluigi-pizzignacco-gnonto-it",
+    "club_id": "roma-giallorossa-it",
+    "fictional_name": "Gianluigi Pizzignacco Gnonto",
+    "real_name": "Gian Piero Gasperini",
+    "birth_date": "1958-01-26",
+    "wikidata_qid": "Q367846",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gian%20Piero%20Gasperini%2C%202024.jpg",
+    "pass": 1
+  },
+  {
+    "id": "paulo-mihailovic-us",
+    "club_id": "san-sebastian-txuri-urdin-es",
+    "fictional_name": "Paulo Mihailovic",
+    "real_name": "Pellegrino Matarazzo",
+    "birth_date": "1977-11-28",
+    "wikidata_qid": "Q80310717",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pellegrino%20Matarazzo.jpg",
+    "pass": 1
+  },
+  {
+    "id": "mateo-llanten-puch-cl",
+    "club_id": "seville-verdiblancos-es",
+    "fictional_name": "Mateo Llantén Puch",
+    "real_name": "Manuel Pellegrini",
+    "birth_date": "1953-09-16",
+    "wikidata_qid": "Q296036",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hertha%20BSC%20vs.%20West%20Ham%20United%2020190731%20%28117%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "seen-hetzsch-de",
+    "club_id": "stuttgart-swabians-de",
+    "fictional_name": "Seen Hetzsch",
+    "real_name": "Sebastian Hoeneß",
+    "birth_date": "1982-05-12",
+    "wikidata_qid": "Q64626953",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sebastian%20hoeness.jpg",
+    "pass": 1
+  },
+  {
+    "id": "romano-de-zampano-it",
+    "club_id": "tottenham-cockerels-uk",
+    "fictional_name": "Romano de Zampano",
+    "real_name": "Roberto De Zerbi",
+    "birth_date": "1979-06-06",
+    "wikidata_qid": "Q2032119",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D1%82%D1%87%20%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB%20-%20%C2%AB%D0%A8%D0%B0%D1%85%D1%82%D0%B0%D1%80%C2%BB%200-0.%203%20%D0%B6%D0%BE%D0%B2%D1%82%D0%BD%D1%8F%202021%20%D1%80%D0%BE%D0%BA%D1%83%20%E2%80%94%201279025%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "xavi-alba-osazuwa-es",
+    "club_id": "west-london-blues-uk",
+    "fictional_name": "Xavi Alba Osazuwa",
+    "real_name": "Xabi Alonso",
+    "birth_date": "1981-11-25",
+    "wikidata_qid": "Q208104",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Los%20Caminos%20del%20f%C3%BAtbol.%20Xabi%20Alonso%20%2839666778464%29%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "raoul-piscopo-it",
+    "club_id": "bologna-rossoblu-it",
+    "fictional_name": "Raoul Piscopo",
+    "real_name": "Raffaele Palladino",
+    "birth_date": "1984-04-17",
+    "wikidata_qid": "Q282551",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaele%20Palladino%20Juventus%2C%202007%20%28crop%202%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "marko-reitz-de",
+    "club_id": "bournemouth-cherries-uk",
+    "fictional_name": "Marko Reitz",
+    "real_name": "Marco Rose",
+    "birth_date": "1976-09-11",
+    "wikidata_qid": "Q542990",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/FC%20Admira%20Wacker%20M%C3%B6dling%20vs.%20FC%20Red%20Bull%20Salzburg%202018-04-15%20%28023%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "kevin-azaz-ie",
+    "club_id": "brentford-bees-uk",
+    "fictional_name": "Kevin Azaz",
+    "real_name": "Keith Andrews",
+    "birth_date": "1980-09-13",
+    "wikidata_qid": "Q316704",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Keith%20Andrews%2C%20Brentford%20F.C.%20head%20coach%2C%20August%202025.jpg",
+    "pass": 1
+  },
+  {
+    "id": "fridolin-hinnenkamp-de",
+    "club_id": "brighton-seagulls-uk",
+    "fictional_name": "Fridolin Hinnenkamp",
+    "real_name": "Fabian Hürzeler",
+    "birth_date": "1993-02-26",
+    "wikidata_qid": "Q115819313",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Fabian%20H%C3%BCrzeler%2024012026%20%288%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "chapela-femenia-es",
+    "club_id": "como-lariana-it",
+    "fictional_name": "Jonny Raya",
+    "real_name": "Cesc Fàbregas",
+    "birth_date": "1987-05-04",
+    "wikidata_qid": "Q17499",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20-%20Cesc%20Fabregas%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "chahid-staring-nl",
+    "club_id": "corinto-paulista-br",
+    "fictional_name": "Chahid Staring",
+    "real_name": "Clarence Seedorf",
+    "birth_date": "1976-04-01",
+    "wikidata_qid": "Q484909",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Clarence%20Seedorf%202021.jpg",
+    "pass": 1
+  },
+  {
+    "id": "jerik-stuhlmacher-de",
+    "club_id": "freiburg-breisgau-reds-de",
+    "fictional_name": "Jerik Stuhlmacher",
+    "real_name": "Julian Schuster",
+    "birth_date": "1985-04-15",
+    "wikidata_qid": "Q66301",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Julian%20Schuster%20-%20April%202016.jpg",
+    "pass": 1
+  },
+  {
+    "id": "abel-aguado-es",
+    "club_id": "fulham-cottagers-uk",
+    "fictional_name": "Abel Aguado",
+    "real_name": "Álvaro Arbeloa",
+    "birth_date": "1983-01-17",
+    "wikidata_qid": "Q250901",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%81lvaro%20Arbeloa%2007112026%20%282%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "juanmi-badia-jairo-es",
+    "club_id": "getafe-azulones-es",
+    "fictional_name": "Juanmi Badia Jairo",
+    "real_name": "José Bordalás",
+    "birth_date": "1964-03-05",
+    "wikidata_qid": "Q3323802",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Bordal%C3%A1s%202019%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "marcelo-porro-ar",
+    "club_id": "granate-de-lanus-ar",
+    "fictional_name": "Marcelo Porro",
+    "real_name": "Mauricio Pellegrino",
+    "birth_date": "1971-10-05",
+    "wikidata_qid": "Q313131",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauricio%20Pellegrino%20Universidad%20de%20Chile%20v%20O%27Higgins%2020230807%2001.jpg",
+    "pass": 1
+  },
+  {
+    "id": "christopher-ingolitsch-at",
+    "club_id": "kraichgau-blues-de",
+    "fictional_name": "Christopher Ingolitsch",
+    "real_name": "Christian Ilzer",
+    "birth_date": "1977-10-21",
+    "wikidata_qid": "Q32592613",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kapfenberger%20SV%20vs%20Wolfsberger%20AC%20%2842%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "diego-fabinski-de",
+    "club_id": "leeds-whites-uk",
+    "fictional_name": "Diego Fabinski",
+    "real_name": "Daniel Farke",
+    "birth_date": "1976-10-30",
+    "wikidata_qid": "Q30015253",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Farke.jpg",
+    "pass": 1
+  },
+  {
+    "id": "pite-figueiredo-pt",
+    "club_id": "lisboa-leoes-pt",
+    "fictional_name": "Pité Figueiredo",
+    "real_name": "Paulo Fonseca",
+    "birth_date": "1973-03-05",
+    "wikidata_qid": "Q10346582",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Paulo%20Fonseca2018.jpg",
+    "pass": 1
+  },
+  {
+    "id": "doak-morrison-sc",
+    "club_id": "mersey-toffees-uk",
+    "fictional_name": "Doak Morrison",
+    "real_name": "David Moyes",
+    "birth_date": "1963-04-25",
+    "wikidata_qid": "Q297252",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Moyes%202025.jpg",
+    "pass": 1
+  },
+  {
+    "id": "jauregi-aitor-edgar-es",
+    "club_id": "pamplona-rojillos-es",
+    "fictional_name": "Babacar Femenía",
+    "real_name": "Jagoba Arrasate",
+    "birth_date": "1978-04-22",
+    "wikidata_qid": "Q13422032",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Jagoba%20Arrasate%20%28octubre%20de%202013%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "lee-ramsay-uk",
+    "club_id": "paris-metropole-fr",
+    "fictional_name": "Lee Ramsay",
+    "real_name": "Liam Rosenior",
+    "birth_date": "1984-07-09",
+    "wikidata_qid": "Q1336865",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Liam%20Rosenior%20Lewes%200%20BHA%200%2018%20July%202015.jpg",
+    "pass": 1
+  },
+  {
+    "id": "alan-danielzinho-br",
+    "club_id": "sao-paulo-tricolor-br",
+    "fictional_name": "Alan Danielzinho",
+    "real_name": "Dorival Júnior",
+    "birth_date": "1962-04-25",
+    "wikidata_qid": "Q1608978",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Dorival%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "lucas-gamez-pepelu-es",
+    "club_id": "seville-nervion-reds-es",
+    "fictional_name": "Lucas Gámez Pepelu",
+    "real_name": "Luis García Plaza",
+    "birth_date": "1972-12-01",
+    "wikidata_qid": "Q2531438",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Garc%C3%ADa%20Plaza%20%282013%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "tochi-faghir-dk",
+    "club_id": "south-london-eagles-uk",
+    "fictional_name": "Tochi Faghir",
+    "real_name": "Thomas Frank",
+    "birth_date": "1973-10-09",
+    "wikidata_qid": "Q13469562",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "marko-janes-de",
+    "club_id": "tyneside-magpies-uk",
+    "fictional_name": "Marko Janeš",
+    "real_name": "Matthias Jaissle",
+    "birth_date": "1988-04-05",
+    "wikidata_qid": "Q690028",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matthias%20Jaissle%2007112026%20%282%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "bicho-soriano-jauregizar-es",
+    "club_id": "vallecas-franja-es",
+    "fictional_name": "Bicho Soriano Jauregizar",
+    "real_name": "Beñat San José",
+    "birth_date": "1979-09-24",
+    "wikidata_qid": "Q10556689",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Universidad%20Cat%C3%B3lica%20-%20Huachipato%2C%202018-05-05%20-%20Be%C3%B1at%20San%20Jos%C3%A9%20-%2001.jpg",
+    "pass": 1
+  },
+  {
+    "id": "cristian-gutierrez-goudani-es",
+    "club_id": "vigo-celestes-es",
+    "fictional_name": "Cristian Gutiérrez Goudani",
+    "real_name": "Claudio Giráldez González",
+    "birth_date": "1988-02-24",
+    "wikidata_qid": "Q20534503",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "israel-pena-sangalli-es",
+    "club_id": "villarreal-yellow-submarine-es",
+    "fictional_name": "Israel Peña Sangalli",
+    "real_name": "Iñigo Pérez",
+    "birth_date": "1988-01-18",
+    "wikidata_qid": "Q2499750",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/CSC%200149%20%2829636216028%29%20Perez%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "romain-le-billemaz-fr",
+    "club_id": "wearside-black-cats-uk",
+    "fictional_name": "Romain le Billemaz",
+    "real_name": "Régis Le Bris",
+    "birth_date": "1975-12-06",
+    "wikidata_qid": "Q3455749",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9gis%20Le%20Bris%2005092026%20%281%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "egiluz-svensson-albiach-es",
+    "club_id": "barcelona-periquitos-es",
+    "fictional_name": "Isma Sangalli",
+    "real_name": "Eder Sarabia",
+    "birth_date": "1980-09-27",
+    "wikidata_qid": "Q106834887",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Eder%20Sarabia%202016.png",
+    "pass": 1
+  },
+  {
+    "id": "denis-toljan-de",
+    "club_id": "bremen-river-greens-de",
+    "fictional_name": "Denis Toljan",
+    "real_name": "Daniel Thioune",
+    "birth_date": "1974-07-21",
+    "wikidata_qid": "Q123126",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Thioune.jpg",
+    "pass": 1
+  },
+  {
+    "id": "jean-luc-lagnon-fr",
+    "club_id": "brest-armorique-fr",
+    "fictional_name": "Jean-Luc Lagnon",
+    "real_name": "Julien Lachuer",
+    "birth_date": "1976-11-15",
+    "wikidata_qid": "Q3189545",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/RC%20Lens%20-%20Stade%20brestois%20%2804-12-2018%29%201.jpg",
+    "pass": 1
+  },
+  {
+    "id": "ron-robert-weiser-de",
+    "club_id": "cologne-billy-goats-de",
+    "fictional_name": "Ron-Robert Weiser",
+    "real_name": "René Wagner",
+    "birth_date": "1988-07-17",
+    "wikidata_qid": "Q138763771",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "frankie-lingard-uk",
+    "club_id": "coventry-sky-blues-uk",
+    "fictional_name": "Frankie Lingard",
+    "real_name": "Frank Lampard",
+    "birth_date": "1978-06-20",
+    "wikidata_qid": "Q41533",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lampard%202019.jpg",
+    "pass": 1
+  },
+  {
+    "id": "jory-viturino-br",
+    "club_id": "diablos-de-avellaneda-ar",
+    "fictional_name": "Jory Viturino",
+    "real_name": "Jadson Viera",
+    "birth_date": "1981-08-04",
+    "wikidata_qid": "Q1336120",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "tiotonio-br",
+    "club_id": "estrela-de-botafogo-br",
+    "fictional_name": "Tiotônio",
+    "real_name": "Tite",
+    "birth_date": "1961-05-25",
+    "wikidata_qid": "Q40652",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/20180610%20FIFA%20Friendly%20Match%20Austria%20vs.%20Brazil%20Tite%20850%200231.jpg",
+    "pass": 1
+  },
+  {
+    "id": "pirlo-viti-it",
+    "club_id": "firenze-viola-it",
+    "fictional_name": "Mirko Viti",
+    "real_name": "Paolo Vanoli",
+    "birth_date": "1972-08-12",
+    "wikidata_qid": "Q3362674",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Vanoli%20in%202022.jpg",
+    "pass": 1
+  },
+  {
+    "id": "dimitri-de-ruggeri-it",
+    "club_id": "genova-grifone-it",
+    "fictional_name": "Dimitri De Ruggeri",
+    "real_name": "Daniele De Rossi",
+    "birth_date": "1983-07-24",
+    "wikidata_qid": "Q168497",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniele%20De%20Rossi%20BGR-ITA%202012.jpg",
+    "pass": 1
+  },
+  {
+    "id": "arijon-bethke-de",
+    "club_id": "gladbach-foals-de",
+    "fictional_name": "Arijon Bethke",
+    "real_name": "Alexander Blessin",
+    "birth_date": "1973-05-28",
+    "wikidata_qid": "Q1560347",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2025-04-23%20-%20FC%20St%20Pauli%20-%20Alexander%20Blessin.jpg",
+    "pass": 1
+  },
+  {
+    "id": "diago-fretes-ar",
+    "club_id": "gloria-de-alta-cordoba-ar",
+    "fictional_name": "Diago Fretes",
+    "real_name": "Rodolfo Diego Flores",
+    "birth_date": "1980-12-11",
+    "wikidata_qid": "Q108404909",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "malek-pruhs-de",
+    "club_id": "hamburg-red-shorts-de",
+    "fictional_name": "Malek Pruhs",
+    "real_name": "Merlin Polzin",
+    "birth_date": "1990-11-07",
+    "wikidata_qid": "Q124514448",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/2025-03-05%20Loic%20Fave%20Merlin%20Polzin%20HSV%20pic1.jpg",
+    "pass": 1
+  },
+  {
+    "id": "samet-joecio-ba",
+    "club_id": "hull-tigers-uk",
+    "fictional_name": "Ademin Cvjetinović",
+    "real_name": "Sergej Jakirović",
+    "birth_date": "1976-12-23",
+    "wikidata_qid": "Q1444714",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sergej%20Jakirovi%C4%87%202024%20%28cropped%29.png",
+    "pass": 1
+  },
+  {
+    "id": "garrity-o-nketiah-uk",
+    "club_id": "ipswich-tractor-boys-uk",
+    "fictional_name": "Garrity O Nketiah",
+    "real_name": "Gary O'Neil",
+    "birth_date": "1983-05-18",
+    "wikidata_qid": "Q731946",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/GaryO%27NeilWHU.jpg",
+    "pass": 1
+  },
+  {
+    "id": "domenico-adamo-it",
+    "club_id": "lille-dogues-fr",
+    "fictional_name": "Domenico Adamo",
+    "real_name": "Davide Ancelotti",
+    "birth_date": "1989-07-22",
+    "wikidata_qid": "Q113627113",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Davide%20Ancelotti%20Brazil%20V%20Morocco%2013%20June%202026-48.jpg",
+    "pass": 1
+  },
+  {
+    "id": "ulisses-furrer-ch",
+    "club_id": "mainz-carnival-reds-de",
+    "fictional_name": "Ulisses Furrer",
+    "real_name": "Urs Fischer",
+    "birth_date": "1966-02-20",
+    "wikidata_qid": "Q347771",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Urs%20Fischer%20%28footballer%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "igor-jurak-hr",
+    "club_id": "monza-brianzola-it",
+    "fictional_name": "Igor Jurak",
+    "real_name": "Ivan Jurić",
+    "birth_date": "1975-08-25",
+    "wikidata_qid": "Q556688",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ivan%20Juri%C4%87%20Crotone%2C%202016%20%28cropped%29.png",
+    "pass": 1
+  },
+  {
+    "id": "alessio-grosso-it",
+    "club_id": "parma-crociata-it",
+    "fictional_name": "Alessio Grosso",
+    "real_name": "Alberto Gilardino",
+    "birth_date": "1982-07-05",
+    "wikidata_qid": "Q182451",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Alberto%20Gilardino.jpg",
+    "pass": 1
+  },
+  {
+    "id": "fabricio-kahl-ar",
+    "club_id": "rojinegros-del-parque-rosario-ar",
+    "fictional_name": "Fabricio Kahl",
+    "real_name": "Frank Darío Kudelka",
+    "birth_date": "1961-05-12",
+    "wikidata_qid": "Q5868484",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Universidad%20de%20Chile%20-%20Uni%C3%B3n%20Espa%C3%B1ola%2020190310%2015.jpg",
+    "pass": 1
+  },
+  {
+    "id": "vitinha-marques-pt",
+    "club_id": "strasbourg-alsacienne-fr",
+    "fictional_name": "Vitinha Marques",
+    "real_name": "Vítor Matos",
+    "birth_date": "1988-03-28",
+    "wikidata_qid": "Q136368685",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Vitor%20Matos%20%282024-10-23%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "ivan-adorante-it",
+    "club_id": "torino-granata-it",
+    "fictional_name": "Ivan Adorante",
+    "real_name": "Ignazio Abate",
+    "birth_date": "1986-11-12",
+    "wikidata_qid": "Q213007",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Abate%20has%20balls%2C%20August%202012.jpg",
+    "pass": 1
+  },
+  {
+    "id": "pierluigi-zaro-it",
+    "club_id": "udine-bianconera-it",
+    "fictional_name": "Pierluigi Zaro",
+    "real_name": "Paolo Zanetti",
+    "birth_date": "1982-12-16",
+    "wikidata_qid": "Q1494098",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Alessandro%20Rosina%20and%20Paolo%20Zanetti%20%28Paolo%20Zanetti%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "julian-arroyo-mx",
+    "club_id": "valencia-bats-es",
+    "fictional_name": "Julian Arroyo",
+    "real_name": "Javier Aguirre",
+    "birth_date": "1958-12-01",
+    "wikidata_qid": "Q194311",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Javier%20Aguirre%20in%20Moscow.jpg",
+    "pass": 1
+  },
+  {
+    "id": "lucas-montez-carvalhito-pt",
+    "club_id": "valencia-granotas-es",
+    "fictional_name": "Lucas Montez Carvalhito",
+    "real_name": "Luís Manuel Ferreira de Castro",
+    "birth_date": "1980-05-07",
+    "wikidata_qid": "Q112860643",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Lu%C3%ADs%20Castro%202022.png",
+    "pass": 1
+  },
+  {
+    "id": "domenico-ndour-it",
+    "club_id": "venezia-lagunare-it",
+    "fictional_name": "Domenico Ndour",
+    "real_name": "Davide Nicola",
+    "birth_date": "1973-03-05",
+    "wikidata_qid": "Q3019103",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Davide%20Nicola%20-%202012%20-%20AS%20Livorno%20Calcio.jpg",
+    "pass": 1
+  },
+  {
+    "id": "pinheiro-pt",
+    "club_id": "acores-vermelhos-pt",
+    "fictional_name": "Pinheiro",
+    "real_name": "Petit",
+    "birth_date": "1976-09-25",
+    "wikidata_qid": "Q294881",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Petit%202023.png",
+    "pass": 1
+  },
+  {
+    "id": "fabrizio-prati-it",
+    "club_id": "cagliari-isolana-it",
+    "fictional_name": "Fabrizio Prati",
+    "real_name": "Fabio Pisacane",
+    "birth_date": "1986-01-28",
+    "wikidata_qid": "Q3737807",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pisacane2425.png",
+    "pass": 1
+  },
+  {
+    "id": "maicol-arro-ar",
+    "club_id": "elche-franjiverdes-es",
+    "fictional_name": "Maicol Arro",
+    "real_name": "Martín Anselmi",
+    "birth_date": "1985-07-11",
+    "wikidata_qid": "Q110278664",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Anselmi.png",
+    "pass": 1
+  },
+  {
+    "id": "lagartinho-jaiminho-pt",
+    "club_id": "gavea-rubro-negro-br",
+    "fictional_name": "Lagartinho Jaiminho",
+    "real_name": "Leonardo Jardim",
+    "birth_date": "1974-08-01",
+    "wikidata_qid": "Q2162382",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Jardim%20sous%20les%20couleurs%20de%20l%27AS%20Monaco%20en%202017.jpg",
+    "pass": 1
+  },
+  {
+    "id": "martin-mwene-at",
+    "club_id": "gelsenkirchen-royal-blues-de",
+    "fictional_name": "Martin Mwene",
+    "real_name": "Miron Muslić",
+    "birth_date": "1982-09-14",
+    "wikidata_qid": "Q59336294",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Miron%20Musli%C4%87.jpg",
+    "pass": 1
+  },
+  {
+    "id": "victor-ifnaoui-fr",
+    "club_id": "le-havre-ciel-marine-fr",
+    "fictional_name": "Victor Ifnaoui",
+    "real_name": "Valérien Ismaël",
+    "birth_date": "1975-09-28",
+    "wikidata_qid": "Q456652",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/FC%20RB%20Salzburg%20gegen%20LASK%20%2814.%20Februar%202020%29%2050.jpg",
+    "pass": 1
+  },
+  {
+    "id": "vivaldo-braganca-da-cafe-pt",
+    "club_id": "moreira-conegos-pt",
+    "fictional_name": "Vivaldo Bragança da Café",
+    "real_name": "Vasco Botelho da Costa",
+    "birth_date": "1989-03-02",
+    "wikidata_qid": "Q118524578",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Vasco%20Botelho%20da%20Costa%20in%20a%20press%20conference%20in%20September%202025%20%28cropped%29.png",
+    "pass": 1
+  },
+  {
+    "id": "abdu-filipe-pt",
+    "club_id": "palestra-de-perdizes-br",
+    "fictional_name": "Abdu Filipe",
+    "real_name": "Abel Ferreira",
+    "birth_date": "1978-12-22",
+    "wikidata_qid": "Q318415",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Audi%C3%AAncia%20com%20Abel%20Ferreira%2C%20T%C3%A9cnico%20do%20Palmeiras%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "riquelme-galo-br",
+    "club_id": "porto-alegre-tricolor-br",
+    "fictional_name": "Riquelme Galo",
+    "real_name": "Renato Gaúcho",
+    "birth_date": "1962-09-09",
+    "wikidata_qid": "Q1345763",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Renato%20gaucho.jpg",
+    "pass": 1
+  },
+  {
+    "id": "samba-deuff-fr",
+    "club_id": "troyes-aubois-fr",
+    "fictional_name": "Samba Deuff",
+    "real_name": "Stéphane Dumont",
+    "birth_date": "1982-09-06",
+    "wikidata_qid": "Q2180092",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Anciens%20du%20RC%20Lens%20-%20Anciens%20du%20Lille%20OSC%20%2801-04-2017%29%2017.jpg",
+    "pass": 1
+  },
+  {
+    "id": "aaron-hermoso-es",
+    "club_id": "a-coruna-branquiazuis-es",
+    "fictional_name": "Aarón Hermoso",
+    "real_name": "Antonio Hidalgo",
+    "birth_date": "1979-02-06",
+    "wikidata_qid": "Q602465",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Spartak-aek-15%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F%20%283%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "pedrito-pt",
+    "club_id": "amadora-tricolor-pt",
+    "fictional_name": "Pedrito",
+    "real_name": "Pepa",
+    "birth_date": "1980-12-14",
+    "wikidata_qid": "Q18127270",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Pepa2021.jpg",
+    "pass": 1
+  },
+  {
+    "id": "winterburn-stokes-uk",
+    "club_id": "auxerre-bourgogne-fr",
+    "fictional_name": "Winterburn Stokes",
+    "real_name": "Will Still",
+    "birth_date": "1992-10-14",
+    "wikidata_qid": "Q42097340",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Will%20Still%20asse%20rcl%2023%2024.jpg",
+    "pass": 1
+  },
+  {
+    "id": "rolando-damonte-ingravidi-ar",
+    "club_id": "cuervos-de-boedo-ar",
+    "fictional_name": "Rolando Damonte Ingravidi",
+    "real_name": "Rubén Darío Insúa",
+    "birth_date": "1961-04-17",
+    "wikidata_qid": "Q3298704",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/LDU-NACHO%2011%20MAV%20%2819631668932%29%20%28cropped%29.jpg",
+    "pass": 1
+  },
+  {
+    "id": "adsson-maldinni-br",
+    "club_id": "laranjeiras-tricolor-br",
+    "fictional_name": "Adsson Maldinni",
+    "real_name": "Marco Aurélio de Oliveira",
+    "birth_date": "1972-07-22",
+    "wikidata_qid": "Q1218393",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%C3%A3o%2008%2006%202019.jpg",
+    "pass": 1
+  },
+  {
+    "id": "ruben-kalandia-de",
+    "club_id": "paderborn-nullsiebener-de",
+    "fictional_name": "Ruben Kalandia",
+    "real_name": "Ralf Kettemann",
+    "birth_date": "1986-08-20",
+    "wikidata_qid": "Q2129274",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "javi-fati-fontan-aguilar-es",
+    "club_id": "malaga-boquerones-es",
+    "fictional_name": "Javi Fati Fontán Aguilar",
+    "real_name": "Juan Francisco Funes Arjona",
+    "birth_date": "1983-06-25",
+    "wikidata_qid": "Q111423428",
+    "img": null,
+    "pass": 1
+  },
+  {
+    "id": "jonny-alonso-llonch-mendes-es",
+    "club_id": "santander-montaneses-es",
+    "fictional_name": "Jonny Alonso Llonch Mendes",
+    "real_name": "José Alberto López Menéndez",
+    "birth_date": "1982-05-21",
+    "wikidata_qid": "Q58839682",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Alberto%20L%C3%B3pez%202016.png",
+    "pass": 1
+  },
+  {
+    "id": "rayne-carrijo-br",
+    "club_id": "salvador-bahia-clube-br",
+    "fictional_name": "Rayne Carrijo",
+    "real_name": "Rogério Ceni",
+    "birth_date": "1973-01-22",
+    "wikidata_qid": "Q1249859",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Rog%C3%A9rio%20Ceni.jpg",
+    "pass": 1
+  },
+  {
+    "id": "alan-cosmo-br",
+    "club_id": "santos-alvinegro-br",
+    "fictional_name": "Alan Cosmo",
+    "real_name": "Cuca",
+    "birth_date": "1963-06-07",
+    "wikidata_qid": "Q2600663",
+    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Cuca%2C%20t%C3%A9cnico%20do%20Palmeiras%20%2835149910902%29.jpg",
+    "pass": 1
+  }
+]

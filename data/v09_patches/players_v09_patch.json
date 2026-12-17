@@ -1,0 +1,4314 @@
+[
+  {
+    "id": "murillo-es",
+    "club_id": "rojiblanco-de-oviedo-es",
+    "fictional_name": "Murillo",
+    "real_name": "Morales",
+    "birth_date": "1987-07-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "el-habib-manga-diaite-sn",
+    "club_id": "brentford-bees-uk",
+    "fictional_name": "El Habib Manga Diaite",
+    "real_name": "El Diouf",
+    "birth_date": "2004-12-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "uba-chidi-ng",
+    "club_id": "brusque-rubro-br",
+    "fictional_name": "Uba Chidi",
+    "real_name": "Clinton",
+    "birth_date": "2002-12-25",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "mattia-candelari-it",
+    "club_id": "roma-celeste-it",
+    "fictional_name": "Mattia Candelari",
+    "real_name": "Matteo Cancellieri",
+    "birth_date": "2002-08-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kais-colombo-fr",
+    "club_id": "eisen-darmstadt-de",
+    "fictional_name": "Kaïs Colombo",
+    "real_name": "Killian Corredor",
+    "birth_date": "2000-12-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "love-es",
+    "club_id": null,
+    "fictional_name": "Love",
+    "real_name": "Lekue",
+    "birth_date": "1993-05-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "norman-ferrer-uy",
+    "club_id": "deportivo-mendoza-ar",
+    "fictional_name": "Norman Ferrer",
+    "real_name": "Roberto Fernández",
+    "birth_date": "1998-03-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "elmiro-es",
+    "club_id": "cadiz-popular-es",
+    "fictional_name": "Elmiro",
+    "real_name": "Ezkieta",
+    "birth_date": "1996-08-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jeff-quirk-uk",
+    "club_id": "leverkusen-werkself-de",
+    "fictional_name": "Jeff Quirk",
+    "real_name": "Jarell Quansah",
+    "birth_date": "2003-01-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rasmus-sahsah-dk",
+    "club_id": "kopenick-irons-de",
+    "fictional_name": "Rasmus Sahsah",
+    "real_name": "Robert Skov",
+    "birth_date": "1996-05-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alessandro-pabon-ec",
+    "club_id": "aurenas-ec",
+    "fictional_name": "Alessandro Pabón",
+    "real_name": "Eduar Preciado",
+    "birth_date": "1994-07-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "vencedor-es",
+    "club_id": "deportivo-almeria-es",
+    "fictional_name": "Vencedor",
+    "real_name": "Vesga",
+    "birth_date": "1993-04-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "wender-silas-br",
+    "club_id": "qohupi-hadala-cn",
+    "fictional_name": "Wender Silas",
+    "real_name": "Wellington Silva",
+    "birth_date": "1993-01-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "eric-es",
+    "club_id": "popular-de-eibar-es",
+    "fictional_name": "Eric",
+    "real_name": "Elgezabal",
+    "birth_date": "1993-04-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "abuda-br",
+    "club_id": "leverkusen-werkself-de",
+    "fictional_name": "Abuda",
+    "real_name": "Arthur",
+    "birth_date": "2003-03-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "san-es",
+    "club_id": "malaga-boquerones-es",
+    "fictional_name": "San",
+    "real_name": "Salinas",
+    "birth_date": "2000-09-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "wilson-foley-ie",
+    "club_id": "dunmore-united-sc",
+    "fictional_name": "Wilson Foley",
+    "real_name": "William Ferry",
+    "birth_date": "1999-12-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joshuan-jaramillo-pisciotti-co",
+    "club_id": "lobos-del-bosque-platense-ar",
+    "fictional_name": "Joshuan Jaramillo Pisciotti",
+    "real_name": "Juan José Pérez",
+    "birth_date": "2004-07-25",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "jader-estrada-co",
+    "club_id": "linford-wielkador-pl",
+    "fictional_name": "Jader Estrada",
+    "real_name": "Juergen Elitim",
+    "birth_date": "1998-07-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "felix-marcioni-ar",
+    "club_id": "ibre-morley-cf-us",
+    "fictional_name": "Félix Marcioni",
+    "real_name": "Facundo Mura",
+    "birth_date": "1999-03-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "edilson-clavijo-ar",
+    "club_id": "jacarei-de-lapa-pedrera-uy",
+    "fictional_name": "Edilson Clavijo",
+    "real_name": "Rodrigo Cecchini",
+    "birth_date": "1996-12-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ruibal-es",
+    "club_id": "tajuto-jmt-fc-cn",
+    "fictional_name": "Ruibal",
+    "real_name": "Ros",
+    "birth_date": "1996-03-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mio-fery-de",
+    "club_id": "buky-byba-pl",
+    "fictional_name": "Mio Fery",
+    "real_name": "Morgan Faßbender",
+    "birth_date": "1998-10-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mergim-bouchama-de",
+    "club_id": "ingolstadt-stadtelf-de",
+    "fictional_name": "Mergim Bouchama",
+    "real_name": "Max Besuschkow",
+    "birth_date": "1997-05-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "noud-goot-nl",
+    "club_id": "fc-osnabruck-de",
+    "fictional_name": "Noud Goot",
+    "real_name": "Nikky Goguadze",
+    "birth_date": "1998-07-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "stefan-cavallo-us",
+    "club_id": "paderborn-nullsiebener-de",
+    "fictional_name": "Stefan Cavallo",
+    "real_name": "Santiago Castaneda",
+    "birth_date": "2004-11-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kitaro-vitale-ar",
+    "club_id": "azules-de-mendoza-ar",
+    "fictional_name": "Kitaro Vitale",
+    "real_name": "Kevin Vázquez",
+    "birth_date": "2001-03-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "muhammed-karagoz-tr",
+    "club_id": "gunesdor-tr",
+    "fictional_name": "Muhammed Karagöz",
+    "real_name": "Melih Kabasakal",
+    "birth_date": "1996-02-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "perr-beukema-nl",
+    "club_id": "rot-wei-furth-de",
+    "fictional_name": "Perr Beukema",
+    "real_name": "Pelle Boevink",
+    "birth_date": "1998-01-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "daryl-dike-us",
+    "club_id": "southampton-united-uk",
+    "fictional_name": "Daryl Dike",
+    "real_name": "Damion Downs",
+    "birth_date": "2004-07-06",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "jeremie-huntelaar-nl",
+    "club_id": "aso-nl",
+    "fictional_name": "Jeremie Huntelaar",
+    "real_name": "Joeri Heerkens",
+    "birth_date": "2006-05-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ynaia-br",
+    "club_id": "criciuma-rubro-br",
+    "fictional_name": "Ynaiã",
+    "real_name": "Yuri",
+    "birth_date": "1998-06-12",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "michel-bittencourt-de",
+    "club_id": "adler-duisburg-de",
+    "fictional_name": "Michel Bittencourt",
+    "real_name": "Maximilian Braune",
+    "birth_date": "2003-07-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kieffer-joachims-alonso-de",
+    "club_id": "hamburg-red-shorts-de",
+    "fictional_name": "Kieffer Joachims Alonso",
+    "real_name": "Kofi Jeremy Amoako",
+    "birth_date": "2005-05-06",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "millenic-mandroiu-ie",
+    "club_id": "sa-pala-ie",
+    "fictional_name": "Millenic Mândroiu",
+    "real_name": "Mason Melia",
+    "birth_date": "2007-09-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ouassim-sechelmann-de",
+    "club_id": "rot-wei-furth-de",
+    "fictional_name": "Ouassim Sechelmann",
+    "real_name": "Omar Sillah",
+    "birth_date": "2003-07-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "evan-edelman-us",
+    "club_id": "real-selby-lugri-us",
+    "fictional_name": "Evan Edelman",
+    "real_name": "Chukwuemeka Eneli",
+    "birth_date": "1999-10-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tomas-roberts-colitto-ar",
+    "club_id": "millonarios-de-nunez-ar",
+    "fictional_name": "Tomás Roberts Colitto",
+    "real_name": "Tobías Ramírez",
+    "birth_date": "2006-11-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "clayson-br",
+    "club_id": null,
+    "fictional_name": "Clayson",
+    "real_name": "Felipe Chiqueti",
+    "birth_date": "2005-09-02",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "luan-vintecinco-cabeca-br",
+    "club_id": "itajai-alvinegro-br",
+    "fictional_name": "Luan Vintecinco Cabeça",
+    "real_name": "Lucas Vargas",
+    "birth_date": "2005-01-04",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "kevin-es",
+    "club_id": "blanquiazul-de-huesca-es",
+    "fictional_name": "Kevin",
+    "real_name": "Kortajarena",
+    "birth_date": "2000-08-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "giorgio-jari-br",
+    "club_id": "estrela-de-botafogo-br",
+    "fictional_name": "Giorgio Jari",
+    "real_name": "Gabriel Justino",
+    "birth_date": "2006-04-16",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "wouter-jacobs-be",
+    "club_id": "stvv-be",
+    "fictional_name": "Wouter Jacobs",
+    "real_name": "Wolke Janssens",
+    "birth_date": "1995-08-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mergim-bruning-de",
+    "club_id": "blau-wei-ulm-de",
+    "fictional_name": "Mergim Brüning",
+    "real_name": "Max Brandt",
+    "birth_date": "2001-06-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ben-hakeem-uk",
+    "club_id": "railway-albion-of-stockport-uk",
+    "fictional_name": "Ben Hakeem",
+    "real_name": "Ben Hinchliffe",
+    "birth_date": "1987-09-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "patrick-br",
+    "club_id": "metropolitano-de-pelotas-br",
+    "fictional_name": "Patrick",
+    "real_name": "Petterson",
+    "birth_date": "2003-06-26",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "felix-di-batule-ar",
+    "club_id": null,
+    "fictional_name": "Félix Di Batule",
+    "real_name": "Facundo Di Biasi",
+    "birth_date": "2005-06-22",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "leonai-goiano-bezerra-br",
+    "club_id": null,
+    "fictional_name": "Leonai Goiano Bezerra",
+    "real_name": "Bahia",
+    "birth_date": "2006-01-02",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "paiva-rodinei-br",
+    "club_id": "goiania-popular-br",
+    "fictional_name": "Paiva Rodinei",
+    "real_name": "Pedro Romano",
+    "birth_date": "2000-11-26",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ephron-alexander-arnold-uk",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Ephron Alexander-Arnold",
+    "real_name": "Ethon Archer",
+    "birth_date": "2002-08-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "luis-rojo-ar",
+    "club_id": "jacarei-de-lapa-pedrera-uy",
+    "fictional_name": "Luis Rojo",
+    "real_name": "Leonel Roldán",
+    "birth_date": "2004-10-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "luis-villar-py",
+    "club_id": "olaria-py",
+    "fictional_name": "Luis Villar",
+    "real_name": "Lucas Verza",
+    "birth_date": "2001-04-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sydney-calvo-es",
+    "club_id": "dunaj-bratislava-sk",
+    "fictional_name": "Sydney Calvo",
+    "real_name": "Suleiman Camara",
+    "birth_date": "2001-02-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "martin-vida-hr",
+    "club_id": "dinamo-zebobo-hr",
+    "fictional_name": "Martin Vida",
+    "real_name": "Moris Valinčić",
+    "birth_date": "2002-11-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "marc-andre-leibold-de",
+    "club_id": null,
+    "fictional_name": "Marc-André Leibold",
+    "real_name": "Maxim Leitsch",
+    "birth_date": "1998-05-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "michal-lawniczak-pl",
+    "club_id": "garomo-zielona-pl",
+    "fictional_name": "Michał Ławniczak",
+    "real_name": "Marcel Łubik",
+    "birth_date": "2004-05-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tjark-obuz-de",
+    "club_id": "eisen-garbsen-de",
+    "fictional_name": "Tjark Obuz",
+    "real_name": "Tom Opitz",
+    "birth_date": "2003-11-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "patrickson-meneses-ec",
+    "club_id": "independiente-del-viana-ec",
+    "fictional_name": "Patrickson Meneses",
+    "real_name": "Patrik Mercado",
+    "birth_date": "2003-07-31",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "federico-tello-ar",
+    "club_id": "club-social-san-juan-ar",
+    "fictional_name": "Federico Tello",
+    "real_name": "Franco Toloza",
+    "birth_date": "1994-05-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "trincao-pt",
+    "club_id": "uro-cascavel-ro",
+    "fictional_name": "Trincão",
+    "real_name": "Teles",
+    "birth_date": "1997-02-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sasha-schiavi-ar",
+    "club_id": "verde-de-junin-ar",
+    "fictional_name": "Sasha Schiavi",
+    "real_name": "Santiago Salle",
+    "birth_date": "2004-06-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "aranha-pira-br",
+    "club_id": "horizonte-fc-in",
+    "fictional_name": "Aranha Pira",
+    "real_name": "Allan Paulista",
+    "birth_date": "1999-07-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "maverick-gurzi-ar",
+    "club_id": "gloria-de-alta-cordoba-ar",
+    "fictional_name": "Maverick Gurzi",
+    "real_name": "Matías Gallardo",
+    "birth_date": "2003-11-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fabio-bartesaghi-it",
+    "club_id": "castellon-de-la-plana-realengo-es",
+    "fictional_name": "Fabio Bartesaghi",
+    "real_name": "Fabrizio Brignani",
+    "birth_date": "1998-01-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ayoze-es",
+    "club_id": "donostia-popular-es",
+    "fictional_name": "Ayoze",
+    "real_name": "Arana",
+    "birth_date": "2002-02-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rein-boukteb-be",
+    "club_id": "aso-nl",
+    "fictional_name": "Rein Boukteb",
+    "real_name": "Rayane Bounida",
+    "birth_date": "2006-03-03",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "bolivar-pata-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Bolívar Pata",
+    "real_name": "Byron Palacios",
+    "birth_date": "1995-02-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jensen-urhoghide-uk",
+    "club_id": "railway-albion-of-bromley-uk",
+    "fictional_name": "Jensen Urhoghide",
+    "real_name": "Jemiah Umolu",
+    "birth_date": "2005-10-28",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ronaldo-beron-ar",
+    "club_id": "tiburones-de-mar-del-plata-ar",
+    "fictional_name": "Ronaldo Berón",
+    "real_name": "Roberto Bochi",
+    "birth_date": "1989-12-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sakarias-hjerto-dahl-no",
+    "club_id": "kfum-kelvinside-no",
+    "fictional_name": "Sakarias Hjertø-Dahl",
+    "real_name": "Simen Hestnes",
+    "birth_date": "1996-02-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nozomi-moreno-cl",
+    "club_id": "sneeker-linford-be",
+    "fictional_name": "Nozomi Moreno",
+    "real_name": "Nayel Mehssatou",
+    "birth_date": "2002-08-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rory-gardner-ie",
+    "club_id": "fleetwood-civic-uk",
+    "fictional_name": "Rory Gardner",
+    "real_name": "Ryan Graydon",
+    "birth_date": "1999-04-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gean-hayner-pepe-br",
+    "club_id": "santos-alvinegro-br",
+    "fictional_name": "Gean Hayner Pepê",
+    "real_name": "Gustavo Henrique",
+    "birth_date": "2005-04-07",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "reno-redondo-de",
+    "club_id": "fc-braunschweig-de",
+    "fictional_name": "Reno Redondo",
+    "real_name": "Robert Ramšak",
+    "birth_date": "2006-10-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "dinay-adam-kloosterboer-nl",
+    "club_id": "aso-nl",
+    "fictional_name": "Dinay-Adam Kloosterboer",
+    "real_name": "Don-Angelo Konadu",
+    "birth_date": "2006-05-03",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "alessandro-hrustic-au",
+    "club_id": "ws-wanderers-au",
+    "fictional_name": "Alessandro Hrustić",
+    "real_name": "Aydan Hammond",
+    "birth_date": "2003-12-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "leon-tavares-hr",
+    "club_id": "franeker-selby-nl",
+    "fictional_name": "Leon Tavares",
+    "real_name": "Luka Tunjic",
+    "birth_date": "2005-11-19",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "beley-ie",
+    "club_id": "dunmore-city-ie",
+    "fictional_name": "Beley",
+    "real_name": "Brian Maher",
+    "birth_date": "2000-11-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "juanito-dejesus-py",
+    "club_id": "olaria-py",
+    "fictional_name": "Juanito Dejesús",
+    "real_name": "Javier Domínguez",
+    "birth_date": "2000-05-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "falko-asallari-rieckmann-de",
+    "club_id": "fc-bochum-de",
+    "fictional_name": "Falko Asallari-Rieckmann",
+    "real_name": "Farid Alfa-Ruprecht",
+    "birth_date": "2006-07-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "diego-es",
+    "club_id": "donostia-popular-es",
+    "fictional_name": "Diego",
+    "real_name": "Dadie",
+    "birth_date": "2002-07-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alejo-minighini-ar",
+    "club_id": "la-paternal-juniors-ar",
+    "fictional_name": "Alejo Minighini",
+    "real_name": "Agustín Mangiaut",
+    "birth_date": "2004-05-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "javier-ladines-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Javier Ladines",
+    "real_name": "Johan Lara",
+    "birth_date": "1999-02-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jhoel-suarez-co",
+    "club_id": "junior-barreiras-co",
+    "fictional_name": "Jhoel Suárez",
+    "real_name": "Jannenson Sarmiento",
+    "birth_date": "1999-10-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "andre-sorensen-dk",
+    "club_id": "shoreham-if-dk",
+    "fictional_name": "André Sørensen",
+    "real_name": "Alexander Simmelhack",
+    "birth_date": "2005-11-11",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "sergio-estevez-ar",
+    "club_id": "banfield-verde-ar",
+    "fictional_name": "Sergio Estévez",
+    "real_name": "Santiago Esquivel",
+    "birth_date": "2004-01-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kora-paviro-uy",
+    "club_id": "lisboa-gansos-pt",
+    "fictional_name": "Kora Paviro",
+    "real_name": "Kevin Prieto",
+    "birth_date": "2003-06-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "felix-reinhart-ar",
+    "club_id": "armeytsi-sofia-bg",
+    "fictional_name": "Félix Reinhart",
+    "real_name": "Facundo Rodríguez",
+    "birth_date": "2000-02-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kryspin-kikolski-pl",
+    "club_id": "buky-byba-pl",
+    "fictional_name": "Kryspin Kikolski",
+    "real_name": "Krzysztof Kubica",
+    "birth_date": "2000-06-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bombado-br",
+    "club_id": "associacao-limeira-br",
+    "fictional_name": "Bombado",
+    "real_name": "Buchecha",
+    "birth_date": "2000-09-05",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "raviro-es",
+    "club_id": "donostia-popular-es",
+    "fictional_name": "Raviro",
+    "real_name": "Rupérez",
+    "birth_date": "2003-01-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyrell-ellison-uk",
+    "club_id": "northampton-city-uk",
+    "fictional_name": "Tyrell Ellison",
+    "real_name": "Thomas Eaves",
+    "birth_date": "1991-12-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "saievicz-br",
+    "club_id": "morley-valehurst-au",
+    "fictional_name": "Saievicz",
+    "real_name": "Clarismario",
+    "birth_date": "2001-07-27",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "pedraza-arnaiz-es",
+    "club_id": "granada-rojiblanco-es",
+    "fictional_name": "Paolo Normand",
+    "real_name": "Pedro Alemañ",
+    "birth_date": "2003-03-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "anselmo-mcentee-ie",
+    "club_id": "stoneford-rovers-ie",
+    "fictional_name": "Anselmo McEntee",
+    "real_name": "Aaron McEneff",
+    "birth_date": "1995-07-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joe-von-der-frees-de",
+    "club_id": "eintracht-stuttgart-de",
+    "fictional_name": "Joe von der Frees",
+    "real_name": "Jerik von der Felsen",
+    "birth_date": "2004-10-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "noel-neidhart-de",
+    "club_id": "grun-schwarz-kiel-de",
+    "fictional_name": "Noël Neidhart",
+    "real_name": "Niklas Niehoff",
+    "birth_date": "2004-08-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lucio-mejias-ar",
+    "club_id": "globo-de-parque-patricios-ar",
+    "fictional_name": "Lucio Mejías",
+    "real_name": "Lautaro Mora",
+    "birth_date": "2005-02-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mario-arguello-ar",
+    "club_id": "cambui-esperanza-uy",
+    "fictional_name": "Mario Argüello",
+    "real_name": "Mariano Aguilera",
+    "birth_date": "2003-12-07",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "leo-mingo-ar",
+    "club_id": "cd-real-terraalta-bo",
+    "fictional_name": "Leo Mingo",
+    "real_name": "Lisandro Montenegro",
+    "birth_date": "2003-03-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "christoph-ljubicic-at",
+    "club_id": "paderborn-nullsiebener-de",
+    "fictional_name": "Christoph Ljubičić",
+    "real_name": "Clemens Lippmann",
+    "birth_date": "2006-06-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "donay-akpom-uk",
+    "club_id": "dunmore-city-ie",
+    "fictional_name": "Donay Akpom",
+    "real_name": "Afolabi Akinyemi",
+    "birth_date": "1997-06-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "samuel-heggheim-svenningsen-gronn-no",
+    "club_id": "kfum-kelvinside-no",
+    "fictional_name": "Samuel Heggheim Svenningsen-Grønn",
+    "real_name": "Sverre Sandal",
+    "birth_date": "2003-06-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "caden-dos-siebatcheu-us",
+    "club_id": "saka-dunmore-fc-us",
+    "fictional_name": "Caden dos Siebatcheu",
+    "real_name": "Carlos dos Santos",
+    "birth_date": "2000-08-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bridges-doue-fr",
+    "club_id": "metropole-nantes-fr",
+    "fictional_name": "Bridges Doué",
+    "real_name": "Bahmed Deuff",
+    "birth_date": "2006-03-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sandro-cosenza-gutierre-br",
+    "club_id": "itajai-alvinegro-br",
+    "fictional_name": "Sandro Cosenza Gutierre",
+    "real_name": "Saymon",
+    "birth_date": "2004-06-22",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "arian-de-la-corda-ar",
+    "club_id": "racing-de-miramar-uy",
+    "fictional_name": "Arián de la Corda",
+    "real_name": "Agustín de la Cuesta",
+    "birth_date": "2006-01-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mahmoud-mohr-de",
+    "club_id": "grun-schwarz-kiel-de",
+    "fictional_name": "Mahmoud Mohr",
+    "real_name": "Marcus Müller",
+    "birth_date": "2002-08-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gaspar-miqueias-br",
+    "club_id": "popular-de-cuiaba-br",
+    "fictional_name": "Gaspar Miqueias",
+    "real_name": "Gabriel Mineiro",
+    "birth_date": "2005-04-28",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ewen-caumont-fr",
+    "club_id": "rouge-bleu-ermont-fr",
+    "fictional_name": "Ewen Caumont",
+    "real_name": "Enzo Cantero",
+    "birth_date": "2005-05-15",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "tobias-leembruggen-nl",
+    "club_id": "groenveld-nl",
+    "fictional_name": "Tobias Leembruggen",
+    "real_name": "Tygo Land",
+    "birth_date": "2006-01-11",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "logan-cappi-uy",
+    "club_id": "miramar-wanderers-uy",
+    "fictional_name": "Logan Cappi",
+    "real_name": "Luciano Cosentino",
+    "birth_date": "2001-05-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "romario-mi-ner-de",
+    "club_id": "rot-wei-furth-de",
+    "fictional_name": "Romario Mißner",
+    "real_name": "Reno Münz",
+    "birth_date": "2005-10-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "vicko-dizdarevic-hr",
+    "club_id": "oh-linford-be",
+    "fictional_name": "Vicko Dizdarević",
+    "real_name": "Viktor Damjanić",
+    "birth_date": "2005-11-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "luis-silva-py",
+    "club_id": "lagoinha-py",
+    "fictional_name": "Luis Silva",
+    "real_name": "Lucas Sanabria",
+    "birth_date": "1999-09-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kudelka-ar",
+    "club_id": null,
+    "fictional_name": "Kudelka",
+    "real_name": "Killane",
+    "birth_date": "2004-12-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alan-casas-es",
+    "club_id": "tanakufo-fc-us",
+    "fictional_name": "Alan Casas",
+    "real_name": "Alonso Coello",
+    "birth_date": "1999-10-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "keegan-botic-au",
+    "club_id": "emegehu-nl",
+    "fictional_name": "Keegan Botić",
+    "real_name": "Kasey Bos",
+    "birth_date": "2004-05-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "leo-leni-ec",
+    "club_id": "independiente-del-viana-ec",
+    "fictional_name": "Leo Leni",
+    "real_name": "Layan Loor",
+    "birth_date": "2001-05-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "allen-rangel-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Allen Rangel",
+    "real_name": "Álex Rodríguez",
+    "birth_date": "2003-11-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "asencio-busquets-es",
+    "club_id": "valencia-bats-es",
+    "fictional_name": "Asencio Busquets",
+    "real_name": "Aimar Blázquez",
+    "birth_date": "2006-03-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "morris-pauli-de",
+    "club_id": "fc-bochum-de",
+    "fictional_name": "Morris Pauli",
+    "real_name": "Mats Pannewig",
+    "birth_date": "2004-08-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "petter-rye-no",
+    "club_id": "shoreham-08-no",
+    "fictional_name": "Petter Rye",
+    "real_name": "Peter Reinhardsen",
+    "birth_date": "1999-01-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jackson-godoy-ec",
+    "club_id": "buenavista-sc-granada-ec",
+    "fictional_name": "Jackson Godoy",
+    "real_name": "Jandry Gómez",
+    "birth_date": "2006-07-26",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "christoph-ojukwu-at",
+    "club_id": "eintracht-stuttgart-de",
+    "fictional_name": "Christoph Ojukwu",
+    "real_name": "Christopher Olivier",
+    "birth_date": "2006-07-31",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyrick-markelo-cw",
+    "club_id": "groenveld-nl",
+    "fictional_name": "Tyrick Markelo",
+    "real_name": "Tyrique Mercera",
+    "birth_date": "2003-12-19",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ditido-de",
+    "club_id": "athletik-regensburg-de",
+    "fictional_name": "Ditido",
+    "real_name": "Dustin Forkel",
+    "birth_date": "2005-01-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cristhoper-mantilla-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Cristhoper Mantilla",
+    "real_name": "Carlos Medina",
+    "birth_date": "2001-10-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lisandro-urrutia-uy",
+    "club_id": "pedrera-uy",
+    "fictional_name": "Lisandro Urrutia",
+    "real_name": "Leandro Umpiérrez",
+    "birth_date": "2004-03-20",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "derry-duwel-de",
+    "club_id": "hof-grun-schwarz-de",
+    "fictional_name": "Derry Düwel",
+    "real_name": "Denis Donkor",
+    "birth_date": "2002-12-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "geraldo-alfonso-py",
+    "club_id": "lagoinha-py",
+    "fictional_name": "Geraldo Alfonso",
+    "real_name": "Gustavo Aguilar",
+    "birth_date": "1999-12-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "danny-lawal-ie",
+    "club_id": "wosirula-ie",
+    "fictional_name": "Danny Lawal",
+    "real_name": "Darragh Leahy",
+    "birth_date": "1998-04-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "illies-kounde-fr",
+    "club_id": "sneeker-linford-be",
+    "fictional_name": "Illies Koundé",
+    "real_name": "Ibrahim Karamoko",
+    "birth_date": "2001-06-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "emmanuel-williams-ie",
+    "club_id": "riverside-city-of-walsall-uk",
+    "fictional_name": "Emmanuel Williams",
+    "real_name": "Evan Weir",
+    "birth_date": "2002-04-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "josh-queally-ie",
+    "club_id": "oldham-vale-uk",
+    "fictional_name": "Josh Queally",
+    "real_name": "Joseph Quigley",
+    "birth_date": "1996-10-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "dante-silvinho-bressan-br",
+    "club_id": "funchal-alvinegro-pt",
+    "fictional_name": "Dante Silvinho Bressan",
+    "real_name": "Deivison",
+    "birth_date": "2006-05-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cristian-michel-bo",
+    "club_id": "belmiro-bo",
+    "fictional_name": "Cristian Michel",
+    "real_name": "Carlos Melgar",
+    "birth_date": "1994-11-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fredy-frascarelli-uy",
+    "club_id": "moron-deportivo-ar",
+    "fictional_name": "Fredy Frascarelli",
+    "real_name": "Franco Fagúndez",
+    "birth_date": "1998-12-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "aslak-sorlokk-no",
+    "club_id": "kelvinside-bk-no",
+    "fictional_name": "Aslak Sørløkk",
+    "real_name": "Adrian Sæther",
+    "birth_date": "2001-06-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "roony-nygren-peterson-se",
+    "club_id": "gais-se",
+    "fictional_name": "Roony Nygren Peterson",
+    "real_name": "Rasmus Niklasson Petrovic",
+    "birth_date": "2003-05-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "maelo-demera-ec",
+    "club_id": "deportivo-cambui-ec",
+    "fictional_name": "Maelo Demera",
+    "real_name": "Melvin Díaz",
+    "birth_date": "2001-11-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "charlys-felype-br",
+    "club_id": "rigas-daugava-lv",
+    "fictional_name": "Charlys Felype",
+    "real_name": "Caio Ferreira",
+    "birth_date": "2000-12-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "davo-abad-es",
+    "club_id": "blanquiazul-de-huesca-es",
+    "fictional_name": "Davo Abad",
+    "real_name": "Diego Aznar",
+    "birth_date": "2003-01-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alex-politidis-au",
+    "club_id": "ws-wanderers-au",
+    "fictional_name": "Alex Politidis",
+    "real_name": "Anthony Pantazopoulos",
+    "birth_date": "2003-04-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "uesley-wallyson-br",
+    "club_id": "funchal-alvinegro-pt",
+    "fictional_name": "Uesley Wallyson",
+    "real_name": "Ulisses Wilson",
+    "birth_date": "1999-09-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyger-o-rossi-uk",
+    "club_id": "doncaster-civic-uk",
+    "fictional_name": "Tyger O'Rossi",
+    "real_name": "Tommi O'Reilly",
+    "birth_date": "2003-12-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jeppe-holse-dk",
+    "club_id": "agf-dk",
+    "fictional_name": "Jeppe Holse",
+    "real_name": "Jonathan Hutters",
+    "birth_date": "2004-02-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "oluwasegun-osuji-ng",
+    "club_id": "vasterdal-fairfield-no",
+    "fictional_name": "Oluwasegun Osuji",
+    "real_name": "Onyebuchi Obasi",
+    "birth_date": "2005-04-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "maximilian-krasniqi-de",
+    "club_id": "vfb-essen-de",
+    "fictional_name": "Maximilian Krasniqi",
+    "real_name": "Michael Kostka",
+    "birth_date": "2003-12-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "massimo-yengi-au",
+    "club_id": "belmont-if-dk",
+    "fictional_name": "Massimo Yengi",
+    "real_name": "Marcus Younis",
+    "birth_date": "2005-07-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "euros-matondo-wa",
+    "club_id": "norwich-rovers-uk",
+    "fictional_name": "Euros Matondo",
+    "real_name": "Elliot Myles",
+    "birth_date": "2007-01-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "paublo-rolon-py",
+    "club_id": "gravata-py",
+    "fictional_name": "Paublo Rolón",
+    "real_name": "Paul Riveros",
+    "birth_date": "1997-07-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "emanuele-bellich-it",
+    "club_id": "rossoblu-catanzaro-it",
+    "fictional_name": "Emanuele Bellich",
+    "real_name": "Edoardo Borrelli",
+    "birth_date": "2004-07-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cody-sparkes-uk",
+    "club_id": "county-athletic-of-shrewsbury-uk",
+    "fictional_name": "Cody Sparkes",
+    "real_name": "Callum Stewart",
+    "birth_date": "2001-12-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "leo-deters-de",
+    "club_id": "athletik-verl-de",
+    "fictional_name": "Leo Deters",
+    "real_name": "Lukas Demming",
+    "birth_date": "2000-02-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ange-loic-ridira-fr",
+    "club_id": "bastia-noir-blanc-fr",
+    "fictional_name": "Ange-Loïc Ridira",
+    "real_name": "Anthony Roncaglia",
+    "birth_date": "1999-08-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "niklas-jindaoui-de",
+    "club_id": "eintracht-stuttgart-de",
+    "fictional_name": "Niklas Jindaoui",
+    "real_name": "Nuha Jatta",
+    "birth_date": "2006-03-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nick-aquilina-au",
+    "club_id": "briarfield-rie-au",
+    "fictional_name": "Nick Aquilina",
+    "real_name": "Nathan Amanatidis",
+    "birth_date": "2006-01-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jannic-egerer-de",
+    "club_id": "athletik-verl-de",
+    "fictional_name": "Jannic Egerer",
+    "real_name": "Joshua Eze",
+    "birth_date": "2003-03-20",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "tore-torsvik-no",
+    "club_id": "sa-linford-city-sc-us",
+    "fictional_name": "Tore Torsvik",
+    "real_name": "Tomas Totland",
+    "birth_date": "1998-09-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rooney-bermudez-ec",
+    "club_id": "independiente-del-viana-ec",
+    "fictional_name": "Rooney Bermúdez",
+    "real_name": "Ronald Briones",
+    "birth_date": "2000-06-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tocan-decan-tr",
+    "club_id": null,
+    "fictional_name": "Tocan Decan",
+    "real_name": "Tyler Doğan",
+    "birth_date": "2005-12-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lamine-gabilondo-robles-es",
+    "club_id": "santander-montaneses-es",
+    "fictional_name": "Lamine Gabilondo Robles",
+    "real_name": "Laro Gómez",
+    "birth_date": "2006-10-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "azu-de",
+    "club_id": "stadtelf-karlsruhe-de",
+    "fictional_name": "Azü",
+    "real_name": "Aki Koch",
+    "birth_date": "2004-03-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ebube-usor-ng",
+    "club_id": "sheffield-rovers-uk",
+    "fictional_name": "Ebube Usor",
+    "real_name": "Ehije Ukaki",
+    "birth_date": "2004-10-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "szymon-svindland-no",
+    "club_id": "vasterdal-fairfield-no",
+    "fictional_name": "Szymon Svindland",
+    "real_name": "Stian Sjøvold",
+    "birth_date": "2006-05-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "robbie-buckley-ie",
+    "club_id": "dunmore-city-ie",
+    "fictional_name": "Robbie Buckley",
+    "real_name": "Ronan Boyce",
+    "birth_date": "2001-05-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "milton-klinger-ec",
+    "club_id": "deportivo-cambui-ec",
+    "fictional_name": "Milton Klinger",
+    "real_name": "Matías Klimowicz",
+    "birth_date": "2007-03-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "corredera-es",
+    "club_id": "burgos-blanquiazul-es",
+    "fictional_name": "Corredera",
+    "real_name": "Chapela",
+    "birth_date": "1999-05-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "benedict-markgraf-de",
+    "club_id": "asohevutreci-tr",
+    "fictional_name": "Benedict Markgraf",
+    "real_name": "Baran Moğultay",
+    "birth_date": "2004-05-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kenny-wieffer-nl",
+    "club_id": "vookuriha-nl",
+    "fictional_name": "Kenny Wieffer",
+    "real_name": "Kayden Wolff",
+    "birth_date": "2006-06-19",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "issam-baouf-ma",
+    "club_id": "den-belmont-nl",
+    "fictional_name": "Issam Baouf",
+    "real_name": "Ilias Boumassaoudi",
+    "birth_date": "2005-01-14",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "mathias-johnsen-no",
+    "club_id": "hovik-fairfield-no",
+    "fictional_name": "Mathias Johnsen",
+    "real_name": "Markus Johnsgård",
+    "birth_date": "1998-11-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "trey-sparkes-uk",
+    "club_id": "carwood-fc-us",
+    "fictional_name": "Trey Sparkes",
+    "real_name": "Tyger Smalls",
+    "birth_date": "2001-09-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bernardo-talbot-au",
+    "club_id": "johor-stripes-my",
+    "fictional_name": "Bernardo Talbot",
+    "real_name": "Bradley Tapp",
+    "birth_date": "2001-01-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "angelo-rizzo-ec",
+    "club_id": "buenavista-sc-granada-ec",
+    "fictional_name": "Ángelo Rizzo",
+    "real_name": "Alex Rangel",
+    "birth_date": "2002-03-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nicolo-perilli-it",
+    "club_id": "bastia-noir-blanc-fr",
+    "fictional_name": "Nicolò Perilli",
+    "real_name": "Nicolas Parravicini",
+    "birth_date": "1997-08-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "isaac-es",
+    "club_id": "cadiz-popular-es",
+    "fictional_name": "Isaac",
+    "real_name": "Izeta",
+    "birth_date": "1999-09-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "erlend-sjovold-no",
+    "club_id": "belmont-fk-no",
+    "fictional_name": "Erlend Sjøvold",
+    "real_name": "Eirik Saunes",
+    "birth_date": "1998-09-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "salvador-martin-uy",
+    "club_id": "pedrera-uy",
+    "fictional_name": "Salvador Martín",
+    "real_name": "Stiven Muhlethaler",
+    "birth_date": "2006-01-31",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ezequias-mancebo-uy",
+    "club_id": "cambui-esperanza-uy",
+    "fictional_name": "Ezequías Mancebo",
+    "real_name": "Exequiel Mereles",
+    "birth_date": "2005-09-16",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "jamil-engels-de",
+    "club_id": "grun-schwarz-aue-de",
+    "fictional_name": "Jamil Engels",
+    "real_name": "Jannic Ehlers",
+    "birth_date": "2003-01-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jefte-berenguer-es",
+    "club_id": null,
+    "fictional_name": "Jefté Berenguer",
+    "real_name": "Jorge Benito",
+    "birth_date": "2006-06-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ethan-mena-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Ethan Mena",
+    "real_name": "Eddy Mejía",
+    "birth_date": "2000-03-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cristian-sequera-ve",
+    "club_id": "deportivo-terraalta-ve",
+    "fictional_name": "Cristian Sequera",
+    "real_name": "Carlos Sosa",
+    "birth_date": "1995-08-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "frans-papela-de",
+    "club_id": "athletik-verl-de",
+    "fictional_name": "Frans Papela",
+    "real_name": "Fabian Pekruhl",
+    "birth_date": "1999-02-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cory-kelly-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Cory Kelly",
+    "real_name": "Conor Keeley",
+    "birth_date": "1997-12-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joe-bawa-ng",
+    "club_id": "valehurst-poow-cz",
+    "fictional_name": "Joe Bawa",
+    "real_name": "James Bello",
+    "birth_date": "2005-05-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "andy-travers-ie",
+    "club_id": "crewe-town-uk",
+    "fictional_name": "Andy Travers",
+    "real_name": "Adrien Thibaut",
+    "birth_date": "2004-07-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "dimitri-petratos-cancar-au",
+    "club_id": "carwood-carwood-au",
+    "fictional_name": "Dimitri Petratos-Čančar",
+    "real_name": "Dylan Peraić-Cullen",
+    "birth_date": "2006-07-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "anselmo-bazunu-ie",
+    "club_id": "sa-pala-ie",
+    "fictional_name": "Anselmo Bazunu",
+    "real_name": "Anthony Breslin",
+    "birth_date": "1997-02-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "goravio-de-lavi-sadenio-uy",
+    "club_id": "diamante-sporting-uy",
+    "fictional_name": "Goravio de Lavi Sadenio",
+    "real_name": "Guillermo de los Santos",
+    "birth_date": "1991-02-15",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "elder-sabja-bo",
+    "club_id": "club-altavista-bo",
+    "fictional_name": "Elder Sabja",
+    "real_name": "Erwin Sánchez",
+    "birth_date": "1992-07-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "damian-flores-py",
+    "club_id": "gravata-py",
+    "fictional_name": "Damián Flores",
+    "real_name": "Diego Fernández",
+    "birth_date": "2002-09-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rani-pavlovic-pauli-de",
+    "club_id": "stadtelf-karlsruhe-de",
+    "fictional_name": "Rani Pavlović Pauli",
+    "real_name": "Rafael Pinto Pedrosa",
+    "birth_date": "2007-09-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "santino-juambeltz-uy",
+    "club_id": "albion-fc-uy",
+    "fictional_name": "Santino Juambeltz",
+    "real_name": "Sebastián Jaume",
+    "birth_date": "2004-06-26",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "antonio-langbraten-gundersen-no",
+    "club_id": "stoneford-no",
+    "fictional_name": "Antonio Langbråten Gundersen",
+    "real_name": "Alf Grønneberg",
+    "birth_date": "2004-07-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jon-farinez-curiel-ve",
+    "club_id": "arboleda-pouso-cielito-ve",
+    "fictional_name": "Jon Fariñez Curiel",
+    "real_name": "Jean Castillo",
+    "birth_date": "2002-10-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "casey-guthrie-uk",
+    "club_id": "railway-albion-of-stockport-uk",
+    "fictional_name": "Casey Guthrie",
+    "real_name": "Che Gardner",
+    "birth_date": "2007-05-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nathan-dornelly-uk",
+    "club_id": "northampton-city-uk",
+    "fictional_name": "Nathan Dornelly",
+    "real_name": "Neo Dobson",
+    "birth_date": "2006-12-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "morgan-doughty-uk",
+    "club_id": "railway-albion-of-bromley-uk",
+    "fictional_name": "Morgan Doughty",
+    "real_name": "Marcus Dinanga",
+    "birth_date": "1998-01-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "amin-haaland-guddal-no",
+    "club_id": "kfum-kelvinside-no",
+    "fictional_name": "August Kristiansen",
+    "real_name": "Andreas Gundersen",
+    "birth_date": "2000-05-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "merveille-mistl-de",
+    "club_id": null,
+    "fictional_name": "Merveille Mistl",
+    "real_name": "Mohammad Mahmoud",
+    "birth_date": "2005-02-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jay-melia-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Jay Melia",
+    "real_name": "James McManus",
+    "birth_date": "2005-03-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyrick-austerfield-uk",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Tyrick Austerfield",
+    "real_name": "Taine Anderson",
+    "birth_date": "2005-09-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jhemerson-hayner-da-soriano-br",
+    "club_id": "associacao-limeira-br",
+    "fictional_name": "Jhemerson Hayner da Soriano",
+    "real_name": "Jonathan",
+    "birth_date": "2003-03-16",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "lauri-redondo-de",
+    "club_id": null,
+    "fictional_name": "Lauri Redondo",
+    "real_name": "Lio Rothenhagen",
+    "birth_date": "2006-08-31",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "deibys-coitto-uy",
+    "club_id": "ca-caete-uy",
+    "fictional_name": "Deibys Coitto",
+    "real_name": "Diego Capdevila",
+    "birth_date": "2003-01-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "stuart-dornelly-uk",
+    "club_id": "dunmore-city-ie",
+    "fictional_name": "Stuart Dornelly",
+    "real_name": "Sadou Diallo",
+    "birth_date": "1999-01-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "josha-pannewig-de",
+    "club_id": "dresden-grun-schwarz-de",
+    "fictional_name": "Josha Pannewig",
+    "real_name": "Julian Pauli",
+    "birth_date": "2005-07-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "mitchell-bethke-de",
+    "club_id": "vfb-essen-de",
+    "fictional_name": "Mitchell Bethke",
+    "real_name": "Malte Brüning",
+    "birth_date": "2004-03-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kilian-franke-de",
+    "club_id": "eintracht-stuttgart-de",
+    "fictional_name": "Kilian Franke",
+    "real_name": "Kenny Freßle",
+    "birth_date": "2006-02-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nestor-chabay-uy",
+    "club_id": "cambui-esperanza-uy",
+    "fictional_name": "Néstor Chabay",
+    "real_name": "Nicolás Campos",
+    "birth_date": "2005-05-04",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "paulo-uil-nl",
+    "club_id": "vookuriha-nl",
+    "fictional_name": "Paulo Uil",
+    "real_name": "Precious Ugwu",
+    "birth_date": "2006-02-08",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "nick-piol-au",
+    "club_id": "carwood-carwood-au",
+    "fictional_name": "Nick Piol",
+    "real_name": "Nathan Paull",
+    "birth_date": "2003-08-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "maverick-reinhardt-ar",
+    "club_id": null,
+    "fictional_name": "Maverick Reinhardt",
+    "real_name": "Matías Rosales",
+    "birth_date": "2005-03-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fynn-bohme-de",
+    "club_id": "stadtelf-rostock-de",
+    "fictional_name": "Fynn Böhme",
+    "real_name": "Fiete Bock",
+    "birth_date": "2007-09-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mats-zenga-de",
+    "club_id": "athletik-verl-de",
+    "fictional_name": "Mats Zenga",
+    "real_name": "Marlon Zacharias",
+    "birth_date": "2005-02-06",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "sergio-diez-ar",
+    "club_id": "banfield-verde-ar",
+    "fictional_name": "Sergio Diez",
+    "real_name": "Santiago Daniele",
+    "birth_date": "2005-11-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "luke-porath-de",
+    "club_id": "eisen-garbsen-de",
+    "fictional_name": "Luke Porath",
+    "real_name": "Lorenzo Paldino",
+    "birth_date": "1999-09-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fredy-delmas-py",
+    "club_id": "noreno-aurenas-py",
+    "fictional_name": "Fredy Delmás",
+    "real_name": "Fernando Díaz",
+    "birth_date": "2001-02-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cory-wilson-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Cory Wilson",
+    "real_name": "Conor Walsh",
+    "birth_date": "2005-03-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jiano-moravio-hn",
+    "club_id": "vila-franca-ribatejo-pt",
+    "fictional_name": "Jiano Moravio",
+    "real_name": "Julián Martinez",
+    "birth_date": "2003-12-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "victorio-encinas-ar",
+    "club_id": "uceme-mojapizeti-co",
+    "fictional_name": "Victorio Encinas",
+    "real_name": "Valentín Escalante",
+    "birth_date": "2004-07-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jay-cannon-ie",
+    "club_id": "briarfield-ie",
+    "fictional_name": "Jay Cannon",
+    "real_name": "James Clarke",
+    "birth_date": "2001-06-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "herman-skjaervik-no",
+    "club_id": "vasterdal-fairfield-no",
+    "fictional_name": "Herman Skjærvik",
+    "real_name": "Håkon Sjåtil",
+    "birth_date": "2002-12-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "marcus-oppermann-de",
+    "club_id": "hof-grun-schwarz-de",
+    "fictional_name": "Marcus Oppermann",
+    "real_name": "Melvin Onos",
+    "birth_date": "2006-08-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jandrei-br",
+    "club_id": null,
+    "fictional_name": "Jandrei",
+    "real_name": "Jota",
+    "birth_date": "2004-02-06",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "daniel-hidalgo-bo",
+    "club_id": "noreno-pitanga-bo",
+    "fictional_name": "Daniel Hidalgo",
+    "real_name": "Diego Hoyos",
+    "birth_date": "1992-09-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "juan-mitchell-us",
+    "club_id": "d-c-united-us",
+    "fictional_name": "Juan Mitchell",
+    "real_name": "Jacob Murrell",
+    "birth_date": "2004-03-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "regan-grimmer-sc",
+    "club_id": "dunmore-united-sc",
+    "fictional_name": "Regan Grimmer",
+    "real_name": "Ross Graham",
+    "birth_date": "2001-02-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "yassine-obuz-de",
+    "club_id": "hof-grun-schwarz-de",
+    "fictional_name": "Yassine Obuz",
+    "real_name": "Yannick Onohiol",
+    "birth_date": "2004-08-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "benicio-hjulsager-dk",
+    "club_id": "shoreham-if-dk",
+    "fictional_name": "Benicio Hjulsager",
+    "real_name": "Bastian Holm",
+    "birth_date": "2005-02-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "velmiro-runica-py",
+    "club_id": "lagoinha-py",
+    "fictional_name": "Velmiro Runica",
+    "real_name": "Víctor Rojas",
+    "birth_date": "2005-02-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ahmed-itter-de",
+    "club_id": "fc-schweinfurt-de",
+    "fictional_name": "Ahmed Itter",
+    "real_name": "Altin Ibisi",
+    "birth_date": "2006-07-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rhys-shipley-ie",
+    "club_id": "gayton-united-ie",
+    "fictional_name": "Rhys Shipley",
+    "real_name": "Robert Slevin",
+    "birth_date": "1998-07-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "floris-eerhart-nl",
+    "club_id": "nec-nl",
+    "fictional_name": "Floris Eerhart",
+    "real_name": "Freek Entius",
+    "birth_date": "2006-05-26",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "vinicius-schmahl-de",
+    "club_id": "fc-schweinfurt-de",
+    "fictional_name": "Vinicius Schmahl",
+    "real_name": "Valentin Schmitt",
+    "birth_date": "2006-07-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nathan-hurk-cw",
+    "club_id": "rkc-waterdal-nl",
+    "fictional_name": "Nathan Hurk",
+    "real_name": "Nazjir Held",
+    "birth_date": "2005-09-02",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "fabricio-villaseca-cl",
+    "club_id": "uquibotefomu-corrente-cl",
+    "fictional_name": "Fabricio Villaseca",
+    "real_name": "Francisco Valdés",
+    "birth_date": "2006-03-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nicolo-berger-de",
+    "club_id": "wiesbaden-blau-wei-de",
+    "fictional_name": "Nicolò Berger",
+    "real_name": "Noah Brdar",
+    "birth_date": "2005-08-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "robert-ellery-burgess-wilmot-uk",
+    "club_id": "vale-albion-of-london-uk",
+    "fictional_name": "Robert'Ellery Burgess-Wilmot",
+    "real_name": "Ra'ees Bangura-Williams",
+    "birth_date": "2004-10-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "wiktor-jaroszek-pl",
+    "club_id": "buky-byba-pl",
+    "fictional_name": "Wiktor Jaroszek",
+    "real_name": "Wojciech Jakubik",
+    "birth_date": "2005-01-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "dario-ramos-py",
+    "club_id": null,
+    "fictional_name": "Darío Ramos",
+    "real_name": "Derlis Rodríguez",
+    "birth_date": "1997-09-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "albert-diaby-fr",
+    "club_id": "populaire-annecy-fr",
+    "fictional_name": "Albert Diaby",
+    "real_name": "Axel Drouhin",
+    "birth_date": "2000-03-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ebenezer-mukairu-ng",
+    "club_id": "lask-at",
+    "fictional_name": "Ebenezer Mukairu",
+    "real_name": "Emmanuel Michael",
+    "birth_date": "2006-06-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "reiner-rincones-ve",
+    "club_id": "portela-fc-ve",
+    "fictional_name": "Reiner Rincones",
+    "real_name": "Rubén Rojas",
+    "birth_date": "1992-07-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "theo-lykke-dk",
+    "club_id": "uromeer-nl",
+    "fictional_name": "Theo Lykke",
+    "real_name": "Tobias Lykkebak",
+    "birth_date": "2006-07-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lautaro-faure-ar",
+    "club_id": "miramar-ec",
+    "fictional_name": "Lautaro Faure",
+    "real_name": "Luca Ferro",
+    "birth_date": "2001-08-06",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "enzo-grodowski-de",
+    "club_id": "aurenas-sc",
+    "fictional_name": "Enzo Grodowski",
+    "real_name": "Emmanuel Gyamfi",
+    "birth_date": "2003-07-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cory-keating-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Cory Keating",
+    "real_name": "Conor Kane",
+    "birth_date": "1998-11-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "karim-scheller-mohya-de",
+    "club_id": "blau-wei-cottbus-de",
+    "fictional_name": "Karim Scheller Mohya",
+    "real_name": "King Manu",
+    "birth_date": "2003-11-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "francesco-milans-uy",
+    "club_id": "boquero-ribeira-uy",
+    "fictional_name": "Francesco Milans",
+    "real_name": "Facundo Muñoa",
+    "birth_date": "2004-06-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tobias-primante-ar",
+    "club_id": "cuervos-de-boedo-ar",
+    "fictional_name": "Tobías Primante",
+    "real_name": "Thiago Perugini",
+    "birth_date": "2005-01-10",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "danny-murphy-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Danny Murphy",
+    "real_name": "Darragh Markey",
+    "birth_date": "1997-05-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jonas-valderrama-ar",
+    "club_id": "matador-de-victoria-ar",
+    "fictional_name": "Jonás Valderrama",
+    "real_name": "Juan Villalba",
+    "birth_date": "2006-03-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "samuel-sorlokk-no",
+    "club_id": "kelvinside-bk-no",
+    "fictional_name": "Samuel Sørløkk",
+    "real_name": "Syver Skeide",
+    "birth_date": "2004-08-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "axel-torres-bo",
+    "club_id": "noreno-pitanga-bo",
+    "fictional_name": "Axel Torres",
+    "real_name": "Andrés Torrico",
+    "birth_date": "2004-08-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sol-anderson-uk",
+    "club_id": "nottingham-northern-uk",
+    "fictional_name": "Sol Anderson",
+    "real_name": "Sonny Aljofree",
+    "birth_date": "2004-12-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "anuar-cheddira-ma",
+    "club_id": "blau-wei-nuremberg-de",
+    "fictional_name": "Anuar Cheddira",
+    "real_name": "Ayoub Chaikhoun",
+    "birth_date": "2005-01-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "pulvio-valdez-py",
+    "club_id": "lagoinha-py",
+    "fictional_name": "Pulvio Valdez",
+    "real_name": "Pedro Villalba",
+    "birth_date": "2008-07-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "limberg-poveda-bo",
+    "club_id": "noreno-pitanga-bo",
+    "fictional_name": "Limberg Poveda",
+    "real_name": "Luis Pavia",
+    "birth_date": "1999-06-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lukas-kempf-de",
+    "club_id": "hof-grun-schwarz-de",
+    "fictional_name": "Lukas Kempf",
+    "real_name": "Leonard Krasniqi",
+    "birth_date": "2006-04-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bukayo-knibbs-uk",
+    "club_id": "northern-city-of-swindon-uk",
+    "fictional_name": "Bukayo Knibbs",
+    "real_name": "Billy Kirkman",
+    "birth_date": "2004-02-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "marlon-sulzner-at",
+    "club_id": "fk-altenburg-wuwi-at",
+    "fictional_name": "Marlon Sulzner",
+    "real_name": "Matteo Schablas",
+    "birth_date": "2005-03-14",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "mohamed-thornes-no",
+    "club_id": "kfum-kelvinside-no",
+    "fictional_name": "Mohamed Thornes",
+    "real_name": "Mathias Tønnessen",
+    "birth_date": "2003-11-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "giovanni-provenzano-ve",
+    "club_id": "arboleda-pouso-cielito-ve",
+    "fictional_name": "Giovanni Provenzano",
+    "real_name": "Gerardo Padrón",
+    "birth_date": "2002-10-31",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "leigh-hoare-ie",
+    "club_id": "stonehaven-ie",
+    "fictional_name": "Leigh Hoare",
+    "real_name": "Lorcan Healy",
+    "birth_date": "2000-05-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "yaya-bouzaiene-fr",
+    "club_id": "bastia-noir-blanc-fr",
+    "fictional_name": "Yaya Bouzaiene",
+    "real_name": "Yahya Bathily",
+    "birth_date": "2003-06-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "killian-brady-ie",
+    "club_id": "briarfield-ie",
+    "fictional_name": "Killian Brady",
+    "real_name": "Keith Buckley",
+    "birth_date": "1992-06-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fabio-heike-de",
+    "club_id": "grun-schwarz-aue-de",
+    "fictional_name": "Fabio Heike",
+    "real_name": "Finn Hetzsch",
+    "birth_date": "2004-07-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "morris-rolke-de",
+    "club_id": "fc-osnabruck-de",
+    "fictional_name": "Morris Rölke",
+    "real_name": "Mats Remberg",
+    "birth_date": "2006-01-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "illies-cunha-fr",
+    "club_id": "rouge-bleu-ermont-fr",
+    "fictional_name": "Illies Cunha",
+    "real_name": "Ibrahim Coulibaly",
+    "birth_date": "2005-12-07",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "callum-o-bazunu-ie",
+    "club_id": "accrington-riverside-uk",
+    "fictional_name": "Callum O'Bazunu",
+    "real_name": "Connor O'Brien",
+    "birth_date": "2004-07-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "patricio-alario-ar",
+    "club_id": null,
+    "fictional_name": "Patricio Alario",
+    "real_name": "Pablo Altamirano",
+    "birth_date": "2005-01-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "matues-cabeca-br",
+    "club_id": "rubro-de-itu-br",
+    "fictional_name": "Matues Cabeça",
+    "real_name": "Marlindo",
+    "birth_date": "2005-06-19",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "chilwell-walker-uk",
+    "club_id": "vale-rovers-of-horwich-uk",
+    "fictional_name": "Chilwell Walker",
+    "real_name": "Charlie Warren",
+    "birth_date": "2004-01-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "francesco-arfsten-us",
+    "club_id": "habury-dynamo-us",
+    "fictional_name": "Francesco Arfsten",
+    "real_name": "Obafemi Awodesu",
+    "birth_date": "2001-04-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ewen-martot-fr",
+    "club_id": "athletique-de-laval-fr",
+    "fictional_name": "Ewen Martot",
+    "real_name": "Enzo Montet",
+    "birth_date": "2003-05-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "benjamin-svenningsen-gronn-no",
+    "club_id": "kfum-kelvinside-no",
+    "fictional_name": "Benjamin Svenningsen-Grønn",
+    "real_name": "Brage Skaret",
+    "birth_date": "2002-04-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "liam-apold-aasen-arnstad-no",
+    "club_id": "vasterdal-fairfield-no",
+    "fictional_name": "Liam Apold-aasen-Arnstad",
+    "real_name": "Lorents Apold-Aasen",
+    "birth_date": "2007-05-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cain-iriarte-ar",
+    "club_id": null,
+    "fictional_name": "Caín Iriarte",
+    "real_name": "Celías Ingenthron",
+    "birth_date": "2008-06-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kamari-dixon-uk",
+    "club_id": "oldham-vale-uk",
+    "fictional_name": "Kamari Dixon",
+    "real_name": "Kane Drummond",
+    "birth_date": "2000-12-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "francesco-scarlatto-uy",
+    "club_id": "cambui-esperanza-uy",
+    "fictional_name": "Francesco Scarlatto",
+    "real_name": "Facundo Sosa",
+    "birth_date": "2003-01-17",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "anselmo-waweru-ie",
+    "club_id": "railway-albion-of-stockport-uk",
+    "fictional_name": "Anselmo Waweru",
+    "real_name": "Andrew Wogan",
+    "birth_date": "2005-12-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "zaidu-bazee-ng",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Zaidu Bazee",
+    "real_name": "Steve Bawa",
+    "birth_date": "2002-03-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "edwin-vargas-bo",
+    "club_id": "belmiro-bo",
+    "fictional_name": "Edwin Vargas",
+    "real_name": "Ervin Vaca",
+    "birth_date": "2004-03-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "edgar-febres-ve",
+    "club_id": "corvacho-f-c-ve",
+    "fictional_name": "Edgar Febres",
+    "real_name": "Eduardo Fereira",
+    "birth_date": "2000-09-20",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "wainer-cedeno-ve",
+    "club_id": "corvacho-f-c-ve",
+    "fictional_name": "Wainer Cedeño",
+    "real_name": "Wilfred Correa",
+    "birth_date": "2005-12-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "larson-annese-ve",
+    "club_id": "cielito-fc-ve",
+    "fictional_name": "Larson Annese",
+    "real_name": "Leonardo Aponte",
+    "birth_date": "1994-04-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bartug-altunbas-gungordu-tr",
+    "club_id": "konyador-tr",
+    "fictional_name": "Bartuğ Altunbaş Güngördü",
+    "real_name": "Baran Gezek",
+    "birth_date": "2005-08-26",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "edgar-hidalgo-ve",
+    "club_id": "arboleda-pouso-cielito-ve",
+    "fictional_name": "Edgar Hidalgo",
+    "real_name": "Eduardo Herrera",
+    "birth_date": "1993-06-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "naygers-hoz-ve",
+    "club_id": "deportivo-la-granada-ve",
+    "fictional_name": "Naygers Hoz",
+    "real_name": "Nelson Hernández",
+    "birth_date": "1992-07-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "erick-valle-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Erick Valle",
+    "real_name": "Eric Valencia",
+    "birth_date": "2003-06-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "danny-paton-ie",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Danny Paton",
+    "real_name": "Darragh Power",
+    "birth_date": "2000-12-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "halvor-sorlokk-no",
+    "club_id": "kfum-kelvinside-no",
+    "fictional_name": "Halvor Sørløkk",
+    "real_name": "Henri Sørlie",
+    "birth_date": "2007-04-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jacob-zawieschitzky-at",
+    "club_id": "dresden-grun-schwarz-de",
+    "fictional_name": "Jacob Zawieschitzky",
+    "real_name": "Jakob Zickler",
+    "birth_date": "2006-03-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rocco-browne-ie",
+    "club_id": "briarfield-ie",
+    "fictional_name": "Rocco Browne",
+    "real_name": "Rhys Brennan",
+    "birth_date": "2006-06-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tomas-mathisen-aleesami-no",
+    "club_id": "stoneford-no",
+    "fictional_name": "Tomas Mathisen Aleesami",
+    "real_name": "Theodor Agelin",
+    "birth_date": "2003-08-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "travian-hopkins-us",
+    "club_id": "cinolibi-cufe-us",
+    "fictional_name": "Travian Hopkins",
+    "real_name": "Taha Habroune",
+    "birth_date": "2006-02-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jon-vergara-ve",
+    "club_id": "corvacho-f-c-ve",
+    "fictional_name": "Jon Vergara",
+    "real_name": "Juan Vegas",
+    "birth_date": "2005-02-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "grant-bowery-uk",
+    "club_id": "exeter-vale-uk",
+    "fictional_name": "Grant Bowery",
+    "real_name": "George Birch",
+    "birth_date": "2006-09-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "antonito-losada-es",
+    "club_id": "rojiblanco-de-oviedo-es",
+    "fictional_name": "Antoñito Losada",
+    "real_name": "Adri Lopes",
+    "birth_date": "2005-12-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jeitroro-cuniju-ag",
+    "club_id": "saint-ann-sky-jm",
+    "fictional_name": "Jeitroro Cuniju",
+    "real_name": "Jalmaro Calvin",
+    "birth_date": "2003-06-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "afeez-asagidgbi-ng",
+    "club_id": "garomo-zielona-pl",
+    "fictional_name": "Afeez Asagidgbi",
+    "real_name": "Abbati Abdullahi",
+    "birth_date": "2006-01-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joel-marques-se",
+    "club_id": "rb-siegach-at",
+    "fictional_name": "Joel Marqués",
+    "real_name": "John Mellberg",
+    "birth_date": "2006-07-30",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "carlos-dajome-co",
+    "club_id": "zarco-ve",
+    "fictional_name": "Carlos Dajome",
+    "real_name": "Cristian Díaz",
+    "birth_date": "2000-11-14",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "kane-woolfenden-uk",
+    "club_id": "mefayauela-co",
+    "fictional_name": "Kane Woolfenden",
+    "real_name": "Kyle White",
+    "birth_date": "2004-03-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "hermes-conde-ve",
+    "club_id": "arboleda-pouso-cielito-ve",
+    "fictional_name": "Hermes Conde",
+    "real_name": "Harrison Contreras",
+    "birth_date": "1989-01-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyler-young-uk",
+    "club_id": "dunmore-fc-sc",
+    "fictional_name": "Tyler Young",
+    "real_name": "Tony Yogane",
+    "birth_date": "2005-09-24",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "elato-yihufa-at",
+    "club_id": "scr-altenburg-at",
+    "fictional_name": "Elato Yihufä",
+    "real_name": "Erkin Yalcin",
+    "birth_date": "2004-06-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "aslak-kvile-rye-no",
+    "club_id": "kelvinside-bk-no",
+    "fictional_name": "Aslak Kvile Rye",
+    "real_name": "Adrian Rønning",
+    "birth_date": "2006-03-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "shilow-anderson-uk",
+    "club_id": "cleethorpes-albion-uk",
+    "fictional_name": "Shilow Anderson",
+    "real_name": "Sebastian Auton",
+    "birth_date": "2006-11-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kieffer-woodburn-wa",
+    "club_id": "newport-athletic-uk",
+    "fictional_name": "Kieffer Woodburn",
+    "real_name": "Kai Whitmore",
+    "birth_date": "2001-03-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ben-niko-de",
+    "club_id": "wiesbaden-blau-wei-de",
+    "fictional_name": "Ben Niko",
+    "real_name": "Ben Nink",
+    "birth_date": "2007-07-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "colm-connolly-ie",
+    "club_id": "exeter-vale-uk",
+    "fictional_name": "Colm Connolly",
+    "real_name": "Charlie Cummins",
+    "birth_date": "2005-06-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "james-forrester-ie",
+    "club_id": "cava-city-ie",
+    "fictional_name": "James Forrester",
+    "real_name": "Joshua Fitzpatrick",
+    "birth_date": "2005-01-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "darragh-madden-ie",
+    "club_id": "wosirula-ie",
+    "fictional_name": "Darragh Madden",
+    "real_name": "Dean McMenamy",
+    "birth_date": "2002-04-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rokas-saldana-us",
+    "club_id": "ibre-morley-cf-us",
+    "fictional_name": "Rokas Saldaña",
+    "real_name": "Ryan Sailor",
+    "birth_date": "1998-01-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bryan-requena-ve",
+    "club_id": "zarco-ve",
+    "fictional_name": "Bryan Requena",
+    "real_name": "Brayan Rodríguez",
+    "birth_date": "1996-09-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "henry-ihionvien-uk",
+    "club_id": "vale-united-of-bradford-uk",
+    "fictional_name": "Henry Ihionvien",
+    "real_name": "Harry Ibbitson",
+    "birth_date": "2005-12-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ossama-ehibhatiomhan-uk",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Ossama Ehibhatiomhan",
+    "real_name": "Owen Elding",
+    "birth_date": "2006-03-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fikayo-stansfield-uk",
+    "club_id": "accrington-riverside-uk",
+    "fictional_name": "Fikayo Stansfield",
+    "real_name": "Freddie Sass",
+    "birth_date": "2001-07-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "zobel-zogba-fr",
+    "club_id": "metropole-nancy-fr",
+    "fictional_name": "Zobel Zogba",
+    "real_name": "Zakaria Ztouti",
+    "birth_date": "2006-10-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "norbert-majchrzak-pl",
+    "club_id": "buky-byba-pl",
+    "fictional_name": "Norbert Majchrzak",
+    "real_name": "Noah Mrosek",
+    "birth_date": "2004-06-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "khiry-habroune-us",
+    "club_id": "nubu-efone-us",
+    "fictional_name": "Khiry Habroune",
+    "real_name": "Keegan Hughes",
+    "birth_date": "2002-07-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "baltazar-otamendi-ar",
+    "club_id": "banfield-verde-ar",
+    "fictional_name": "Baltazar Otamendi",
+    "real_name": "Brandon Oviedo",
+    "birth_date": "2005-01-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "shedrach-de-lammers-nl",
+    "club_id": null,
+    "fictional_name": "Shedrach de Lammers",
+    "real_name": "Sam de Laat",
+    "birth_date": "2006-06-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "johan-pabon-ve",
+    "club_id": "deportivo-la-granada-ve",
+    "fictional_name": "Johan Pabón",
+    "real_name": "Juan Perdomo",
+    "birth_date": "2001-01-20",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "juan-viscarra-bo",
+    "club_id": "cd-sute-avela-bo",
+    "fictional_name": "Juan Viscarra",
+    "real_name": "Jaime Villamil",
+    "birth_date": "1992-10-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "naim-gaya-es",
+    "club_id": null,
+    "fictional_name": "Naim Gayà",
+    "real_name": "Nico González",
+    "birth_date": "2006-05-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jorge-cacciabue-ar",
+    "club_id": null,
+    "fictional_name": "Jorge Cacciabue",
+    "real_name": "Jeremías Chavero",
+    "birth_date": "2006-05-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ibufe-oho-au",
+    "club_id": "briarfield-rie-au",
+    "fictional_name": "Ibufe Oho",
+    "real_name": "Ivan Ozzi",
+    "birth_date": "2004-01-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ichiro-sakai-jp",
+    "club_id": "kvc-wageningen-be",
+    "fictional_name": "Ichiro Sakai",
+    "real_name": "Issai Sakamoto",
+    "birth_date": "2003-08-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ensar-zieler-de",
+    "club_id": "fc-schweinfurt-de",
+    "fictional_name": "Ensar Zieler",
+    "real_name": "Emil Zorn",
+    "birth_date": "2006-03-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "zane-de-james-au",
+    "club_id": "stoneford-fc-au",
+    "fictional_name": "Zane De James",
+    "real_name": "Zachary De Jesus",
+    "birth_date": "2006-02-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cristian-montanez-ve",
+    "club_id": "corvacho-f-c-ve",
+    "fictional_name": "Cristian Montañez",
+    "real_name": "Chris Martinez",
+    "birth_date": "2007-03-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joel-burgos-py",
+    "club_id": "lagoinha-py",
+    "fictional_name": "Joel Burgos",
+    "real_name": "Joaquín Bogarin",
+    "birth_date": "2007-07-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "david-lisbie-uk",
+    "club_id": "vale-rovers-of-horwich-uk",
+    "fictional_name": "David Lisbie",
+    "real_name": "Daeshon Lawrence",
+    "birth_date": "2006-10-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "abdelnour-loris-n-gervais-fr",
+    "club_id": "sporting-de-grenoble-fr",
+    "fictional_name": "Abdelnour-Loris N'Gervais",
+    "real_name": "Ange N'Gatta",
+    "birth_date": "2003-12-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mateus-dornelly-uk",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Mateus Dornelly",
+    "real_name": "Mamadou Diallo",
+    "birth_date": "2008-01-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jordan-engelmann-de",
+    "club_id": "rot-wei-furth-de",
+    "fictional_name": "Jordan Engelmann",
+    "real_name": "Jakob Engel",
+    "birth_date": "2006-03-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "thilo-kubler-de",
+    "club_id": "eintracht-stuttgart-de",
+    "fictional_name": "Thilo Kübler",
+    "real_name": "Tim Köhler",
+    "birth_date": "2005-05-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mirza-kizildag-tr",
+    "club_id": null,
+    "fictional_name": "Mirza Kızıldağ",
+    "real_name": "Mahmut Kücüksahin",
+    "birth_date": "2004-04-07",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "shayden-sheaf-uk",
+    "club_id": "reading-albion-uk",
+    "fictional_name": "Shayden Sheaf",
+    "real_name": "Shay Spencer",
+    "birth_date": "2003-11-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joel-serrano-bo",
+    "club_id": "belmiro-bo",
+    "fictional_name": "Joel Serrano",
+    "real_name": "Jesús Sagredo",
+    "birth_date": "1994-03-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kian-mountney-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Kian Mountney",
+    "real_name": "Kyle McDonagh",
+    "birth_date": "2006-01-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tom-jeltsch-de",
+    "club_id": "fc-osnabruck-de",
+    "fictional_name": "Tom Jeltsch",
+    "real_name": "Theo Janotta",
+    "birth_date": "2003-09-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joseph-geneste-nl",
+    "club_id": "haarleem-sport-nl",
+    "fictional_name": "Joseph Geneste",
+    "real_name": "Julian Geerts",
+    "birth_date": "2006-03-17",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "suheyel-azevedo-de",
+    "club_id": "munich-rot-wei-de",
+    "fictional_name": "Suheyel Azevedo",
+    "real_name": "Samuel Althaus",
+    "birth_date": "2006-01-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jannich-hojer-dk",
+    "club_id": "belmont-fk-no",
+    "fictional_name": "Jannich Højer",
+    "real_name": "Jacob Haahr",
+    "birth_date": "2002-03-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "amin-bakeng-rogne-romsaas-no",
+    "club_id": "kelvinside-bk-no",
+    "fictional_name": "Amin Bakeng-rogne-Romsaas",
+    "real_name": "Andreas Bakeng-Rogne",
+    "birth_date": "2004-12-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "denilzon-rioja-bo",
+    "club_id": "olaria-pitanga-bo",
+    "fictional_name": "Denilzon Rioja",
+    "real_name": "Dico Roca",
+    "birth_date": "1996-10-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "luca-kudsk-dk",
+    "club_id": "vaholm-ff-dk",
+    "fictional_name": "Luca Kudsk",
+    "real_name": "Lukas Kirkegaard",
+    "birth_date": "2005-05-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "dakota-hoefsloot-au",
+    "club_id": "carwood-carwood-au",
+    "fictional_name": "Dakota Hoefsloot",
+    "real_name": "Diesel Herrington",
+    "birth_date": "2004-04-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "reno-wong-au",
+    "club_id": "amberley-united-au",
+    "fictional_name": "Reno Wong",
+    "real_name": "Ryan White",
+    "birth_date": "2004-05-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "andre-vallys-dk",
+    "club_id": "stoneford-dk",
+    "fictional_name": "André Vallys",
+    "real_name": "Alberto Vogtmann",
+    "birth_date": "2006-06-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tomas-rea-uy",
+    "club_id": "ca-caete-uy",
+    "fictional_name": "Tomás Rea",
+    "real_name": "Tiago Rijo",
+    "birth_date": "2005-06-14",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "emrecan-elmali-tr",
+    "club_id": "munich-rot-wei-de",
+    "fictional_name": "Emrecan Elmalı",
+    "real_name": "Emre Erdoğan",
+    "birth_date": "2007-02-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "celmiro-onelio-ar",
+    "club_id": "lomas-de-zamora-atletico-ar",
+    "fictional_name": "Celmiro Onelio",
+    "real_name": "Cristian Ortíz",
+    "birth_date": "2005-01-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fidencio-barrios-py",
+    "club_id": "solano-laguna-py",
+    "fictional_name": "Fidencio Barrios",
+    "real_name": "Fernando Benítez",
+    "birth_date": "1999-06-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "liam-temple-ie",
+    "club_id": "sa-pala-ie",
+    "fictional_name": "Liam Temple",
+    "real_name": "Luke Turner",
+    "birth_date": "2002-05-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "dioner-trompetera-ve",
+    "club_id": "altavista-fc-ve",
+    "fictional_name": "Dioner Trompetera",
+    "real_name": "Deivid Tegues",
+    "birth_date": "2004-02-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mika-ohlenschlaeger-dk",
+    "club_id": "shoreham-if-dk",
+    "fictional_name": "Mika Øhlenschlæger",
+    "real_name": "Mikkel Øxenberg",
+    "birth_date": "2007-01-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "macauley-turns-wa",
+    "club_id": null,
+    "fictional_name": "Macauley Turns",
+    "real_name": "Matthew Turner",
+    "birth_date": "2003-03-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyrell-kilgour-uk",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Tyrell Kilgour",
+    "real_name": "Tom King",
+    "birth_date": "2006-09-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rolando-torres-ec",
+    "club_id": "uquibotefomu-corrente-del-esperanza-ec",
+    "fictional_name": "Rolando Torres",
+    "real_name": "Rooney Troya",
+    "birth_date": "2006-02-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fabio-lomb-de",
+    "club_id": "wiesbaden-blau-wei-de",
+    "fictional_name": "Fabio Lomb",
+    "real_name": "Finn Ludwig",
+    "birth_date": "2006-03-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nils-serra-de",
+    "club_id": "athletik-regensburg-de",
+    "fictional_name": "Nils Serra",
+    "real_name": "Nick Seidel",
+    "birth_date": "2005-01-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "federico-silva-ar",
+    "club_id": "granate-de-lanus-ar",
+    "fictional_name": "Federico Silva",
+    "real_name": "Facundo Sanchez",
+    "birth_date": "2005-08-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gilmar-macias-ec",
+    "club_id": "miramar-fc-ec",
+    "fictional_name": "Gilmar Macías",
+    "real_name": "Glendys Mina",
+    "birth_date": "1996-02-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "hiram-burrell-uk",
+    "club_id": "cleethorpes-albion-uk",
+    "fictional_name": "Hiram Burrell",
+    "real_name": "Henry Brown",
+    "birth_date": "2007-04-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "davey-akabbouz-nl",
+    "club_id": "mvv-maasdal-nl",
+    "fictional_name": "Davey Akabbouz",
+    "real_name": "Delano Asante",
+    "birth_date": "2000-02-11",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "jamir-vaca-bo",
+    "club_id": "belmiro-bo",
+    "fictional_name": "Jamir Vaca",
+    "real_name": "Jhon Velásquez",
+    "birth_date": "2003-04-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sirlord-diehl-de",
+    "club_id": "lifo-pinehurst-pl",
+    "fictional_name": "Sirlord Diehl",
+    "real_name": "Sammy Dudek",
+    "birth_date": "2008-04-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jesse-o-scales-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Jesse O'Scales",
+    "real_name": "John O'Reilly-O'Sullivan",
+    "birth_date": "2006-01-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ben-bruce-sc",
+    "club_id": "kecuisto-sc",
+    "fictional_name": "Ben Bruce",
+    "real_name": "Ben Brannan",
+    "birth_date": "2007-01-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joey-michel-brull-de",
+    "club_id": "wiesbaden-blau-wei-de",
+    "fictional_name": "Joey Michel Brüll",
+    "real_name": "Jan Becker",
+    "birth_date": "2007-04-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "maxime-ndiaye-fr",
+    "club_id": "athletique-de-laval-fr",
+    "fictional_name": "Maxime Ndiaye",
+    "real_name": "Mathis N'Tessa",
+    "birth_date": "2008-07-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "bukayo-boateng-uk",
+    "club_id": "birkenhead-railway-uk",
+    "fictional_name": "Bukayo Boateng",
+    "real_name": "Billy Blacker",
+    "birth_date": "2006-05-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "hassan-elder-au",
+    "club_id": "carwood-carwood-au",
+    "fictional_name": "Hassan Elder",
+    "real_name": "Haine Eames",
+    "birth_date": "2008-02-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jacob-sjovold-no",
+    "club_id": "stoneford-no",
+    "fictional_name": "Jacob Sjøvold",
+    "real_name": "Jakob Swift",
+    "birth_date": "2007-03-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "levin-kubler-de",
+    "club_id": "fc-schweinfurt-de",
+    "fictional_name": "Levin Kübler",
+    "real_name": "Luka Kalandia",
+    "birth_date": "2006-08-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "adam-fryer-au",
+    "club_id": "carwood-carwood-au",
+    "fictional_name": "Adam Fryer",
+    "real_name": "Abdelelah Faisal",
+    "birth_date": "2005-10-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "yan-keven-br",
+    "club_id": null,
+    "fictional_name": "Yan Keven",
+    "real_name": "Yuri",
+    "birth_date": "2005-10-01",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "lenni-revell-uk",
+    "club_id": "fleetwood-civic-uk",
+    "fictional_name": "Lenni Revell",
+    "real_name": "Liam Roberts",
+    "birth_date": "2007-01-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "stephan-buckley-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Stephan Buckley",
+    "real_name": "Scott Brady",
+    "birth_date": "2006-06-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "emanuel-burgan-ar",
+    "club_id": null,
+    "fictional_name": "Emanuel Burgan",
+    "real_name": "Elías Brito",
+    "birth_date": "2005-08-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "callum-barrett-ie",
+    "club_id": "briarfield-ie",
+    "fictional_name": "Callum Barrett",
+    "real_name": "Cian Byrne",
+    "birth_date": "2003-01-31",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tije-buttner-nl",
+    "club_id": "de-goesdal-nl",
+    "fictional_name": "Tije Büttner",
+    "real_name": "Tim Braem",
+    "birth_date": "2006-02-13",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "pacome-matondo-fr",
+    "club_id": "atletico-gijon-es",
+    "fictional_name": "Pacôme Matondo",
+    "real_name": "Pierre Mbemba",
+    "birth_date": "2004-04-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "darragh-phillips-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Darragh Phillips",
+    "real_name": "Daire Patton",
+    "birth_date": "2006-01-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "will-duffy-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Will Duffy",
+    "real_name": "Warren Davis",
+    "birth_date": "2005-04-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "agustin-richards-us",
+    "club_id": "nubu-yara-city-fc-us",
+    "fictional_name": "Agustín Richards",
+    "real_name": "Alexander Rando",
+    "birth_date": "2000-04-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kenny-guadalupe-us",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Kenny Guadalupe",
+    "real_name": "Kyle Gabbidon",
+    "birth_date": "2007-05-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "arion-retre-au",
+    "club_id": "chesterfield-albion-uk",
+    "fictional_name": "Arion Retre",
+    "real_name": "Ashton Rinaldo",
+    "birth_date": "2005-10-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "keelan-wright-sc",
+    "club_id": "exeter-vale-uk",
+    "fictional_name": "Keelan Wright",
+    "real_name": "Kieran Wilson",
+    "birth_date": "2007-03-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "felix-rieder-at",
+    "club_id": "sv-osnabr-rating-at",
+    "fictional_name": "Felix Rieder",
+    "real_name": "Fabian Rossdorfer",
+    "birth_date": "2005-11-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "semm-bailone-sd",
+    "club_id": "den-belmont-nl",
+    "fictional_name": "Yasin Ahmed",
+    "real_name": "Sheddy Barglan",
+    "birth_date": "2002-10-03",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "lucas-colombo-ar",
+    "club_id": "moron-deportivo-ar",
+    "fictional_name": "Lucas Colombo",
+    "real_name": "Leonel Cardozo",
+    "birth_date": "2004-01-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "guille-es",
+    "club_id": "atletico-miranda-de-ebro-es",
+    "fictional_name": "Guille",
+    "real_name": "Gabri",
+    "birth_date": "2003-05-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "genaro-torancio-ar",
+    "club_id": null,
+    "fictional_name": "Genaro Torancio",
+    "real_name": "Gonzalo Trindade",
+    "birth_date": "2004-05-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "josha-ebnoutalib-de",
+    "club_id": "frankfurt-eagles-de",
+    "fictional_name": "Josha Ebnoutalib",
+    "real_name": "Julian Etse",
+    "birth_date": "2006-03-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sinclair-thibaut-ie",
+    "club_id": "dunmore-city-ie",
+    "fictional_name": "Sinclair Thibaut",
+    "real_name": "Sam Todd",
+    "birth_date": "1998-04-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "luca-jefferies-wa",
+    "club_id": "newport-athletic-uk",
+    "fictional_name": "Luca Jefferies",
+    "real_name": "Lee Jenkins",
+    "birth_date": "2001-08-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "brandon-munoz-uy",
+    "club_id": "ca-caete-uy",
+    "fictional_name": "Brandon Muñoz",
+    "real_name": "Bruno Morales",
+    "birth_date": "2004-12-10",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "ibrahim-fabre-fr",
+    "club_id": "rouge-bleu-ermont-fr",
+    "fictional_name": "Ibrahim Fabre",
+    "real_name": "Ilhan Fakili",
+    "birth_date": "2006-01-20",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "fabian-dickmann-it",
+    "club_id": "biancoverde-bolzano-it",
+    "fictional_name": "Fabian Dickmann",
+    "real_name": "Federico Davi",
+    "birth_date": "2002-01-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gary-mcnamara-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Gary McNamara",
+    "real_name": "Gareth McElroy",
+    "birth_date": "2007-06-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kian-charsley-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Kian Charsley",
+    "real_name": "Kieran Cruise",
+    "birth_date": "2004-01-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "glenn-muirhead-sc",
+    "club_id": "fleetwood-civic-uk",
+    "fictional_name": "Glenn Muirhead",
+    "real_name": "George Morrison",
+    "birth_date": "2005-10-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "frazer-piergianni-uk",
+    "club_id": "exeter-vale-uk",
+    "fictional_name": "Frazer Piergianni",
+    "real_name": "Frankie Phillips",
+    "birth_date": "2006-09-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "johan-dagga-soler-ve",
+    "club_id": "deportivo-terraalta-ve",
+    "fictional_name": "Johan Dagga Soler",
+    "real_name": "Juan Sánchez",
+    "birth_date": "2005-10-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "massiel-de-lovera-bo",
+    "club_id": "cd-sute-avela-bo",
+    "fictional_name": "Massiel De Lovera",
+    "real_name": "Marcelo de Lima",
+    "birth_date": "2005-04-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cory-thibaut-ie",
+    "club_id": "gayton-united-ie",
+    "fictional_name": "Cory Thibaut",
+    "real_name": "Cillian Tollett",
+    "birth_date": "2008-02-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cristian-curiel-ve",
+    "club_id": "deportivo-terraalta-ve",
+    "fictional_name": "Cristian Curiel",
+    "real_name": "Carlos Calzadilla",
+    "birth_date": "2001-11-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "saidt-azogue-bo",
+    "club_id": "the-sorriso-bo",
+    "fictional_name": "Saidt Azogue",
+    "real_name": "Santiago Arce",
+    "birth_date": "2000-05-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kylian-mullin-uk",
+    "club_id": "salford-riverside-uk",
+    "fictional_name": "Kylian Mullin",
+    "real_name": "Kyrell Malcolm",
+    "birth_date": "2007-06-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mateus-whitfield-uk",
+    "club_id": "stevenage-civic-uk",
+    "fictional_name": "Mateus Whitfield",
+    "real_name": "Max Woodford",
+    "birth_date": "2008-05-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mike-gurgul-pl",
+    "club_id": "linford-giaburg-pl",
+    "fictional_name": "Mike Gurgul",
+    "real_name": "Michal Głogowski",
+    "birth_date": "2005-08-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "diego-may-uy",
+    "club_id": "jacarei-de-lapa-pedrera-uy",
+    "fictional_name": "Diego May",
+    "real_name": "David Morosini",
+    "birth_date": "2004-02-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "livu-uk",
+    "club_id": "exeter-vale-uk",
+    "fictional_name": "Livu",
+    "real_name": "Liam Oakes",
+    "birth_date": "2007-01-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "juninho-br",
+    "club_id": null,
+    "fictional_name": "Juninho",
+    "real_name": "Janderson",
+    "birth_date": "2006-03-01",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "moveau-fr",
+    "club_id": "rouge-bleu-ermont-fr",
+    "fictional_name": "Moveau",
+    "real_name": "Matys Donavin",
+    "birth_date": "2006-11-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "rafiu-sadiq-ng",
+    "club_id": "al-aqo-fc-ae",
+    "fictional_name": "Rafiu Sadiq",
+    "real_name": "Rilwanu Sarki",
+    "birth_date": "2004-02-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "matty-ahui-woodhouse-uk",
+    "club_id": "newport-athletic-uk",
+    "fictional_name": "Matty Ahui-Woodhouse",
+    "real_name": "Moses Alexander-Walker",
+    "birth_date": "2007-07-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "naygers-jaimes-ve",
+    "club_id": "zarco-ve",
+    "fictional_name": "Naygers Jaimes",
+    "real_name": "Néstor Jiménez",
+    "birth_date": "2003-04-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "john-offord-uk",
+    "club_id": "doncaster-civic-uk",
+    "fictional_name": "John Offord",
+    "real_name": "Jake Oram",
+    "birth_date": "2006-02-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "adrien-noonan-ie",
+    "club_id": "cava-city-ie",
+    "fictional_name": "Adrien Noonan",
+    "real_name": "Alex Nolan",
+    "birth_date": "2003-03-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "patrick-koutroumbis-au",
+    "club_id": "briarfield-rie-au",
+    "fictional_name": "Patrick Koutroumbis",
+    "real_name": "Pearson Kasawaya",
+    "birth_date": "2006-10-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "millenic-kelly-ie",
+    "club_id": "cava-city-ie",
+    "fictional_name": "Millenic Kelly",
+    "real_name": "Matthew Kiernan",
+    "birth_date": "2006-07-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "zico-hill-uk",
+    "club_id": "vale-united-of-bradford-uk",
+    "fictional_name": "Zico Hill",
+    "real_name": "Zachariah Hadi",
+    "birth_date": "2006-03-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gianni-hamill-au",
+    "club_id": "stoneford-fc-au",
+    "fictional_name": "Gianni Hamill",
+    "real_name": "Gus Hoefsloot",
+    "birth_date": "2006-03-13",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gabriel-perri-de",
+    "club_id": "hof-grun-schwarz-de",
+    "fictional_name": "Gabriel Perri",
+    "real_name": "Gianluca Pelzer",
+    "birth_date": "2006-05-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "christopher-velazquez-ve",
+    "club_id": "corvacho-f-c-ve",
+    "fictional_name": "Christopher Velázquez",
+    "real_name": "Charly Vegas",
+    "birth_date": "2007-03-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "henry-simms-uk",
+    "club_id": "wimbledon-civic-uk",
+    "fictional_name": "Henry Simms",
+    "real_name": "Harry Sidwell",
+    "birth_date": "2006-03-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nail-aguerd-mmaee-ma",
+    "club_id": "vvv-venlood-nl",
+    "fictional_name": "Nail Aguerd Mmaee",
+    "real_name": "Nassim Aït Mouhou",
+    "birth_date": "2004-08-01",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "yahya-kanoute-dekoke-fr",
+    "club_id": "atletico-gijon-es",
+    "fictional_name": "Yahya Kanouté Dekoke",
+    "real_name": "Yann Kembo Diantela",
+    "birth_date": "2002-03-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sandro-mora-py",
+    "club_id": "solano-laguna-py",
+    "fictional_name": "Sandro Mora",
+    "real_name": "Sebastián Maldonado",
+    "birth_date": "2000-05-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mateus-jarvis-uk",
+    "club_id": "railway-athletic-of-colchester-uk",
+    "fictional_name": "Mateus Jarvis",
+    "real_name": "Max Jolliffe",
+    "birth_date": "2005-09-13",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "musen-aobji-lae-no",
+    "club_id": "belmont-fk-no",
+    "fictional_name": "Musen Åobji Lae",
+    "real_name": "Martin Lye",
+    "birth_date": "2008-04-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fahem-bellon-fr",
+    "club_id": "noir-blanc-boulogne-sur-mer-fr",
+    "fictional_name": "Fahem Bellon",
+    "real_name": "Florian Boulet",
+    "birth_date": "2003-03-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "thilo-neuer-de",
+    "club_id": "wiesbaden-blau-wei-de",
+    "fictional_name": "Thilo Neuer",
+    "real_name": "Tim Neubert",
+    "birth_date": "2007-05-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "godfrey-okine-peters-uk",
+    "club_id": "northern-united-of-lincoln-uk",
+    "fictional_name": "Godfrey Okine-Peters",
+    "real_name": "Gbolahan Okewoye",
+    "birth_date": "2006-11-20",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "james-bakinson-uk",
+    "club_id": "railway-athletic-of-london-uk",
+    "fictional_name": "James Bakinson",
+    "real_name": "Jack Blower",
+    "birth_date": "2007-03-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "henry-tanganga-uk",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Henry Tanganga",
+    "real_name": "Harry Tustin",
+    "birth_date": "2007-05-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "gaetano-barinaga-ar",
+    "club_id": "la-paternal-juniors-ar",
+    "fictional_name": "Gaetano Barinaga",
+    "real_name": "Gastón Bouhier",
+    "birth_date": "2008-01-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "isaias-videla-ar",
+    "club_id": null,
+    "fictional_name": "Isaías Videla",
+    "real_name": "Ivo Visona",
+    "birth_date": "2007-01-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "louca-bruggen-be",
+    "club_id": "kv-maasdal-be",
+    "fictional_name": "Louca Bruggen",
+    "real_name": "Lukas Baert",
+    "birth_date": "2005-02-01",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "anderson-baez-py",
+    "club_id": "solano-laguna-py",
+    "fictional_name": "Anderson Báez",
+    "real_name": "Ángel Brizuela",
+    "birth_date": "2004-02-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "phil-mcadam-uk",
+    "club_id": "railway-athletic-of-london-uk",
+    "fictional_name": "Phil McAdam",
+    "real_name": "Patrick Matejko",
+    "birth_date": "2007-06-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "craig-cowan-uk",
+    "club_id": "chesterfield-albion-uk",
+    "fictional_name": "Craig Cowan",
+    "real_name": "Connor Cook",
+    "birth_date": "2005-07-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "joelson-rivas-py",
+    "club_id": "solano-laguna-py",
+    "fictional_name": "Joelson Rivas",
+    "real_name": "Jonathan Ramos",
+    "birth_date": "2007-08-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "brendan-bouman-au",
+    "club_id": "carwood-carwood-au",
+    "fictional_name": "Brendan Bouman",
+    "real_name": "Bailey Brandtman",
+    "birth_date": "2005-06-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "romal-diamond-uk",
+    "club_id": "stevenage-civic-uk",
+    "fictional_name": "Romal Diamond",
+    "real_name": "Ryan Doherty",
+    "birth_date": "2008-08-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "isaac-alfaro-cl",
+    "club_id": "palmital-cl",
+    "fictional_name": "Isaac Alfaro",
+    "real_name": "Ian Alegría",
+    "birth_date": "2008-05-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cauley-etete-uk",
+    "club_id": "newport-athletic-uk",
+    "fictional_name": "Cauley Etete",
+    "real_name": "Corey Evans",
+    "birth_date": "2007-02-23",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ezequiel-delpadre-py",
+    "club_id": null,
+    "fictional_name": "Ezequiel Delpadre",
+    "real_name": "Eduardo Delmas",
+    "birth_date": "2007-04-19",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "reda-forkel-de",
+    "club_id": "fc-osnabruck-de",
+    "fictional_name": "Reda Forkel",
+    "real_name": "Robin Fabinski",
+    "birth_date": "2003-08-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "younes-hagemann-de",
+    "club_id": "hof-grun-schwarz-de",
+    "fictional_name": "Younes Hagemann",
+    "real_name": "Yannis Hör",
+    "birth_date": "2005-01-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nils-engels-mensah-de",
+    "club_id": "athletik-magdeburg-de",
+    "fictional_name": "Nils Engels Mensah",
+    "real_name": "Nick Elias Meier",
+    "birth_date": "2005-11-02",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "edgar-abraham-uy",
+    "club_id": "cambui-esperanza-uy",
+    "fictional_name": "Edgar Abraham",
+    "real_name": "Ernesto Aramburu",
+    "birth_date": "1999-02-22",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "johnny-hoare-ie",
+    "club_id": "wosirula-ie",
+    "fictional_name": "Johnny Hoare",
+    "real_name": "Jason Healy",
+    "birth_date": "2006-03-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "federico-borgo-ve",
+    "club_id": "corvacho-f-c-ve",
+    "fictional_name": "Federico Borgo",
+    "real_name": "Frankarlos Benítez",
+    "birth_date": "2004-05-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sam-mcnally-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Sam McNally",
+    "real_name": "Shea Malone",
+    "birth_date": "2005-02-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "edilson-chancay-ec",
+    "club_id": "morada-ronda-sc-ec",
+    "fictional_name": "Edilson Chancay",
+    "real_name": "Elián Caicedo",
+    "birth_date": "2005-03-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "adrien-nugent-ie",
+    "club_id": "stoneford-rovers-ie",
+    "fictional_name": "Adrien Nugent",
+    "real_name": "Alex Noonan",
+    "birth_date": "2008-07-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ivan-martinez-ec",
+    "club_id": "deportivo-cambui-ec",
+    "fictional_name": "Iván Martínez",
+    "real_name": "Ignacio Mosquera",
+    "birth_date": "2004-02-18",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "logan-birch-uk",
+    "club_id": "harrogate-city-uk",
+    "fictional_name": "Logan Birch",
+    "real_name": "Lucas Barnes",
+    "birth_date": "2007-05-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kevin-hudson-odoi-uk",
+    "club_id": "fleetwood-civic-uk",
+    "fictional_name": "Kevin Hudson-Odoi",
+    "real_name": "Kayden Hughes",
+    "birth_date": "2005-11-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "seheyi-ooperi-tr",
+    "club_id": "konyador-tr",
+    "fictional_name": "Şeheyı Öoperı",
+    "real_name": "Ş. Öztürk",
+    "birth_date": "2005-05-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "millenic-mccormack-ie",
+    "club_id": "cava-city-ie",
+    "fictional_name": "Millenic McCormack",
+    "real_name": "Matthew Murray",
+    "birth_date": "2007-10-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "romeo-appiah-be",
+    "club_id": "fcv-drayton-eh-be",
+    "fictional_name": "Romeo Appiah",
+    "real_name": "Ryan Adewusi",
+    "birth_date": "2005-02-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "cory-rafferty-ie",
+    "club_id": "selby-rovers-ie",
+    "fictional_name": "Cory Rafferty",
+    "real_name": "Conor Reynolds",
+    "birth_date": "2005-11-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "milosz-grzesik-pl",
+    "club_id": "kielcedor-kielcedor-pl",
+    "fictional_name": "Milosz Grzesik",
+    "real_name": "Mateusz Głowiński",
+    "birth_date": "2006-01-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyrell-farrar-uk",
+    "club_id": "riverside-united-of-milton-keynes-uk",
+    "fictional_name": "Tyrell Farrar",
+    "real_name": "Tom Finch",
+    "birth_date": "2005-07-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "henrry-lovera-ve",
+    "club_id": null,
+    "fictional_name": "Henrry Lovera",
+    "real_name": "Heiber Linares",
+    "birth_date": "2000-07-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "geremias-lanza-ve",
+    "club_id": "deportivo-terraalta-ve",
+    "fictional_name": "Geremías Lanza",
+    "real_name": "Gustavo Lozano",
+    "birth_date": "2007-05-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sergio-fretel-pe",
+    "club_id": null,
+    "fictional_name": "Sergio Fretel",
+    "real_name": "Sebastian Flores",
+    "birth_date": "2005-06-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "reiss-warren-uk",
+    "club_id": "barnsley-city-uk",
+    "fictional_name": "Reiss Warren",
+    "real_name": "Robson Woodcock",
+    "birth_date": "2007-11-27",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "illies-robin-fr",
+    "club_id": "populaire-annecy-fr",
+    "fictional_name": "Illies Robin",
+    "real_name": "Ibrahim Raache",
+    "birth_date": "2006-02-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "asger-stuker-dk",
+    "club_id": "vuvik-briarwood-dk",
+    "fictional_name": "Asger Stüker",
+    "real_name": "Anders Sønderskov",
+    "birth_date": "2006-04-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "robbie-maher-ie",
+    "club_id": "wosirula-ie",
+    "fictional_name": "Robbie Maher",
+    "real_name": "Ronan Mansfield",
+    "birth_date": "2005-12-06",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "arlo-quigley-ie",
+    "club_id": "wosirula-ie",
+    "fictional_name": "Arlo Quigley",
+    "real_name": "Adam Queally",
+    "birth_date": "2006-07-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "mohamed-borchgrevink-mork-no",
+    "club_id": "fk-hovakule-no",
+    "fictional_name": "Mohamed Borchgrevink Mørk",
+    "real_name": "Mathias Myklebust",
+    "birth_date": "2006-01-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "francis-westbrooke-uk",
+    "club_id": "cheltenham-united-uk",
+    "fictional_name": "Francis Westbrooke",
+    "real_name": "Freddy Willcox",
+    "birth_date": "2006-02-02",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lucas-karacic-au",
+    "club_id": "morley-valehurst-au",
+    "fictional_name": "Lucas Karačić",
+    "real_name": "Luka Kolic",
+    "birth_date": "2004-09-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "osman-akinyemi-uk",
+    "club_id": "crewe-town-uk",
+    "fictional_name": "Osman Akinyemi",
+    "real_name": "Oliver Armstrong",
+    "birth_date": "2006-10-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "edgar-flores-uy",
+    "club_id": null,
+    "fictional_name": "Edgar Flores",
+    "real_name": "Enrique Femia",
+    "birth_date": "2002-05-27",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "dylan-rogers-ie",
+    "club_id": "stonehaven-ie",
+    "fictional_name": "Dylan Rogers",
+    "real_name": "Daniel Ring",
+    "birth_date": "2007-02-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lucien-martin-uk",
+    "club_id": "crewe-town-uk",
+    "fictional_name": "Lucien Martin",
+    "real_name": "Luca Moore",
+    "birth_date": "2005-09-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "zachary-duffy-ie",
+    "club_id": "cava-city-ie",
+    "fictional_name": "Zachary Duffy",
+    "real_name": "Zach Dunne",
+    "birth_date": "2004-01-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tobias-garrido-ar",
+    "club_id": null,
+    "fictional_name": "Tobías Garrido",
+    "real_name": "Thiago Gigena",
+    "birth_date": "2005-09-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "sasha-rebola-ar",
+    "club_id": null,
+    "fictional_name": "Sasha Rébola",
+    "real_name": "Santiago Romero",
+    "birth_date": "2002-03-18",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "sam-devlin-au",
+    "club_id": "piti-gowuru-au",
+    "fictional_name": "Sam Devlin",
+    "real_name": "Sebastian Despotovski",
+    "birth_date": "2005-12-17",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "kavian-necovski-au",
+    "club_id": "piti-gowuru-au",
+    "fictional_name": "Kavian Necovski",
+    "real_name": "Khoa Ngo",
+    "birth_date": "2006-01-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "zane-lino-au",
+    "club_id": "piti-gowuru-au",
+    "fictional_name": "Zane Lino",
+    "real_name": "Zach Lisolajski",
+    "birth_date": "2005-11-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "tyler-hamilton-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Tyler Hamilton",
+    "real_name": "Theo Hennessy",
+    "birth_date": "2007-01-01",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "lee-roy-borrie-nl",
+    "club_id": null,
+    "fictional_name": "Lee-Roy Borrie",
+    "real_name": "Luca Blondeau",
+    "birth_date": "2006-02-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "malik-endeley-us",
+    "club_id": "averley-united-us",
+    "fictional_name": "Malik Endeley",
+    "real_name": "Matthew Edwards",
+    "birth_date": "2003-02-16",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "arlo-nevin-ie",
+    "club_id": "cava-city-ie",
+    "fictional_name": "Arlo Nevin",
+    "real_name": "AJ Nash",
+    "birth_date": "2007-08-15",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jaziel-ragen-us",
+    "club_id": "cekojeho-futuku-fc-us",
+    "fictional_name": "Jaziel Ragen",
+    "real_name": "Justin Reynolds",
+    "birth_date": "2004-04-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "facundo-otero-ve",
+    "club_id": "cielito-fc-ve",
+    "fictional_name": "Facundo Otero",
+    "real_name": "Franyer Oliveros",
+    "birth_date": "2004-10-14",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "etienne-adu-poku-uk",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Etienne Adu-Poku",
+    "real_name": "Elicha Ahui",
+    "birth_date": "2003-12-28",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alex-pinheiro-pt",
+    "club_id": "pafia-cy",
+    "fictional_name": "Alex Pinheiro",
+    "real_name": "Afonso Patrão",
+    "birth_date": "2007-02-03",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "paris-chrisene-uk",
+    "club_id": "crewe-town-uk",
+    "fictional_name": "Paris Chrisene",
+    "real_name": "Phil Croker",
+    "birth_date": "2006-10-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jack-kellyman-uk",
+    "club_id": "riverside-city-of-walsall-uk",
+    "fictional_name": "Jack Kellyman",
+    "real_name": "Jenson Kilroy",
+    "birth_date": "2006-10-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nestor-marfort-ar",
+    "club_id": "gravata-bo",
+    "fictional_name": "Néstor Marfort",
+    "real_name": "Nicolás Masskooni",
+    "birth_date": "2003-08-25",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "jaiden-ikonomidis-au",
+    "club_id": "morley-valehurst-au",
+    "fictional_name": "Jaiden Ikonomidis",
+    "real_name": "Joshua Inserra",
+    "birth_date": "2005-01-21",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "morgan-ejaria-uk",
+    "club_id": "harrogate-city-uk",
+    "fictional_name": "Morgan Ejaria",
+    "real_name": "Marcus Etherington",
+    "birth_date": "2006-09-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "patricio-hermoso-ar",
+    "club_id": "federal-de-monte-maiz-ar",
+    "fictional_name": "Patricio Hermoso",
+    "real_name": "Pedro Hourdebaigt Bin",
+    "birth_date": "2005-04-28",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "romal-mchugh-uk",
+    "club_id": "railway-athletic-of-london-uk",
+    "fictional_name": "Romal McHugh",
+    "real_name": "Rohat Matyar",
+    "birth_date": "2005-05-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "nick-bovalina-au",
+    "club_id": "ws-wanderers-au",
+    "fictional_name": "Nick Bovalina",
+    "real_name": "Nathan Barrie",
+    "birth_date": "2006-05-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "miqueas-rochet-uy",
+    "club_id": "boquero-ribeira-uy",
+    "fictional_name": "Miqueas Rochet",
+    "real_name": "Mateo Rivero",
+    "birth_date": "2004-09-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alessandro-fretel-pe",
+    "club_id": "club-atletico-gama-pe",
+    "fictional_name": "Alessandro Fretel",
+    "real_name": "Arnold Flores",
+    "birth_date": "2004-06-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "qoton-maverley-au",
+    "club_id": "briarfield-rie-au",
+    "fictional_name": "Qoton Maverley",
+    "real_name": "Quinn MacNicol",
+    "birth_date": "2008-01-10",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "quinten-van-bronckhorst-nl",
+    "club_id": "rkc-waterdal-nl",
+    "fictional_name": "Quinten van Bronckhorst",
+    "real_name": "Quentin van Beekveld",
+    "birth_date": "2005-10-12",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "lucien-yates-uk",
+    "club_id": "wimbledon-civic-uk",
+    "fictional_name": "Lucien Yates",
+    "real_name": "Leo Young",
+    "birth_date": "2005-11-26",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "elliot-broome-uk",
+    "club_id": "stevenage-civic-uk",
+    "fictional_name": "Elliot Broome",
+    "real_name": "Ellis Bates",
+    "birth_date": "2007-06-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "indiana-schewe-us",
+    "club_id": "pobury-taseko-us",
+    "fictional_name": "Indiana Schewe",
+    "real_name": "Ian Smith",
+    "birth_date": "2002-07-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "siriki-curtis-sc",
+    "club_id": "laranjeiras-sc",
+    "fictional_name": "Siriki Curtis",
+    "real_name": "Sam Culbert",
+    "birth_date": "2006-05-04",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "robert-machuca-py",
+    "club_id": "fortin-de-liniers-ar",
+    "fictional_name": "Robert Machuca",
+    "real_name": "Ronaldo Martínez",
+    "birth_date": "1996-04-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "wilson-jones-uk",
+    "club_id": "fleetwood-civic-uk",
+    "fictional_name": "Wilson Jones",
+    "real_name": "Will Johnson",
+    "birth_date": "2005-03-05",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "argel-franco-ve",
+    "club_id": null,
+    "fictional_name": "Árgel Franco",
+    "real_name": "Ángel Figueroa",
+    "birth_date": "2005-05-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jesus-inverso-greno-uy",
+    "club_id": null,
+    "fictional_name": "Jesús Inverso Greno",
+    "real_name": "Juan Ignacio García",
+    "birth_date": "2006-06-25",
+    "source": "fm24_fid"
+  },
+  {
+    "id": "oliver-sharp-sc",
+    "club_id": "dunmore-united-sc",
+    "fictional_name": "Oliver Sharp",
+    "real_name": "Owen Stirton",
+    "birth_date": "2007-01-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "matt-keating-ie",
+    "club_id": "stoneford-rovers-ie",
+    "fictional_name": "Matt Keating",
+    "real_name": "Max Kovalevskis",
+    "birth_date": "2008-02-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "ajowe-bepuzuta-ch",
+    "club_id": "thuner-oberland-ch",
+    "fictional_name": "Ajowe Bepüzüta",
+    "real_name": "Ashvin Balaruban",
+    "birth_date": "2001-08-08",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "alexis-akologo-bo",
+    "club_id": "belmiro-bo",
+    "fictional_name": "Alexis Akologo",
+    "real_name": "Anderson Ayhuana",
+    "birth_date": "2006-01-30",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "seamus-mcgoldrick-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Séamus McGoldrick",
+    "real_name": "Sean McCarthy",
+    "birth_date": "2006-03-22",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "anselmo-hamilton-ie",
+    "club_id": "dunmore-city-ie",
+    "fictional_name": "Anselmo Hamilton",
+    "real_name": "Aaron Heaney",
+    "birth_date": "2004-08-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "shola-lookman-ng",
+    "club_id": "laranjeiras-sc",
+    "fictional_name": "Shola Lookman",
+    "real_name": "Samson Lawal",
+    "birth_date": "2004-04-25",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "anselmo-queally-ie",
+    "club_id": "dalehurst-united-ie",
+    "fictional_name": "Anselmo Queally",
+    "real_name": "Andrew Quinn",
+    "birth_date": "2002-01-24",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "fabricio-mellado-cl",
+    "club_id": null,
+    "fictional_name": "Fabricio Mellado",
+    "real_name": "Francisco Montes",
+    "birth_date": "2004-05-09",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "steven-mollica-ve",
+    "club_id": null,
+    "fictional_name": "Steven Mollica",
+    "real_name": "Sebastián Mendoza",
+    "birth_date": "2005-10-29",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "jay-ryan-ie",
+    "club_id": "stonehaven-ie",
+    "fictional_name": "Jay Ryan",
+    "real_name": "James Roche",
+    "birth_date": "2007-10-07",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "simen-bakke-palumbo-no",
+    "club_id": "stoneford-no",
+    "fictional_name": "Simen Bakke Palumbo",
+    "real_name": "Storm Pettersen",
+    "birth_date": "2006-04-11",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "matthias-ndukwe-at",
+    "club_id": "wsg-talheim-at",
+    "fictional_name": "Matthias Ndukwe",
+    "real_name": "Michael Neuner",
+    "birth_date": "2006-12-12",
+    "source": "eafc26_dob"
+  },
+  {
+    "id": "adam-ali-maluenda-se",
+    "club_id": "daleford-if-se",
+    "fictional_name": "Adam Ali Maluenda",
+    "real_name": "Alieu Atlee Manneh",
+    "birth_date": "2006-08-20",
+    "source": "eafc26_dob"
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "id": "cambui-foz-ermo-stadium-ar",
+    "real_name": "Estádio Juan Alberto García",
+    "old_name": "Q5848038",
+    "nation_id": "ar",
+    "city": "Resistencia"
+  },
+  {
+    "id": "parque-del-parque-de-san-francisco-ar",
+    "real_name": "Estadio Juan Pablo Francia",
+    "old_name": "Q16564706",
+    "nation_id": "ar",
+    "city": "San Francisco"
+  },
+  {
+    "id": "estadio-popular-de-itajai-br",
+    "real_name": "Estádio Jorge Ferreira da Silva",
+    "old_name": "Q10277023",
+    "nation_id": "br",
+    "city": "Itajai"
+  },
+  {
+    "id": "parque-municipal-de-palmeira-dos-indios-br",
+    "real_name": "Estádio Erich George",
+    "old_name": "Q10276925",
+    "nation_id": "br",
+    "city": "Palmeira dos Índios"
+  },
+  {
+    "id": "arena-alvinegro-de-salvador-br",
+    "real_name": "Estádio Eliel Martins",
+    "old_name": "Q959705",
+    "nation_id": "br",
+    "city": "Riachao do Jacuipe"
+  },
+  {
+    "id": "arena-metropolitano-de-alagoinhas-br",
+    "real_name": "Estádio Municipal Antônio de Figueiredo Carneiro",
+    "old_name": "Q9255173",
+    "nation_id": "br",
+    "city": "Alagoinhas"
+  },
+  {
+    "id": "arena-municipal-de-juazeiro-br",
+    "real_name": "Estádio Adauto Moraes",
+    "old_name": "Q9255146",
+    "nation_id": "br",
+    "city": "Juazeiro"
+  },
+  {
+    "id": "caldeirao-alvinegro-de-aguia-branca-br",
+    "real_name": "Estádio José Olímpio da Rocha",
+    "old_name": "Q10277051",
+    "nation_id": "br",
+    "city": "Águia Branca"
+  },
+  {
+    "id": "estadio-popular-de-ceilandia-br",
+    "real_name": "Estádio Maria de Lourdes Abadia",
+    "old_name": "Q9255342",
+    "nation_id": "br",
+    "city": "Ceilândia"
+  },
+  {
+    "id": "estadio-municipal-de-inhumas-br",
+    "real_name": "Estádio Zico Brandão",
+    "old_name": "Q10277505",
+    "nation_id": "br",
+    "city": "Inhumas"
+  },
+  {
+    "id": "parque-municipal-de-imperatriz-br",
+    "real_name": "Estádio Frei Epifânio D'Abadia",
+    "old_name": "Q9255395",
+    "nation_id": "br",
+    "city": "Imperatriz"
+  },
+  {
+    "id": "caldeirao-nacional-de-rondonopolis-br",
+    "real_name": "Estádio Engenheiro Luthero Lopes",
+    "old_name": "Q9255385",
+    "nation_id": "br",
+    "city": "Rondonópolis"
+  },
+  {
+    "id": "caldeirao-tricolor-de-ivinhema-br",
+    "real_name": "Estádio Luiz Saraiva Vieira",
+    "old_name": "Q10277110",
+    "nation_id": "br",
+    "city": "Ivinhema"
+  },
+  {
+    "id": "arena-municipal-de-sousa-br",
+    "real_name": "Estádio Antônio Mariz",
+    "old_name": "Q10276778",
+    "nation_id": "br",
+    "city": "Sousa"
+  },
+  {
+    "id": "arena-tricolor-de-cianorte-br",
+    "real_name": "Estádio Municipal Olímpico Albino Turbay",
+    "old_name": "Q9255442",
+    "nation_id": "br",
+    "city": "Cianorte"
+  },
+  {
+    "id": "caldeirao-municipal-de-bonito-br",
+    "real_name": "Estádio Iliê Vidal",
+    "old_name": "Q10277001",
+    "nation_id": "br",
+    "city": "Bonito"
+  },
+  {
+    "id": "arena-municipal-de-rio-de-janeiro-br",
+    "real_name": "Estádio Professor Jodilton Souza",
+    "old_name": "Q56350603",
+    "nation_id": "br",
+    "city": "Rio de Janeiro"
+  },
+  {
+    "id": "estadio-municipal-de-nova-iguacu-br",
+    "real_name": "Estádio Jânio Moraes",
+    "old_name": "Q10277090",
+    "nation_id": "br",
+    "city": "Nova Iguaçu"
+  },
+  {
+    "id": "estadio-alvinegro-de-rio-de-janeiro-br",
+    "real_name": "Estádio Municipal Governador Virgílio Távora",
+    "old_name": "Q9255273",
+    "nation_id": "br",
+    "city": "Rio de Janeiro"
+  },
+  {
+    "id": "estadio-rubro-de-ijui-br",
+    "real_name": "Estádio 19 de Outubro",
+    "old_name": "Q9255144",
+    "nation_id": "br",
+    "city": "Ijuí"
+  },
+  {
+    "id": "parque-municipal-de-blumenau-br",
+    "real_name": "Estádio Monumental do Sesi",
+    "old_name": "Q10277149",
+    "nation_id": "br",
+    "city": "Blumenau"
+  },
+  {
+    "id": "parque-popular-de-lagarto-br",
+    "real_name": "Estádio Paulo Barreto de Menezes",
+    "old_name": "Q9255515",
+    "nation_id": "br",
+    "city": "Lagarto"
+  },
+  {
+    "id": "arena-municipal-de-araguaina-br",
+    "real_name": "Estádio Leôncio de Souza Miranda",
+    "old_name": "Q10277100",
+    "nation_id": "br",
+    "city": "Araguaína"
+  },
+  {
+    "id": "arena-municipal-de-tocantinopolis-br",
+    "real_name": "Estádio João Ribeiro",
+    "old_name": "Q9255315",
+    "nation_id": "br",
+    "city": "Tocantinópolis"
+  },
+  {
+    "id": "estadio-popular-de-macapa-br",
+    "real_name": "Estádio Municipal Glicério Marques",
+    "old_name": "Q9255264",
+    "nation_id": "br",
+    "city": "Macapá"
+  },
+  {
+    "id": "parque-tricolor-de-manacapuru-br",
+    "real_name": "Estádio Olímpico Municipal Gilberto Mestrinho",
+    "old_name": "Q9255398",
+    "nation_id": "br",
+    "city": "Manacapuru"
+  },
+  {
+    "id": "arena-nacional-de-ji-parana-br",
+    "real_name": "Estádio Municipal José de Abreu Bianco",
+    "old_name": "Q9255413",
+    "nation_id": "br",
+    "city": "Ji-Paraná"
+  },
+  {
+    "id": "arena-tricolor-de-cacoal-br",
+    "real_name": "Estádio Municipal Aglair Tonelli Nogueira",
+    "old_name": "Q9255353",
+    "nation_id": "br",
+    "city": "Cacoal"
+  },
+  {
+    "id": "caldeirao-alvinegro-de-guarai-br",
+    "real_name": "Estádio Delfino Pereira Lopes",
+    "old_name": "Q10276868",
+    "nation_id": "br",
+    "city": "Guaraí"
+  },
+  {
+    "id": "estadio-metropolitano-de-gurupi-br",
+    "real_name": "Estádio Gilberto Resende Rocha",
+    "old_name": "Q9255262",
+    "nation_id": "br",
+    "city": "Gurupi"
+  },
+  {
+    "id": "estadio-municipal-de-horizonte-br",
+    "real_name": "Estádio Durval Ferreira Franco",
+    "old_name": "Q9255216",
+    "nation_id": "br",
+    "city": "Horizonte"
+  },
+  {
+    "id": "parque-municipal-de-quixada-br",
+    "real_name": "Estádio José Antônio Abilio de Lima",
+    "old_name": "Q9255295",
+    "nation_id": "br",
+    "city": "Quixadá"
+  },
+  {
+    "id": "arena-alvinegro-de-maranguape-br",
+    "real_name": "Estádio Francisco Cardoso de Moraes",
+    "old_name": "Q10276954",
+    "nation_id": "br",
+    "city": "Maranguape"
+  },
+  {
+    "id": "arena-municipal-de-cajazeiras-br",
+    "real_name": "Estádio Perpétuo Corrêa Lima",
+    "old_name": "Q957258",
+    "nation_id": "br",
+    "city": "Cajazeiras"
+  },
+  {
+    "id": "estadio-rubro-de-patos-br",
+    "real_name": "Estádio José Cavalcanti",
+    "old_name": "Q9255298",
+    "nation_id": "br",
+    "city": "Patos"
+  },
+  {
+    "id": "estadio-municipal-de-propria-br",
+    "real_name": "Estádio Durval Feitosa",
+    "old_name": "Q9255306",
+    "nation_id": "br",
+    "city": "Propriá"
+  },
+  {
+    "id": "estadio-municipal-de-nossa-senhora-da-gloria-br",
+    "real_name": "Estádio Ribeirão",
+    "old_name": "Q10277427",
+    "nation_id": "br",
+    "city": "Nossa Senhora da Gloria"
+  },
+  {
+    "id": "caldeirao-municipal-de-nossa-senhora-das-dores-br",
+    "real_name": "Estádio Municipal Ariston Azevedo",
+    "old_name": "Q25437831",
+    "nation_id": "br",
+    "city": "Nossa Senhora das Dores"
+  },
+  {
+    "id": "parque-municipal-de-porto-da-folha-br",
+    "real_name": "Estádio Caio Feitosa",
+    "old_name": "Q9255186",
+    "nation_id": "br",
+    "city": "Porto da Folha"
+  },
+  {
+    "id": "caldeirao-rubro-de-feira-de-santana-br",
+    "real_name": "Estádio Professor Jodilton Souza",
+    "old_name": "Q56350603",
+    "nation_id": "br",
+    "city": "Feira de Santana"
+  },
+  {
+    "id": "arena-rubro-de-sobradinho-br",
+    "real_name": "Estádio Augustinho Lima",
+    "old_name": "Q10276812",
+    "nation_id": "br",
+    "city": "Sobradinho"
+  },
+  {
+    "id": "caldeirao-tricolor-de-costa-rica-br",
+    "real_name": "Estádio Municipal Laerte Paes Coelho",
+    "old_name": "Q10277247",
+    "nation_id": "br",
+    "city": "Costa Rica"
+  },
+  {
+    "id": "arena-municipal-de-navirai-br",
+    "real_name": "Estádio José Cândido dos Santos Virote",
+    "old_name": "Q10277034",
+    "nation_id": "br",
+    "city": "Naviraí"
+  },
+  {
+    "id": "estadio-municipal-de-serra-br",
+    "real_name": "Estádio Municipal Roberto Siqueira Costa",
+    "old_name": "Q9255534",
+    "nation_id": "br",
+    "city": "Serra"
+  },
+  {
+    "id": "parque-municipal-de-venda-nova-do-imigrante-br",
+    "real_name": "Estádio Olímpio Perim",
+    "old_name": "Q10277378",
+    "nation_id": "br",
+    "city": "Venda Nova do Imigrante"
+  },
+  {
+    "id": "estadio-rubro-de-saquarema-br",
+    "real_name": "Estádio Elcyr Resende de Mendonça",
+    "old_name": "Q18476094",
+    "nation_id": "br",
+    "city": "Saquarema"
+  },
+  {
+    "id": "estadio-municipal-de-macapa-br",
+    "real_name": "Estádio Milton de Souza Corrêa (Zerão)"
+  },
+  {
+    "id": "estadio-rubro-de-parintins-br",
+    "real_name": "Estádio Francisco Garcia"
+  },
+  {
+    "id": "estadio-municipal-de-paranoa-br",
+    "real_name": "Estádio JK"
+  },
+  {
+    "id": "caldeirao-municipal-de-salvador-br",
+    "real_name": "Estádio de Pituaçu"
+  },
+  {
+    "id": "parque-municipal-de-foz-do-iguacu-br",
+    "real_name": "Estádio do ABC",
+    "old_name": "Q10277534"
+  },
+  {
+    "id": "parque-municipal-de-concordia-br",
+    "real_name": "Estádio Domingos Machado de Lima",
+    "old_name": "Q10276877"
+  },
+  {
+    "id": "estadio-municipal-de-novo-hamburgo-br",
+    "real_name": "Estádio do Vale",
+    "old_name": "Q10277543"
+  },
+  {
+    "id": "cd-cambui-juniors-stadium-ec",
+    "real_name": "Estadio Carlos Falquez Batallas",
+    "old_name": "Q5847833"
+  },
+  {
+    "id": "senval-gufa-poissy-fr",
+    "real_name": "Stade Yves-Tual",
+    "old_name": "Q97162444"
+  },
+  {
+    "id": "kelvinside-bk-stadium-no",
+    "real_name": "Idrettsplassen",
+    "old_name": "Q11976878"
+  },
+  {
+    "id": "cielito-stadium-py",
+    "real_name": "Estadio Francisco Javier Bogarín",
+    "old_name": "Q5847952"
+  },
+  {
+    "id": "civic-ground-wigan-uk",
+    "real_name": "DW Stadium",
+    "old_name": "Q494388"
+  },
+  {
+    "id": "deportivo-ronda-zarco-stadium-ve",
+    "real_name": "Estadio Salvador de la Plaza",
+    "old_name": "Q5848377"
+  },
+  {
+    "id": "estadi-de-les-valls-ad",
+    "real_name": "Centre d'Entrenament de la FAF",
+    "old_name": "Q65165977"
+  }
+]
