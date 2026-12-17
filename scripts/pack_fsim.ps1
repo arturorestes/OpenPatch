@@ -39,7 +39,7 @@ $manifest = [ordered]@{
 }
 
 $manifestPath = "$root\out\manifest.json"
-$manifestJson = $manifest | ConvertTo-Json -Depth 5
+$manifestJson = $manifest | ConvertTo-Json -Depth 5 -Compress
 [System.IO.File]::WriteAllText($manifestPath, $manifestJson, (New-Object System.Text.UTF8Encoding $false))
 
 if (Test-Path $OutFsim) { Remove-Item $OutFsim -Force }
@@ -59,6 +59,7 @@ try {
     if (Test-Path $dir) {
       $files = Get-ChildItem -Path $dir -Filter "*.webp" -File
       foreach ($f in $files) {
+        if ($f.Name -match '[^a-zA-Z0-9_\-.]') { continue }
         $entryName = "assets/$cat/$($f.Name)"
         [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $f.FullName, $entryName, [System.IO.Compression.CompressionLevel]::NoCompression) | Out-Null
         $c++
