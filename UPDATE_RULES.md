@@ -82,7 +82,8 @@ Para garantir 100% de compatibilidade com o Editor do FootSim e com o validador 
   - **Canal alfa obrigatório** (mínimo 2% de pixels transparentes — zero caixas opacas ou fotos aleatórias).
   - `nations`: usar sempre **escudos de federações/seleções**, nunca bandeiras.
 - **Estádios (`stadiums`):**
-  - Largura máxima: **`360px`**, `cwebp -q 72 -m 6`, substituindo gradualmente fotos internas por **fachadas externas**.
+  - Padrão visual: **vista aérea ou fachada externa panorâmica** (estilo aéreo diurno mostrando cobertura e entorno do estádio — evitando fotos internas de gramado/arquibancada).
+  - Dimensão padronizada: **`360×240` (paisagem 3:2, crop centralizado sem distorção)**, tratamento de cor leve (`eq=contrast=1.04:saturation=1.08,unsharp=3:3:0.35:3:3:0.0`), `cwebp -q 74 -m 6` (~12–16 KB por estádio).
 
 ---
 
