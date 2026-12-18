@@ -1,0 +1,4834 @@
+[
+  {
+    "id": "claudio-br",
+    "display_name": "Claudinho",
+    "old_club_id": "belem-azul-clube-br",
+    "new_club_id": "atletico-curitibano-br",
+    "new_club_name": "Athletico Paranaense",
+    "league": "bra.1"
+  },
+  {
+    "id": "mila-cheron-br",
+    "display_name": "Murilo Camargo",
+    "old_club_id": null,
+    "new_club_id": "atletico-curitibano-br",
+    "new_club_name": "Athletico Paranaense",
+    "league": "bra.1"
+  },
+  {
+    "id": "joshuan-cano-pertuz-co",
+    "display_name": "Juan Portilla",
+    "old_club_id": null,
+    "new_club_id": "atletico-curitibano-br",
+    "new_club_name": "Athletico Paranaense",
+    "league": "bra.1"
+  },
+  {
+    "id": "giovani-balao-br",
+    "display_name": "Guilherme Back",
+    "old_club_id": null,
+    "new_club_id": "atletico-curitibano-br",
+    "new_club_name": "Athletico Paranaense",
+    "league": "bra.1"
+  },
+  {
+    "id": "joelson-sizenando-br",
+    "display_name": "Juliano Santini",
+    "old_club_id": null,
+    "new_club_id": "atletico-curitibano-br",
+    "new_club_name": "Athletico Paranaense",
+    "league": "bra.1"
+  },
+  {
+    "id": "venicius-novaes-br",
+    "display_name": "Victor",
+    "old_club_id": null,
+    "new_club_id": "salvador-bahia-clube-br",
+    "new_club_name": "Bahia",
+    "league": "bra.1"
+  },
+  {
+    "id": "railan-gonzales-br",
+    "display_name": "Roger Gabriel",
+    "old_club_id": null,
+    "new_club_id": "salvador-bahia-clube-br",
+    "new_club_name": "Bahia",
+    "league": "bra.1"
+  },
+  {
+    "id": "daitx-br",
+    "display_name": "Dell",
+    "old_club_id": null,
+    "new_club_id": "salvador-bahia-clube-br",
+    "new_club_name": "Bahia",
+    "league": "bra.1"
+  },
+  {
+    "id": "bibi-vellasque-br",
+    "display_name": "Bernardo Valim",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-botafogo-br",
+    "new_club_name": "Botafogo",
+    "league": "bra.1"
+  },
+  {
+    "id": "charlys-vilela-br",
+    "display_name": "Caio Valle",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-botafogo-br",
+    "new_club_name": "Botafogo",
+    "league": "bra.1"
+  },
+  {
+    "id": "kayke-toscano-br",
+    "display_name": "Kauan Toledo",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-botafogo-br",
+    "new_club_name": "Botafogo",
+    "league": "bra.1"
+  },
+  {
+    "id": "rapha-schwenck-br",
+    "display_name": "Rafael Santos",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "wall-br",
+    "display_name": "Wellington",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "gean-tiririca-br",
+    "display_name": "Gustavo Talles",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "mikael-kawa-br",
+    "display_name": "Márcio Kalebe",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "keyrrison-alecxander-br",
+    "display_name": "Kauê Arno",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "yusuf-berg-cd",
+    "display_name": "Yannick Bolasie",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "jean-palomeque-co",
+    "display_name": "Jonathan Palacios",
+    "old_club_id": "rubro-de-cascavel-br",
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "alex-br",
+    "display_name": "Alberto",
+    "old_club_id": null,
+    "new_club_id": "atletica-chapeco-br",
+    "new_club_name": "Chapecoense",
+    "league": "bra.1"
+  },
+  {
+    "id": "dijalma-br",
+    "display_name": "Dieguinho",
+    "old_club_id": null,
+    "new_club_id": "corinto-paulista-br",
+    "new_club_name": "Corinthians",
+    "league": "bra.1"
+  },
+  {
+    "id": "paiva-thiago-br",
+    "display_name": "Pedro Thomas",
+    "old_club_id": null,
+    "new_club_id": "corinto-paulista-br",
+    "new_club_name": "Corinthians",
+    "league": "bra.1"
+  },
+  {
+    "id": "levi-br",
+    "display_name": "Luiz Fernando",
+    "old_club_id": null,
+    "new_club_id": "corinto-paulista-br",
+    "new_club_name": "Corinthians",
+    "league": "bra.1"
+  },
+  {
+    "id": "nickollas-alexsander-br",
+    "display_name": "Nicolas Araujo",
+    "old_club_id": null,
+    "new_club_id": "corinto-paulista-br",
+    "new_club_name": "Corinthians",
+    "league": "bra.1"
+  },
+  {
+    "id": "giorgio-lorran-br",
+    "display_name": "Gabriel Leite",
+    "old_club_id": null,
+    "new_club_id": "curitiba-verde-clube-br",
+    "new_club_name": "Coritiba",
+    "league": "bra.1"
+  },
+  {
+    "id": "bebe-br",
+    "display_name": "Benassi",
+    "old_club_id": null,
+    "new_club_id": "curitiba-verde-clube-br",
+    "new_club_name": "Coritiba",
+    "league": "bra.1"
+  },
+  {
+    "id": "giovani-aurelio-br",
+    "display_name": "Guilherme Aquino",
+    "old_club_id": null,
+    "new_club_id": "curitiba-verde-clube-br",
+    "new_club_name": "Coritiba",
+    "league": "bra.1"
+  },
+  {
+    "id": "leonai-aguiar-br",
+    "display_name": "Thiago Azaf",
+    "old_club_id": "ferroviario-primavera-do-leste-br",
+    "new_club_id": "curitiba-verde-clube-br",
+    "new_club_name": "Coritiba",
+    "league": "bra.1"
+  },
+  {
+    "id": "osman-cryzan-br",
+    "display_name": "Otávio Costa",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-minas-br",
+    "new_club_name": "Cruzeiro",
+    "league": "bra.1"
+  },
+  {
+    "id": "lucero-viega-uy",
+    "display_name": "Lucas Villalba",
+    "old_club_id": "estrela-de-botafogo-br",
+    "new_club_id": "estrela-de-minas-br",
+    "new_club_name": "Cruzeiro",
+    "league": "bra.1"
+  },
+  {
+    "id": "gianfranco-romeo-ar",
+    "display_name": "Gabriel Rojas",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-minas-br",
+    "new_club_name": "Cruzeiro",
+    "league": "bra.1"
+  },
+  {
+    "id": "ricardinho-gonzales-br",
+    "display_name": "Rhuan Gabriel",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-minas-br",
+    "new_club_name": "Cruzeiro",
+    "league": "bra.1"
+  },
+  {
+    "id": "rubens-lisca-br",
+    "display_name": "Rayan Lelis",
+    "old_club_id": null,
+    "new_club_id": "estrela-de-minas-br",
+    "new_club_name": "Cruzeiro",
+    "league": "bra.1"
+  },
+  {
+    "id": "amancio-br",
+    "display_name": "Andrew",
+    "old_club_id": null,
+    "new_club_id": "gavea-rubro-negro-br",
+    "new_club_name": "Flamengo",
+    "league": "bra.1"
+  },
+  {
+    "id": "jojo-graca-br",
+    "display_name": "Johnny Góes",
+    "old_club_id": null,
+    "new_club_id": "gavea-rubro-negro-br",
+    "new_club_name": "Flamengo",
+    "league": "bra.1"
+  },
+  {
+    "id": "leonai-foguinho-br",
+    "display_name": "Luiz Felipe",
+    "old_club_id": "preston-city-uk",
+    "new_club_id": "gavea-rubro-negro-br",
+    "new_club_name": "Flamengo",
+    "league": "bra.1"
+  },
+  {
+    "id": "dino-cryzan-tobinha-br",
+    "display_name": "Douglas Telles",
+    "old_club_id": null,
+    "new_club_id": "gavea-rubro-negro-br",
+    "new_club_name": "Flamengo",
+    "league": "bra.1"
+  },
+  {
+    "id": "gilberto-fernandez-co",
+    "display_name": "Gabriel Fuentes",
+    "old_club_id": "ferroviario-fortaleza-br",
+    "new_club_id": "laranjeiras-tricolor-br",
+    "new_club_name": "Fluminense",
+    "league": "bra.1"
+  },
+  {
+    "id": "lipe-jhemerson-br",
+    "display_name": "Léo Jance",
+    "old_club_id": null,
+    "new_club_id": "laranjeiras-tricolor-br",
+    "new_club_name": "Fluminense",
+    "league": "bra.1"
+  },
+  {
+    "id": "sebastian-johnson-us",
+    "display_name": "Stiven Jimenez",
+    "old_club_id": "fc-catokato-us",
+    "new_club_id": "laranjeiras-tricolor-br",
+    "new_club_name": "Fluminense",
+    "league": "bra.1"
+  },
+  {
+    "id": "quality-player-0aea5984f00bfeaa-co",
+    "display_name": "Kevin Serna",
+    "old_club_id": "deportivo-la-encanto-co",
+    "new_club_id": "laranjeiras-tricolor-br",
+    "new_club_name": "Fluminense",
+    "league": "bra.1"
+  },
+  {
+    "id": "charlys-pira-br",
+    "display_name": "Caio Paulista",
+    "old_club_id": null,
+    "new_club_id": "porto-alegre-tricolor-br",
+    "new_club_name": "Grêmio",
+    "league": "bra.1"
+  },
+  {
+    "id": "deyvson-eguinaldo-br",
+    "display_name": "Diego Esser",
+    "old_club_id": null,
+    "new_club_id": "porto-alegre-colorado-br",
+    "new_club_name": "Internacional",
+    "league": "bra.1"
+  },
+  {
+    "id": "hayner-morsch-br",
+    "display_name": "Henrique Menke",
+    "old_club_id": null,
+    "new_club_id": "porto-alegre-colorado-br",
+    "new_club_name": "Internacional",
+    "league": "bra.1"
+  },
+  {
+    "id": "renanzinho-pepe-souza-br",
+    "display_name": "Raykkonen",
+    "old_club_id": null,
+    "new_club_id": "porto-alegre-colorado-br",
+    "new_club_name": "Internacional",
+    "league": "bra.1"
+  },
+  {
+    "id": "tche-br",
+    "display_name": "Thomazella",
+    "old_club_id": null,
+    "new_club_id": "atletico-mirassol-br",
+    "new_club_name": "Mirassol",
+    "league": "bra.1"
+  },
+  {
+    "id": "ramos-fornari-dos-sara-br",
+    "display_name": "Robson",
+    "old_club_id": null,
+    "new_club_id": "palestra-de-perdizes-br",
+    "new_club_name": "Palmeiras",
+    "league": "bra.1"
+  },
+  {
+    "id": "gean-rissi-br",
+    "display_name": "Gustavo Reis",
+    "old_club_id": null,
+    "new_club_id": "braganca-paulista-energia-br",
+    "new_club_name": "Red Bull Bragantino",
+    "league": "bra.1"
+  },
+  {
+    "id": "gean-marcellus-br",
+    "display_name": "Gustavo Marques",
+    "old_club_id": null,
+    "new_club_id": "braganca-paulista-energia-br",
+    "new_club_name": "Red Bull Bragantino",
+    "league": "bra.1"
+  },
+  {
+    "id": "chiqueti-novaes-schwenck-br",
+    "display_name": "Cauê Nascimento Santos",
+    "old_club_id": null,
+    "new_club_id": "braganca-paulista-energia-br",
+    "new_club_name": "Red Bull Bragantino",
+    "league": "bra.1"
+  },
+  {
+    "id": "renan-adriano-br",
+    "display_name": "Ryan Augusto",
+    "old_club_id": null,
+    "new_club_id": "braganca-paulista-energia-br",
+    "new_club_name": "Red Bull Bragantino",
+    "league": "bra.1"
+  },
+  {
+    "id": "daviro-gadenio-br",
+    "display_name": "Davi Gomes",
+    "old_club_id": null,
+    "new_club_id": "braganca-paulista-energia-br",
+    "new_club_name": "Red Bull Bragantino",
+    "league": "bra.1"
+  },
+  {
+    "id": "iago-br",
+    "display_name": "Ivan",
+    "old_club_id": null,
+    "new_club_id": "belem-azul-clube-br",
+    "new_club_name": "Remo",
+    "league": "bra.1"
+  },
+  {
+    "id": "juliano-vanderson-br",
+    "display_name": "Joao Victor",
+    "old_club_id": "operario-ouvidor-br",
+    "new_club_id": "belem-azul-clube-br",
+    "new_club_name": "Remo",
+    "league": "bra.1"
+  },
+  {
+    "id": "jefferson-br",
+    "display_name": "Jajá",
+    "old_club_id": null,
+    "new_club_id": "belem-azul-clube-br",
+    "new_club_name": "Remo",
+    "league": "bra.1"
+  },
+  {
+    "id": "giorgio-pinto-br",
+    "display_name": "Gabriel Poveda",
+    "old_club_id": null,
+    "new_club_id": "belem-azul-clube-br",
+    "new_club_name": "Remo",
+    "league": "bra.1"
+  },
+  {
+    "id": "julio-pira-br",
+    "display_name": "João Pedro",
+    "old_club_id": null,
+    "new_club_id": "santos-alvinegro-br",
+    "new_club_name": "Santos",
+    "league": "bra.1"
+  },
+  {
+    "id": "rapha-guigui-br",
+    "display_name": "Rafael Gonzaga",
+    "old_club_id": null,
+    "new_club_id": "santos-alvinegro-br",
+    "new_club_name": "Santos",
+    "league": "bra.1"
+  },
+  {
+    "id": "jaja-paris-anthony-br",
+    "display_name": "João Ananias",
+    "old_club_id": null,
+    "new_club_id": "santos-alvinegro-br",
+    "new_club_name": "Santos",
+    "league": "bra.1"
+  },
+  {
+    "id": "nicolas-br",
+    "display_name": "Nadson",
+    "old_club_id": null,
+    "new_club_id": "santos-alvinegro-br",
+    "new_club_name": "Santos",
+    "league": "bra.1"
+  },
+  {
+    "id": "ygor-br",
+    "display_name": "Young",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "feravio-gisaldo-pelm-br",
+    "display_name": "Felipe Preis",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "luan-resende-br",
+    "display_name": "Lucas Ramon",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "ivo-fenga-br",
+    "display_name": "Igor Felisberto",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "lipao-octavio-br",
+    "display_name": "Luis Osorio",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "dioran-felype-br",
+    "display_name": "Djhordney Ferreira",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "tulio-br",
+    "display_name": "Tetê",
+    "old_club_id": null,
+    "new_club_id": "sao-paulo-tricolor-br",
+    "new_club_name": "São Paulo",
+    "league": "bra.1"
+  },
+  {
+    "id": "pulga-br",
+    "display_name": "Pablo",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "paqueta-br",
+    "display_name": "Paulinho",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "arthurzinho-br",
+    "display_name": "Alison",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "wadenio-br",
+    "display_name": "Walace",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "roni-aruba-br",
+    "display_name": "Riquelme Avellar",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "leonardo-ziegler-br",
+    "display_name": "Lukas Zuccarello",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "roberto-roque-br",
+    "display_name": "Ramon Rique",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "gean-gilberto-br",
+    "display_name": "Gustavo Guimaraes",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "ailton-fogliato-br",
+    "display_name": "Andrey Fernandes",
+    "old_club_id": null,
+    "new_club_id": "cruz-de-malta-carioca-br",
+    "new_club_name": "Vasco da Gama",
+    "league": "bra.1"
+  },
+  {
+    "id": "yan-sassa-br",
+    "display_name": "Yuri Sena",
+    "old_club_id": null,
+    "new_club_id": "salvador-leao-clube-br",
+    "new_club_name": "Vitória",
+    "league": "bra.1"
+  },
+  {
+    "id": "ruschel-br",
+    "display_name": "Ramon",
+    "old_club_id": "alvinegro-de-governador-valadares-br",
+    "new_club_id": "salvador-leao-clube-br",
+    "new_club_name": "Vitória",
+    "league": "bra.1"
+  },
+  {
+    "id": "calyson-br",
+    "display_name": "Cacá",
+    "old_club_id": "associacao-brasilia-br",
+    "new_club_id": "salvador-leao-clube-br",
+    "new_club_name": "Vitória",
+    "league": "bra.1"
+  },
+  {
+    "id": "diogenes-mina-br",
+    "display_name": "Eduardo",
+    "old_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_id": "salvador-leao-clube-br",
+    "new_club_name": "Vitória",
+    "league": "bra.1"
+  },
+  {
+    "id": "zeca-vital-br",
+    "display_name": "Zé Vitor",
+    "old_club_id": null,
+    "new_club_id": "salvador-leao-clube-br",
+    "new_club_name": "Vitória",
+    "league": "bra.1"
+  },
+  {
+    "id": "andrey-brumado-dos-schwenck-br",
+    "display_name": "Anderson Bispo dos Santos",
+    "old_club_id": null,
+    "new_club_id": "salvador-leao-clube-br",
+    "new_club_name": "Vitória",
+    "league": "bra.1"
+  },
+  {
+    "id": "warian-br",
+    "display_name": "William",
+    "old_club_id": null,
+    "new_club_id": "belo-horizonte-rubro-br",
+    "new_club_name": "América-MG",
+    "league": "bra.2"
+  },
+  {
+    "id": "ivanildo-barreta-br",
+    "display_name": "Italo Brito",
+    "old_club_id": null,
+    "new_club_id": "belo-horizonte-rubro-br",
+    "new_club_name": "América-MG",
+    "league": "bra.2"
+  },
+  {
+    "id": "agostino-cuesta-ar",
+    "display_name": "Tobias Ostchega",
+    "old_club_id": "buenos-aires-club-social-ar",
+    "new_club_id": "belo-horizonte-rubro-br",
+    "new_club_name": "América-MG",
+    "league": "bra.2"
+  },
+  {
+    "id": "flavinho-br",
+    "display_name": "Fábio",
+    "old_club_id": "itajai-alvinegro-br",
+    "new_club_id": "belo-horizonte-rubro-br",
+    "new_club_name": "América-MG",
+    "league": "bra.2"
+  },
+  {
+    "id": "lourenco-br",
+    "display_name": "Luidy",
+    "old_club_id": null,
+    "new_club_id": "belo-horizonte-rubro-br",
+    "new_club_name": "América-MG",
+    "league": "bra.2"
+  },
+  {
+    "id": "giovani-pedra-br",
+    "display_name": "Guilherme Parede",
+    "old_club_id": "nacional-de-campinas-br",
+    "new_club_id": "belo-horizonte-rubro-br",
+    "new_club_name": "América-MG",
+    "league": "bra.2"
+  },
+  {
+    "id": "didi-bruma-pt",
+    "display_name": "Diogo Batista",
+    "old_club_id": "fc-horizonte-ro",
+    "new_club_id": "tricolor-de-sao-joao-del-rei-br",
+    "new_club_name": "Athletic Club",
+    "league": "bra.2"
+  },
+  {
+    "id": "edivandro-br",
+    "display_name": "Enzo",
+    "old_club_id": null,
+    "new_club_id": "tricolor-de-sao-joao-del-rei-br",
+    "new_club_name": "Athletic Club",
+    "league": "bra.2"
+  },
+  {
+    "id": "frazan-vagner-br",
+    "display_name": "Felipe Vieira",
+    "old_club_id": null,
+    "new_club_id": "tricolor-de-sao-joao-del-rei-br",
+    "new_club_name": "Athletic Club",
+    "league": "bra.2"
+  },
+  {
+    "id": "jandrei-br",
+    "display_name": "Jota",
+    "old_club_id": null,
+    "new_club_id": "tricolor-de-sao-joao-del-rei-br",
+    "new_club_name": "Athletic Club",
+    "league": "bra.2"
+  },
+  {
+    "id": "yamilo-br",
+    "display_name": "Yarlen",
+    "old_club_id": "belo-horizonte-rubro-br",
+    "new_club_id": "tricolor-de-sao-joao-del-rei-br",
+    "new_club_name": "Athletic Club",
+    "league": "bra.2"
+  },
+  {
+    "id": "young-br",
+    "display_name": "Yuri",
+    "old_club_id": null,
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "nelson-br",
+    "display_name": "Natã",
+    "old_club_id": null,
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "gean-doka-br",
+    "display_name": "Gustavo Daniel",
+    "old_club_id": null,
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "cleo-br",
+    "display_name": "Cristiano",
+    "old_club_id": null,
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "kaik-de-oya-pepe-br",
+    "display_name": "Klebert de Oliveira Pereira",
+    "old_club_id": null,
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "juca-br",
+    "display_name": "Jampierre",
+    "old_club_id": null,
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "guimaraes-salatiel-br",
+    "display_name": "Geovany Soares",
+    "old_club_id": "itajai-alvinegro-br",
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "gean-mangabeira-br",
+    "display_name": "Gustavo Maia",
+    "old_club_id": "tricolor-de-recife-br",
+    "new_club_id": "operario-goiania-br",
+    "new_club_name": "Atlético Goianiense",
+    "league": "bra.2"
+  },
+  {
+    "id": "bala-freitas-br",
+    "display_name": "Bruno",
+    "old_club_id": "operario-fortaleza-br",
+    "new_club_id": "atletico-florianopolis-br",
+    "new_club_name": "Avaí",
+    "league": "bra.2"
+  },
+  {
+    "id": "giorgio-stoco-br",
+    "display_name": "Gabriel Simples",
+    "old_club_id": null,
+    "new_club_id": "atletico-florianopolis-br",
+    "new_club_name": "Avaí",
+    "league": "bra.2"
+  },
+  {
+    "id": "paiva-charopem-br",
+    "display_name": "Pedro Cuiabá",
+    "old_club_id": null,
+    "new_club_id": "atletico-florianopolis-br",
+    "new_club_name": "Avaí",
+    "league": "bra.2"
+  },
+  {
+    "id": "klauss-br",
+    "display_name": "Kevin",
+    "old_club_id": null,
+    "new_club_id": "atletico-florianopolis-br",
+    "new_club_name": "Avaí",
+    "league": "bra.2"
+  },
+  {
+    "id": "rubens-g-de-alesson-filho-br",
+    "display_name": "Rildo",
+    "old_club_id": "acores-vermelhos-pt",
+    "new_club_id": "atletico-florianopolis-br",
+    "new_club_name": "Avaí",
+    "league": "bra.2"
+  },
+  {
+    "id": "perema-biasi-br",
+    "display_name": "Patrick Brey",
+    "old_club_id": null,
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "robertinho-br",
+    "display_name": "Reverson",
+    "old_club_id": "esporte-clube-maceio-br",
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "fernando-viriato-br",
+    "display_name": "Felipe Vieira",
+    "old_club_id": null,
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "hitalo-br",
+    "display_name": "Heron",
+    "old_club_id": "londrina-metropolitano-br",
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "giorgio-ingro-br",
+    "display_name": "Gabriel Inocêncio",
+    "old_club_id": null,
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "dieguinho-br",
+    "display_name": "Darlan",
+    "old_club_id": "popular-de-aparecida-de-goiania-br",
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "giovani-maldini-br",
+    "display_name": "Guilherme Mariano",
+    "old_club_id": null,
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "brayann-jackson-br",
+    "display_name": "Bruno José",
+    "old_club_id": "operario-goiania-br",
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "jojo-ajul-br",
+    "display_name": "Jadson",
+    "old_club_id": "popular-de-cuiaba-br",
+    "new_club_id": "esporte-clube-ribeirao-preto-br",
+    "new_club_name": "Botafogo-SP",
+    "league": "bra.2"
+  },
+  {
+    "id": "douglas-pepe-br",
+    "display_name": "Darlisson",
+    "old_club_id": "popular-de-anapolis-br",
+    "new_club_id": "esporte-clube-maceio-br",
+    "new_club_name": "CRB",
+    "league": "bra.2"
+  },
+  {
+    "id": "meritao-br",
+    "display_name": "Maycon",
+    "old_club_id": null,
+    "new_club_id": "esporte-clube-maceio-br",
+    "new_club_name": "CRB",
+    "league": "bra.2"
+  },
+  {
+    "id": "amyn-br",
+    "display_name": "Anderson",
+    "old_club_id": "metropolitano-de-porto-alegre-br",
+    "new_club_id": "esporte-clube-maceio-br",
+    "new_club_name": "CRB",
+    "league": "bra.2"
+  },
+  {
+    "id": "larson-klayver-br",
+    "display_name": "Lucas Kallyel",
+    "old_club_id": "popular-de-anapolis-br",
+    "new_club_id": "esporte-clube-maceio-br",
+    "new_club_name": "CRB",
+    "league": "bra.2"
+  },
+  {
+    "id": "mayke-neri-br",
+    "display_name": "Matheus Nogueira",
+    "old_club_id": null,
+    "new_club_id": "operario-fortaleza-br",
+    "new_club_name": "Ceará",
+    "league": "bra.2"
+  },
+  {
+    "id": "paiva-garre-br",
+    "display_name": "Pedro Gilmar",
+    "old_club_id": null,
+    "new_club_id": "operario-fortaleza-br",
+    "new_club_name": "Ceará",
+    "league": "bra.2"
+  },
+  {
+    "id": "juninho-br",
+    "display_name": "Janderson",
+    "old_club_id": null,
+    "new_club_id": "operario-fortaleza-br",
+    "new_club_name": "Ceará",
+    "league": "bra.2"
+  },
+  {
+    "id": "jhonkaermeson-gutieri-br",
+    "display_name": "João Gabriel",
+    "old_club_id": null,
+    "new_club_id": "operario-fortaleza-br",
+    "new_club_name": "Ceará",
+    "league": "bra.2"
+  },
+  {
+    "id": "nestor-fernandez-uy",
+    "display_name": "Nicolás Ferreira",
+    "old_club_id": "miramar-wanderers-uy",
+    "new_club_id": "operario-fortaleza-br",
+    "new_club_name": "Ceará",
+    "league": "bra.2"
+  },
+  {
+    "id": "kayllan-muralha-br",
+    "display_name": "Kauã Moroso",
+    "old_club_id": null,
+    "new_club_id": "criciuma-rubro-br",
+    "new_club_name": "Criciúma",
+    "league": "bra.2"
+  },
+  {
+    "id": "lipe-mancha-br",
+    "display_name": "Léo Mana",
+    "old_club_id": null,
+    "new_club_id": "criciuma-rubro-br",
+    "new_club_name": "Criciúma",
+    "league": "bra.2"
+  },
+  {
+    "id": "otavio-hayner-br",
+    "display_name": "Octavio Henrique",
+    "old_club_id": null,
+    "new_club_id": "criciuma-rubro-br",
+    "new_club_name": "Criciúma",
+    "league": "bra.2"
+  },
+  {
+    "id": "richarles-barroca-br",
+    "display_name": "Ronald",
+    "old_club_id": "nacional-de-vila-velha-br",
+    "new_club_id": "criciuma-rubro-br",
+    "new_club_name": "Criciúma",
+    "league": "bra.2"
+  },
+  {
+    "id": "thaua-br",
+    "display_name": "Thiaguinho",
+    "old_club_id": null,
+    "new_club_id": "criciuma-rubro-br",
+    "new_club_name": "Criciúma",
+    "league": "bra.2"
+  },
+  {
+    "id": "maycon-celeri-br",
+    "display_name": "Marcelo Carné",
+    "old_club_id": null,
+    "new_club_id": "popular-de-cuiaba-br",
+    "new_club_name": "Cuiabá",
+    "league": "bra.2"
+  },
+  {
+    "id": "maycon-hayner-br",
+    "display_name": "Marcelo Henrique",
+    "old_club_id": null,
+    "new_club_id": "popular-de-cuiaba-br",
+    "new_club_name": "Cuiabá",
+    "league": "bra.2"
+  },
+  {
+    "id": "wandratsch-br",
+    "display_name": "Weverson",
+    "old_club_id": null,
+    "new_club_id": "popular-de-cuiaba-br",
+    "new_club_name": "Cuiabá",
+    "league": "bra.2"
+  },
+  {
+    "id": "jane-disa-br",
+    "display_name": "Jean Dias",
+    "old_club_id": "operario-goiania-br",
+    "new_club_id": "popular-de-cuiaba-br",
+    "new_club_name": "Cuiabá",
+    "league": "bra.2"
+  },
+  {
+    "id": "maycon-pierre-br",
+    "display_name": "Mateus Patolino",
+    "old_club_id": null,
+    "new_club_id": "popular-de-cuiaba-br",
+    "new_club_name": "Cuiabá",
+    "league": "bra.2"
+  },
+  {
+    "id": "nogueira-crispim-br",
+    "display_name": "Nathan Cruz",
+    "old_club_id": null,
+    "new_club_id": "popular-de-cuiaba-br",
+    "new_club_name": "Cuiabá",
+    "league": "bra.2"
+  },
+  {
+    "id": "meer-br",
+    "display_name": "Magrão",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-fortaleza-br",
+    "new_club_name": "Fortaleza",
+    "league": "bra.2"
+  },
+  {
+    "id": "castan-br",
+    "display_name": "Cristovam",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-fortaleza-br",
+    "new_club_name": "Fortaleza",
+    "league": "bra.2"
+  },
+  {
+    "id": "barbieri-br",
+    "display_name": "Bruninho",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-fortaleza-br",
+    "new_club_name": "Fortaleza",
+    "league": "bra.2"
+  },
+  {
+    "id": "venilson-br",
+    "display_name": "Vitinho",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-fortaleza-br",
+    "new_club_name": "Fortaleza",
+    "league": "bra.2"
+  },
+  {
+    "id": "airton-br",
+    "display_name": "Assis",
+    "old_club_id": null,
+    "new_club_id": "popular-de-goiania-br",
+    "new_club_name": "Goiás",
+    "league": "bra.2"
+  },
+  {
+    "id": "fernando-calegari-br",
+    "display_name": "Felipe Clemente",
+    "old_club_id": "gama-tricolor-br",
+    "new_club_id": "popular-de-goiania-br",
+    "new_club_name": "Goiás",
+    "league": "bra.2"
+  },
+  {
+    "id": "zizinho-hayner-br",
+    "display_name": "Zé Henrique",
+    "old_club_id": null,
+    "new_club_id": "caxias-do-sul-popular-br",
+    "new_club_name": "Juventude",
+    "league": "bra.2"
+  },
+  {
+    "id": "arlen-br",
+    "display_name": "Aderlan Silva",
+    "old_club_id": null,
+    "new_club_id": "caxias-do-sul-popular-br",
+    "new_club_name": "Juventude",
+    "league": "bra.2"
+  },
+  {
+    "id": "pablo-br",
+    "display_name": "Patryck",
+    "old_club_id": null,
+    "new_club_id": "caxias-do-sul-popular-br",
+    "new_club_name": "Juventude",
+    "league": "bra.2"
+  },
+  {
+    "id": "welton-vasconcelos-nepomuceno-doma-br",
+    "display_name": "Wadson",
+    "old_club_id": null,
+    "new_club_id": "caxias-do-sul-popular-br",
+    "new_club_name": "Juventude",
+    "league": "bra.2"
+  },
+  {
+    "id": "araujo-br",
+    "display_name": "Artur",
+    "old_club_id": "belo-horizonte-rubro-br",
+    "new_club_id": "londrina-metropolitano-br",
+    "new_club_name": "Londrina",
+    "league": "bra.2"
+  },
+  {
+    "id": "adson-dayvisson-br",
+    "display_name": "André Dhominique",
+    "old_club_id": null,
+    "new_club_id": "londrina-metropolitano-br",
+    "new_club_name": "Londrina",
+    "league": "bra.2"
+  },
+  {
+    "id": "rapha-mena-br",
+    "display_name": "Rafael Monteiro",
+    "old_club_id": null,
+    "new_club_id": "londrina-metropolitano-br",
+    "new_club_name": "Londrina",
+    "league": "bra.2"
+  },
+  {
+    "id": "paulinho-dawhan-br",
+    "display_name": "Pablo Dyego",
+    "old_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_id": "londrina-metropolitano-br",
+    "new_club_name": "Londrina",
+    "league": "bra.2"
+  },
+  {
+    "id": "arilson-br",
+    "display_name": "Athyrson",
+    "old_club_id": null,
+    "new_club_id": "londrina-metropolitano-br",
+    "new_club_name": "Londrina",
+    "league": "bra.2"
+  },
+  {
+    "id": "fuchs-br",
+    "display_name": "Fabrício",
+    "old_club_id": null,
+    "new_club_id": "londrina-metropolitano-br",
+    "new_club_name": "Londrina",
+    "league": "bra.2"
+  },
+  {
+    "id": "caetano-adriano-br",
+    "display_name": "César",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-novo-horizonte-br",
+    "new_club_name": "Novorizontino",
+    "league": "bra.2"
+  },
+  {
+    "id": "melo-br",
+    "display_name": "Mádson",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-novo-horizonte-br",
+    "new_club_name": "Novorizontino",
+    "league": "bra.2"
+  },
+  {
+    "id": "souza-br",
+    "display_name": "Sander",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-novo-horizonte-br",
+    "new_club_name": "Novorizontino",
+    "league": "bra.2"
+  },
+  {
+    "id": "lipe-neymar-br",
+    "display_name": "Léo Naldi",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-novo-horizonte-br",
+    "new_club_name": "Novorizontino",
+    "league": "bra.2"
+  },
+  {
+    "id": "davyson-gutierrez-br",
+    "display_name": "Diego Galo",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-novo-horizonte-br",
+    "new_club_name": "Novorizontino",
+    "league": "bra.2"
+  },
+  {
+    "id": "renanzinho-bianconi-br",
+    "display_name": "Ronald Barcellos",
+    "old_club_id": null,
+    "new_club_id": "ferroviario-novo-horizonte-br",
+    "new_club_name": "Novorizontino",
+    "league": "bra.2"
+  },
+  {
+    "id": "reinier-dongo-br",
+    "display_name": "Reginaldo",
+    "old_club_id": "boa-vista-rubro-br",
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "leonai-paris-br",
+    "display_name": "Luiz Paulo",
+    "old_club_id": null,
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "roger-br",
+    "display_name": "Ryan",
+    "old_club_id": "ferroviario-florianopolis-br",
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "geovane-icaro-br",
+    "display_name": "Gabriel Índio",
+    "old_club_id": null,
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "piero-nawrocki-pe",
+    "display_name": "Patricio Núñez",
+    "old_club_id": null,
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "sanderson-faustino-ramirez-br",
+    "display_name": "Samuel",
+    "old_club_id": null,
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "fernando-ramon-br",
+    "display_name": "Felipe Redaelli",
+    "old_club_id": null,
+    "new_club_id": "alvinegro-de-recife-br",
+    "new_club_name": "Náutico",
+    "league": "bra.2"
+  },
+  {
+    "id": "kaique-junior-br",
+    "display_name": "Karl",
+    "old_club_id": "operario-itabaiana-br",
+    "new_club_id": "popular-de-campinas-br",
+    "new_club_name": "Ponte Preta",
+    "league": "bra.2"
+  },
+  {
+    "id": "dyogo-razera-br",
+    "display_name": "Diogo Ribeiro",
+    "old_club_id": null,
+    "new_club_id": "popular-de-campinas-br",
+    "new_club_name": "Ponte Preta",
+    "league": "bra.2"
+  },
+  {
+    "id": "deyverson-br",
+    "display_name": "Denis",
+    "old_club_id": "atletico-sao-paulo-br",
+    "new_club_id": "popular-de-campinas-br",
+    "new_club_name": "Ponte Preta",
+    "league": "bra.2"
+  },
+  {
+    "id": "giovani-massaia-br",
+    "display_name": "Guilherme Martins",
+    "old_club_id": null,
+    "new_club_id": "popular-de-campinas-br",
+    "new_club_name": "Ponte Preta",
+    "league": "bra.2"
+  },
+  {
+    "id": "lipe-landini-br",
+    "display_name": "Léo Lang",
+    "old_club_id": null,
+    "new_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_name": "São Bernardo",
+    "league": "bra.2"
+  },
+  {
+    "id": "prates-br",
+    "display_name": "Pará",
+    "old_club_id": null,
+    "new_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_name": "São Bernardo",
+    "league": "bra.2"
+  },
+  {
+    "id": "hayner-br",
+    "display_name": "Hugo",
+    "old_club_id": null,
+    "new_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_name": "São Bernardo",
+    "league": "bra.2"
+  },
+  {
+    "id": "levy-lepo-br",
+    "display_name": "Lucas Lima",
+    "old_club_id": "operario-fortaleza-br",
+    "new_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_name": "São Bernardo",
+    "league": "bra.2"
+  },
+  {
+    "id": "gileard-br",
+    "display_name": "Galdino",
+    "old_club_id": null,
+    "new_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_name": "São Bernardo",
+    "league": "bra.2"
+  },
+  {
+    "id": "fernando-galvan-br",
+    "display_name": "Felipe Garcia",
+    "old_club_id": null,
+    "new_club_id": "popular-de-sao-bernardo-do-campo-br",
+    "new_club_name": "São Bernardo",
+    "league": "bra.2"
+  },
+  {
+    "id": "bartholdy-br",
+    "display_name": "Breno",
+    "old_club_id": null,
+    "new_club_id": "goiania-popular-br",
+    "new_club_name": "Vila Nova",
+    "league": "bra.2"
+  },
+  {
+    "id": "dorival-br",
+    "display_name": "Dudu",
+    "old_club_id": null,
+    "new_club_id": "goiania-popular-br",
+    "new_club_name": "Vila Nova",
+    "league": "bra.2"
+  },
+  {
+    "id": "renan-leilson-br",
+    "display_name": "Ryan Lima",
+    "old_club_id": "belem-azul-clube-br",
+    "new_club_id": "goiania-popular-br",
+    "new_club_name": "Vila Nova",
+    "league": "bra.2"
+  },
+  {
+    "id": "jonatan-br",
+    "display_name": "Jackson",
+    "old_club_id": null,
+    "new_club_id": "goiania-popular-br",
+    "new_club_name": "Vila Nova",
+    "league": "bra.2"
+  },
+  {
+    "id": "iago-cazula-ar",
+    "display_name": "Ignacio Chicco",
+    "old_club_id": null,
+    "new_club_id": "tiburones-de-mar-del-plata-ar",
+    "new_club_name": "CA Aldosivi",
+    "league": "arg.1"
+  },
+  {
+    "id": "khalil-barral-ar",
+    "display_name": "Kevin Báez",
+    "old_club_id": null,
+    "new_club_id": "tiburones-de-mar-del-plata-ar",
+    "new_club_name": "CA Aldosivi",
+    "league": "arg.1"
+  },
+  {
+    "id": "giovani-encina-ar",
+    "display_name": "Guillermo Enrique",
+    "old_club_id": null,
+    "new_club_id": "tiburones-de-mar-del-plata-ar",
+    "new_club_name": "CA Aldosivi",
+    "league": "arg.1"
+  },
+  {
+    "id": "anibal-facello-ar",
+    "display_name": "Augusto Fernández",
+    "old_club_id": null,
+    "new_club_id": "tiburones-de-mar-del-plata-ar",
+    "new_club_name": "CA Aldosivi",
+    "league": "arg.1"
+  },
+  {
+    "id": "pier-almiron-ar",
+    "display_name": "Patricio Albornoz",
+    "old_club_id": null,
+    "new_club_id": "decanos-de-tucuman-ar",
+    "new_club_name": "Atlético Tucumán",
+    "league": "arg.1"
+  },
+  {
+    "id": "claudio-frutos-py",
+    "display_name": "Clever Ferreira",
+    "old_club_id": null,
+    "new_club_id": "decanos-de-tucuman-ar",
+    "new_club_name": "Atlético Tucumán",
+    "league": "arg.1"
+  },
+  {
+    "id": "wojciech-rieder-pr",
+    "display_name": "Wilfredo Rivera",
+    "old_club_id": null,
+    "new_club_id": "barracas-ferroviario-ar",
+    "new_club_name": "Barracas Central",
+    "league": "arg.1"
+  },
+  {
+    "id": "maverick-dubersarsky-ar",
+    "display_name": "Matías Daniele",
+    "old_club_id": null,
+    "new_club_id": "piratas-de-alberdi-ar",
+    "new_club_name": "Belgrano",
+    "league": "arg.1"
+  },
+  {
+    "id": "leonardo-bajamich-ar",
+    "display_name": "Leandro Brey",
+    "old_club_id": null,
+    "new_club_id": "la-boca-azul-y-oro-ar",
+    "new_club_name": "Boca Juniors",
+    "league": "arg.1"
+  },
+  {
+    "id": "thyago-domina-ar",
+    "display_name": "Demián Domínguez",
+    "old_club_id": "del-parque-de-buenos-aires-ar",
+    "new_club_id": "halcones-de-varela-ar",
+    "new_club_name": "Defensa y Justicia",
+    "league": "arg.1"
+  },
+  {
+    "id": "suapraca-ar",
+    "display_name": "Santiago Sosa",
+    "old_club_id": "cruz-de-malta-carioca-br",
+    "new_club_id": "halcones-de-varela-ar",
+    "new_club_name": "Defensa y Justicia",
+    "league": "arg.1"
+  },
+  {
+    "id": "tomi-paredes-ar",
+    "display_name": "Tomás Pérez",
+    "old_club_id": "atletico-de-minas-br",
+    "new_club_id": "halcones-de-varela-ar",
+    "new_club_name": "Defensa y Justicia",
+    "league": "arg.1"
+  },
+  {
+    "id": "jaime-pourtau-ar",
+    "display_name": "Joaquín Pereyra",
+    "old_club_id": "meavahu-united-us",
+    "new_club_id": "academicos-de-la-plata-ar",
+    "new_club_name": "Estudiantes de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "quality-player-69f364c39d04af6e-ar",
+    "display_name": "Axel Atum",
+    "old_club_id": "millonarios-de-nunez-ar",
+    "new_club_id": "academicos-de-la-plata-ar",
+    "new_club_name": "Estudiantes de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "avelio-laviro-ar",
+    "display_name": "Agustín Lastra",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "lionel-hanashiro-ar",
+    "display_name": "Lautaro Herrera",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "felix-canelo-ar",
+    "display_name": "Facundo Cobos",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "richard-abello-lovera-ar",
+    "display_name": "Raúl Lozano",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "jonas-azame-ar",
+    "display_name": "Juan Antonini",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "tobias-orzan-ar",
+    "display_name": "Tomás Olmos",
+    "old_club_id": "obreros-de-cordoba-ar",
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "santino-rami-ar",
+    "display_name": "Siro Rosané",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "lionel-cerrudo-ar",
+    "display_name": "Lautaro Cepeha",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "juanito-frutos-py",
+    "display_name": "Javier Ferreira",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "rolando-avila-ar",
+    "display_name": "Ramón Ábila",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "michael-blanco-ar",
+    "display_name": "Mateo Bajamich",
+    "old_club_id": "granate-de-lanus-ar",
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "francis-guanini-ar",
+    "display_name": "Francisco Galván",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "victorio-flamenco-ar",
+    "display_name": "Valentín Fenoglio",
+    "old_club_id": null,
+    "new_club_id": "academicos-de-rio-cuarto-ar",
+    "new_club_name": "Estudiantes de Río Cuarto",
+    "league": "arg.1"
+  },
+  {
+    "id": "maverick-villegas-ar",
+    "display_name": "Matías Vargas",
+    "old_club_id": "al-fufo-sa",
+    "new_club_id": "lobos-mendocinos-ar",
+    "new_club_name": "Gimnasia de Mendoza",
+    "league": "arg.1"
+  },
+  {
+    "id": "salomon-riveron-uy",
+    "display_name": "Santiago Rodríguez",
+    "old_club_id": "cinolibi-cufe-us",
+    "new_club_id": "lobos-mendocinos-ar",
+    "new_club_name": "Gimnasia de Mendoza",
+    "league": "arg.1"
+  },
+  {
+    "id": "nahual-ibarra-ar",
+    "display_name": "Nelson Insfrán",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "henry-cuadros-co",
+    "display_name": "Harlen Castillo",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "jonathan-kihm-ar",
+    "display_name": "Julián Kadijevic",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "promise-szmodics-ie",
+    "display_name": "Patricio Schroeder",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "elias-millacet-uy",
+    "display_name": "Enzo Martínez",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "gregorio-cobo-ar",
+    "display_name": "Germán Conti",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "patricio-schunke-troyansky-ar",
+    "display_name": "Pedro Silva Torrejón",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "mattia-marinoff-ar",
+    "display_name": "Matías Melluso",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "roberto-ghirardello-ar",
+    "display_name": "Renzo Giampaoli",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "genaro-estenoz-ar",
+    "display_name": "Gonzalo Errecalde",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "burrito-braghieri-sassone-ar",
+    "display_name": "Bautista Barros Schelotto",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "alejandro-marinucci-ar",
+    "display_name": "Augusto Max",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "leonardo-minissale-ar",
+    "display_name": "Leandro Mamut",
+    "old_club_id": "cordoba-atletico-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "maverick-szalich-ar",
+    "display_name": "Mateo Seoane",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "agostino-szalich-ar",
+    "display_name": "Alexis Steimbach",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "jorge-moran-ar",
+    "display_name": "Jeremías Merlo",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "felix-di-batule-ar",
+    "display_name": "Facundo Di Biasi",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "pedro-arce-py",
+    "display_name": "Pablo Aguiar",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "mario-toledo-ar",
+    "display_name": "Marcelo Torres",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "lautaro-jaurena-ar",
+    "display_name": "Lucas Janson",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "marcio-zanabria-ar",
+    "display_name": "Maximiliano Zalazar",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "miqueas-pruzzo-ar",
+    "display_name": "Manuel Panaro",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "ivan-marcioni-ar",
+    "display_name": "Ivo Mammini",
+    "old_club_id": null,
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "antonio-ciancaglini-ar",
+    "display_name": "Agustín Colazo",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "florian-tonet-ar",
+    "display_name": "Franco Torres",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "alejo-aquino-ar",
+    "display_name": "Agustín Auzmendi",
+    "old_club_id": "lobos-del-bosque-platense-ar",
+    "new_club_id": "criollo-de-buenos-aires-ar",
+    "new_club_name": "Gimnasia de La Plata",
+    "league": "arg.1"
+  },
+  {
+    "id": "osmi-cisaldo-co",
+    "display_name": "Óscar Cortés",
+    "old_club_id": "atletico-gijon-es",
+    "new_club_id": "globo-de-parque-patricios-ar",
+    "new_club_name": "Huracán",
+    "league": "arg.1"
+  },
+  {
+    "id": "simon-abraham-uy",
+    "display_name": "Santiago Arias",
+    "old_club_id": "corrente-pe",
+    "new_club_id": "diablos-de-avellaneda-ar",
+    "new_club_name": "Independiente",
+    "league": "arg.1"
+  },
+  {
+    "id": "maximiliano-fracchia-cl",
+    "display_name": "Matías Fernández",
+    "old_club_id": "caete-caete-cl",
+    "new_club_id": "azules-de-mendoza-ar",
+    "new_club_name": "Independiente Rivadavia",
+    "league": "arg.1"
+  },
+  {
+    "id": "jonas-mamousse-castillo-ar",
+    "display_name": "Juan Meli",
+    "old_club_id": "resistencia-deportivo-ar",
+    "new_club_id": "gloria-de-alta-cordoba-ar",
+    "new_club_name": "Instituto",
+    "league": "arg.1"
+  },
+  {
+    "id": "oscar-oses-ar",
+    "display_name": "Óctavio Ontivero",
+    "old_club_id": null,
+    "new_club_id": "granate-de-lanus-ar",
+    "new_club_name": "Lanús",
+    "league": "arg.1"
+  },
+  {
+    "id": "jorge-cacciabue-ar",
+    "display_name": "Jeremías Chavero",
+    "old_club_id": null,
+    "new_club_id": "granate-de-lanus-ar",
+    "new_club_name": "Lanús",
+    "league": "arg.1"
+  },
+  {
+    "id": "lionel-goya-ar",
+    "display_name": "Lautaro Giannetti",
+    "old_club_id": "antaldor-tr",
+    "new_club_id": "rojinegros-del-parque-rosario-ar",
+    "new_club_name": "Newell's Old Boys",
+    "league": "arg.1"
+  },
+  {
+    "id": "nahuel-simo-ar",
+    "display_name": "Nicolás Sumavil",
+    "old_club_id": null,
+    "new_club_id": "vicente-lopez-marron-ar",
+    "new_club_name": "Platense",
+    "league": "arg.1"
+  },
+  {
+    "id": "cain-iriarte-ar",
+    "display_name": "Celías Ingenthron",
+    "old_club_id": null,
+    "new_club_id": "vicente-lopez-marron-ar",
+    "new_club_name": "Platense",
+    "league": "arg.1"
+  },
+  {
+    "id": "paulinho-tcholinha-br",
+    "display_name": "Pablo Thomaz",
+    "old_club_id": "atletico-marica-br",
+    "new_club_id": "vicente-lopez-marron-ar",
+    "new_club_name": "Platense",
+    "league": "arg.1"
+  },
+  {
+    "id": "jeremias-femia-ar",
+    "display_name": "Julián Fernández",
+    "old_club_id": "nubu-yara-city-fc-us",
+    "new_club_id": "canallas-de-arroyito-ar",
+    "new_club_name": "Rosario Central",
+    "league": "arg.1"
+  },
+  {
+    "id": "federico-luciano-ar",
+    "display_name": "Franco Lorenzón",
+    "old_club_id": null,
+    "new_club_id": "cuervos-de-boedo-ar",
+    "new_club_name": "San Lorenzo",
+    "league": "arg.1"
+  },
+  {
+    "id": "ruben-pedroso-ar",
+    "display_name": "Ramiro Pedroza",
+    "old_club_id": null,
+    "new_club_id": "cuervos-de-boedo-ar",
+    "new_club_name": "San Lorenzo",
+    "league": "arg.1"
+  },
+  {
+    "id": "nestor-triverio-ar",
+    "display_name": "Nicolás Tripichio",
+    "old_club_id": "granate-de-lanus-ar",
+    "new_club_id": "cuervos-de-boedo-ar",
+    "new_club_name": "San Lorenzo",
+    "league": "arg.1"
+  },
+  {
+    "id": "tomas-arguello-ar",
+    "display_name": "Thyago Ayala",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "nahuel-presta-ar",
+    "display_name": "Nicolás Pasquini",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "lautaro-schor-ar",
+    "display_name": "Lucas Suárez",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "john-glaby-ar",
+    "display_name": "Joel Godoy",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "rodolfo-orona-uy",
+    "display_name": "Renzo Orihuela",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "gaspar-arroyo-ar",
+    "display_name": "Gastón Arturia",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "josue-mas-cabral-ar",
+    "display_name": "Juan Manuel Cabrera",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "tomi-santini-ar",
+    "display_name": "Thiago Santamaría",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "uriel-gancedo-ar",
+    "display_name": "Ulises Giménez",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "alejo-sibio-ar",
+    "display_name": "Agustín Seyral",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "marcelo-manganelli-ar",
+    "display_name": "Mauricio Martínez",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "miqueas-gnemmi-ar",
+    "display_name": "Manuel García",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "yago-asenjo-ar",
+    "display_name": "Yair Arismendi",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "andres-nicolazzi-uy",
+    "display_name": "Agustín Nadruz",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "claudio-zozaya-ar",
+    "display_name": "Cristian Zabala",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "catriel-valderrama-ar",
+    "display_name": "Carlos Villalba",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "gianfranco-dubersarsky-nocetti-ar",
+    "display_name": "Gabriel Díaz",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "jonathan-carlucci-ar",
+    "display_name": "Julián Contrera",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "octavio-galarza-py",
+    "display_name": "Osmar Giménez",
+    "old_club_id": null,
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "jonathan-motta-ar",
+    "display_name": "Julián Mavilla",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "elpocho-gancedo-ar",
+    "display_name": "Elián Gimenez",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "favio-apa-ar",
+    "display_name": "Facundo Alaggia",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "damiano-chanampa-ar",
+    "display_name": "Diego Churín",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "jonas-hanashiro-ar",
+    "display_name": "Jonathan Herrera",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "patricio-marcone-ar",
+    "display_name": "Pablo Magnín",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "junior-manuel-py",
+    "display_name": "Junior Marabel",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "baltazar-moralez-ar",
+    "display_name": "Brandon Márquez",
+    "old_club_id": "verde-de-junin-ar",
+    "new_club_id": "buenos-aires-atletico-ar",
+    "new_club_name": "Sarmiento Junín",
+    "league": "arg.1"
+  },
+  {
+    "id": "jochem-gakpo-nl",
+    "display_name": "Jeremías Gallard",
+    "old_club_id": null,
+    "new_club_id": "obreros-de-cordoba-ar",
+    "new_club_name": "Talleres de Córdoba",
+    "league": "arg.1"
+  },
+  {
+    "id": "martiniano-angileri-ar",
+    "display_name": "Ignacio Alastra",
+    "old_club_id": "tatengues-de-santa-fe-ar",
+    "new_club_id": "obreros-de-cordoba-ar",
+    "new_club_name": "Talleres de Córdoba",
+    "league": "arg.1"
+  },
+  {
+    "id": "abel-capriati-ar",
+    "display_name": "Agustín Chávez",
+    "old_club_id": null,
+    "new_club_id": "tatengues-de-santa-fe-ar",
+    "new_club_name": "Unión de Santa Fe",
+    "league": "arg.1"
+  },
+  {
+    "id": "samuel-valdovinos-ar",
+    "display_name": "Santino Vera",
+    "old_club_id": null,
+    "new_club_id": "tatengues-de-santa-fe-ar",
+    "new_club_name": "Unión de Santa Fe",
+    "league": "arg.1"
+  },
+  {
+    "id": "fox-fletcher-uk",
+    "display_name": "Fraser Forster",
+    "old_club_id": null,
+    "new_club_id": "bournemouth-cherries-uk",
+    "new_club_name": "AFC Bournemouth",
+    "league": "eng.1"
+  },
+  {
+    "id": "tyreece-surridge-lakin-uk",
+    "display_name": "Teddy Sharman-Lowe",
+    "old_club_id": "fulham-cottagers-uk",
+    "new_club_id": "west-london-blues-uk",
+    "new_club_name": "Chelsea",
+    "league": "eng.1"
+  },
+  {
+    "id": "dilan-barker-uk",
+    "display_name": "David Button",
+    "old_club_id": null,
+    "new_club_id": "ipswich-tractor-boys-uk",
+    "new_club_name": "Ipswich Town",
+    "league": "eng.1"
+  },
+  {
+    "id": "viktor-janacek-cz",
+    "display_name": "Vítězslav Jaroš",
+    "old_club_id": null,
+    "new_club_id": "mersey-reds-uk",
+    "new_club_name": "Liverpool",
+    "league": "eng.1"
+  },
+  {
+    "id": "herbie-diallo-uk",
+    "display_name": "Harvey Davies",
+    "old_club_id": "county-united-of-crawley-uk",
+    "new_club_id": "mersey-reds-uk",
+    "new_club_name": "Liverpool",
+    "league": "eng.1"
+  },
+  {
+    "id": "delmiro-move-ni",
+    "display_name": "Dermot Mee",
+    "old_club_id": null,
+    "new_club_id": "manchester-red-devils-uk",
+    "new_club_name": "Manchester United",
+    "league": "eng.1"
+  },
+  {
+    "id": "mamadou-grimes-uk",
+    "display_name": "Mark Gillespie",
+    "old_club_id": "civic-town-of-sheffield-uk",
+    "new_club_id": "tyneside-magpies-uk",
+    "new_club_name": "Newcastle United",
+    "league": "eng.1"
+  },
+  {
+    "id": "benjamin-arteta-uk",
+    "display_name": "Brandon Austin",
+    "old_club_id": null,
+    "new_club_id": "tottenham-cockerels-uk",
+    "new_club_name": "Tottenham Hotspur",
+    "league": "eng.1"
+  },
+  {
+    "id": "izan-robles-es",
+    "display_name": "Iker Rodríguez",
+    "old_club_id": null,
+    "new_club_id": "barcelona-blaugrana-es",
+    "new_club_name": "FC Barcelona",
+    "league": "esp.1"
+  },
+  {
+    "id": "thyago-flores-py",
+    "display_name": "Thiago Fernández",
+    "old_club_id": "lagoinha-py",
+    "new_club_id": "valencia-granotas-es",
+    "new_club_name": "Levante UD",
+    "league": "esp.1"
+  },
+  {
+    "id": "antonio-marton-es",
+    "display_name": "Adrián Molina",
+    "old_club_id": null,
+    "new_club_id": "vallecas-franja-es",
+    "new_club_name": "Rayo Vallecano",
+    "league": "esp.1"
+  },
+  {
+    "id": "suleiman-larios-es",
+    "display_name": "Sergio Lozano",
+    "old_club_id": "jupamawa-pl",
+    "new_club_id": "vallecas-franja-es",
+    "new_club_name": "Rayo Vallecano",
+    "league": "esp.1"
+  },
+  {
+    "id": "alemao-alex-br",
+    "display_name": "Alexandre Alemão",
+    "old_club_id": "operario-maracanau-br",
+    "new_club_id": "vallecas-franja-es",
+    "new_club_name": "Rayo Vallecano",
+    "league": "esp.1"
+  },
+  {
+    "id": "mujaid-guardiola-es",
+    "display_name": "Manu González",
+    "old_club_id": null,
+    "new_club_id": "seville-verdiblancos-es",
+    "new_club_name": "Real Betis",
+    "league": "esp.1"
+  },
+  {
+    "id": "josan-novoa-es",
+    "display_name": "Javier Navarro",
+    "old_club_id": null,
+    "new_club_id": "madrid-blancos-es",
+    "new_club_name": "Real Madrid",
+    "league": "esp.1"
+  },
+  {
+    "id": "santi-miquel-es",
+    "display_name": "Sergio Mestre",
+    "old_club_id": null,
+    "new_club_id": "madrid-blancos-es",
+    "new_club_name": "Real Madrid",
+    "league": "esp.1"
+  },
+  {
+    "id": "robin-gimenez-es",
+    "display_name": "Rubén Gómez",
+    "old_club_id": null,
+    "new_club_id": "villarreal-yellow-submarine-es",
+    "new_club_name": "Villarreal CF",
+    "league": "esp.1"
+  },
+  {
+    "id": "leonardo-trimboli-it",
+    "display_name": "Lorenzo Torriani",
+    "old_club_id": null,
+    "new_club_id": "milano-rossoneri-it",
+    "new_club_name": "AC Milan",
+    "league": "ita.1"
+  },
+  {
+    "id": "lucien-pacome-boulegheb-fr",
+    "display_name": "Léo Paul Bouyer",
+    "old_club_id": null,
+    "new_club_id": "milano-rossoneri-it",
+    "new_club_name": "AC Milan",
+    "league": "ita.1"
+  },
+  {
+    "id": "garrison-de-morris-us",
+    "display_name": "Giorgio De Marzi",
+    "old_club_id": null,
+    "new_club_id": "roma-giallorossa-it",
+    "new_club_name": "AS Roma",
+    "league": "ita.1"
+  },
+  {
+    "id": "flavio-ranieri-it",
+    "display_name": "Francesco Rossi",
+    "old_club_id": null,
+    "new_club_id": "bergamo-nerazzurra-it",
+    "new_club_name": "Atalanta",
+    "league": "ita.1"
+  },
+  {
+    "id": "mario-pobega-it",
+    "display_name": "Massimo Pessina",
+    "old_club_id": null,
+    "new_club_id": "bologna-rossoblu-it",
+    "new_club_name": "Bologna",
+    "league": "ita.1"
+  },
+  {
+    "id": "manuel-fabbian-it",
+    "display_name": "Matteo Franceschelli",
+    "old_club_id": null,
+    "new_club_id": "bologna-rossoblu-it",
+    "new_club_name": "Bologna",
+    "league": "ita.1"
+  },
+  {
+    "id": "jofe-esa-nl",
+    "display_name": "Jay Enem",
+    "old_club_id": "crvena-iskra-rs",
+    "new_club_id": "bologna-rossoblu-it",
+    "new_club_name": "Bologna",
+    "league": "ita.1"
+  },
+  {
+    "id": "raphael-di-ghilardi-it",
+    "display_name": "Raffaele Di Gennaro",
+    "old_club_id": null,
+    "new_club_id": "milano-nerazzurri-it",
+    "new_club_name": "Inter Milan",
+    "league": "ita.1"
+  },
+  {
+    "id": "neri-br",
+    "display_name": "Neto",
+    "old_club_id": null,
+    "new_club_id": "torino-zebre-it",
+    "new_club_name": "Juventus",
+    "league": "ita.1"
+  },
+  {
+    "id": "devid-raspadori-it",
+    "display_name": "Daniele Rugani",
+    "old_club_id": null,
+    "new_club_id": "torino-zebre-it",
+    "new_club_name": "Juventus",
+    "league": "ita.1"
+  },
+  {
+    "id": "duccio-ranieri-it",
+    "display_name": "Davide Renzetti",
+    "old_club_id": null,
+    "new_club_id": "roma-celeste-it",
+    "new_club_name": "SS Lazio",
+    "league": "ita.1"
+  },
+  {
+    "id": "matteo-bove-it",
+    "display_name": "Marco Bleve",
+    "old_club_id": null,
+    "new_club_id": "lecce-salentina-it",
+    "new_club_name": "US Lecce",
+    "league": "ita.1"
+  },
+  {
+    "id": "deca-tozlu-fr",
+    "display_name": "Demba Thiam",
+    "old_club_id": "noir-blanc-boulogne-sur-mer-fr",
+    "new_club_id": "monza-brianzola-it",
+    "new_club_name": "AC Monza",
+    "league": "ita.1"
+  },
+  {
+    "id": "gregorio-saccone-it",
+    "display_name": "Giacomo Satalino",
+    "old_club_id": null,
+    "new_club_id": "sassuolo-neroverde-it",
+    "new_club_name": "US Sassuolo",
+    "league": "ita.1"
+  },
+  {
+    "id": "luigi-savona-it",
+    "display_name": "Lapo Siviero",
+    "old_club_id": null,
+    "new_club_id": "torino-granata-it",
+    "new_club_name": "Torino",
+    "league": "ita.1"
+  },
+  {
+    "id": "manuel-grifo-it",
+    "display_name": "Matteo Grandi",
+    "old_club_id": null,
+    "new_club_id": "venezia-lagunare-it",
+    "new_club_name": "Venezia",
+    "league": "ita.1"
+  },
+  {
+    "id": "krystian-lewandowski-pl",
+    "display_name": "Kornel Lisman",
+    "old_club_id": null,
+    "new_club_id": "venezia-lagunare-it",
+    "new_club_name": "Venezia",
+    "league": "ita.1"
+  },
+  {
+    "id": "salim-ogbidi-de",
+    "display_name": "Silas Ostrzinski",
+    "old_club_id": null,
+    "new_club_id": "dortmund-black-yellows-de",
+    "new_club_name": "Borussia Dortmund",
+    "league": "ger.1"
+  },
+  {
+    "id": "tony-sebald-de",
+    "display_name": "Tobias Sippel",
+    "old_club_id": null,
+    "new_club_id": "gladbach-foals-de",
+    "new_club_name": "Borussia Mönchengladbach",
+    "league": "ger.1"
+  },
+  {
+    "id": "aju-sosaic-de",
+    "display_name": "Amil Siljevic",
+    "old_club_id": null,
+    "new_club_id": "frankfurt-eagles-de",
+    "new_club_name": "Eintracht Frankfurt",
+    "league": "ger.1"
+  },
+  {
+    "id": "sidar-d-elia-de",
+    "display_name": "Stefan Drljaca",
+    "old_club_id": null,
+    "new_club_id": "stuttgart-swabians-de",
+    "new_club_name": "VfB Stuttgart",
+    "league": "ger.1"
+  },
+  {
+    "id": "sevati-sejuljo-bg",
+    "display_name": "Stefan Smarkalev",
+    "old_club_id": null,
+    "new_club_id": "bremen-river-greens-de",
+    "new_club_name": "Werder Bremen",
+    "league": "ger.1"
+  },
+  {
+    "id": "adam-tel-fr",
+    "display_name": "Alex Teixeira",
+    "old_club_id": null,
+    "new_club_id": "le-havre-ciel-marine-fr",
+    "new_club_name": "Le Havre AC",
+    "league": "fra.1"
+  },
+  {
+    "id": "ibrahim-joly-fr",
+    "display_name": "Ilan Jourdren",
+    "old_club_id": null,
+    "new_club_id": "lens-sang-et-or-fr",
+    "new_club_name": "RC Lens",
+    "league": "fra.1"
+  },
+  {
+    "id": "joppe-de-lieferink-nl",
+    "display_name": "Jeffrey de Lange",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "trevis-vincenti-fr",
+    "display_name": "Théo Vermot",
+    "old_club_id": null,
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "jeremy-van-nibus-be",
+    "display_name": "Jelle Van Neck",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "ekhator-it",
+    "display_name": "Emerson",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "urs-gasser-ch",
+    "display_name": "Ulisses Garcia",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "dylan-clark-ca",
+    "display_name": "Derek Cornelius",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "neil-akhomach-ma",
+    "display_name": "Nayef Aguerd",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "cody-emery-rathbone-uk",
+    "display_name": "CJ Egan-Riley",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "bedie-moussa-ci",
+    "display_name": "Bamo Meïté",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "aleks-kouadio-fr",
+    "display_name": "Alexi Koum",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "atule-doawi-tn",
+    "display_name": "Anis Doubal",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "kamel-bouna-dz",
+    "display_name": "Kelyann Bezahaf",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "goduine-koyalipou-cf",
+    "display_name": "Geoffrey Kondogbia",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "pierre-emile-emilio-harder-dk",
+    "display_name": "Pierre-Emile Højbjerg",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "adam-hamdaoui-ma",
+    "display_name": "Amine Harit",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "antwoine-gabriel-uk",
+    "display_name": "Angel Gomes",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "hocine-abbes-dz",
+    "display_name": "Himad Abdelli",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "tony-nwachukwu-ng",
+    "display_name": "Tochukwu Nnadi",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "nouhou-kare-ml",
+    "display_name": "Nouhoum Kamissoko",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "naouirou-moussadek-fr",
+    "display_name": "Neal Maupay",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "abdellah-gherbi-dz",
+    "display_name": "Amine Gouiri",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "tristan-wiley-us",
+    "display_name": "Timothy Weah",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "fabrice-mefire-cm",
+    "display_name": "Faris Moumbagna",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "ivo-paias-br",
+    "display_name": "Igor Paixão",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "kenny-aaneba-fr",
+    "display_name": "Keyliane Abdallah",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "thomas-montanier-fr",
+    "display_name": "Tadjidine Mmadi",
+    "old_club_id": "marseille-phoceenne-fr",
+    "new_club_id": "populaire-aubagne-fr",
+    "new_club_name": "Marseille",
+    "league": "fra.1"
+  },
+  {
+    "id": "konrad-topp-de",
+    "display_name": "Kevin Trapp",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "othniel-nzuzi-fr",
+    "display_name": "Obed Nkambadio",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "hamed-thera-ml",
+    "display_name": "Hamari Traoré",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "theo-de-saponaro-be",
+    "display_name": "Thibault De Smet",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "moussa-mendes-sn",
+    "display_name": "Moustapha Mbow",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "samy-cuisance-fr",
+    "display_name": "Samir Chergui",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "olenio-br",
+    "display_name": "Otávio",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "yahya-kaninda-fr",
+    "display_name": "Yoan Koré",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "danilo-chiarodia-it",
+    "display_name": "Diego Coppola",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "nabil-sainte-luce-fr",
+    "display_name": "Nhoa Sangui",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "ethan-monveneur-fr",
+    "display_name": "Emmanuel Mbemba",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "virgil-mercier-fr",
+    "display_name": "Vincent Marchetti",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "pacome-lunardi-mouton-fr",
+    "display_name": "Pierre Lees-Melou",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "matis-lala-fr",
+    "display_name": "Maxime Lopez",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "ismail-kebir-dz",
+    "display_name": "Ilan Kebbal",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "adem-coquelin-fr",
+    "display_name": "Adama Camara",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "rabby-michut-fr",
+    "display_name": "Rudy Matondo",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "musa-sarki-ng",
+    "display_name": "Moses Simon",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "joakim-isidor-fr",
+    "display_name": "Jonathan Ikoné",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "lamine-sanogo-ml",
+    "display_name": "Lassine Sinayoko",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "pacome-paquille-fr",
+    "display_name": "Pablo Pagis",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "luis-kayode-it",
+    "display_name": "Luca Koleosho",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "odsonne-slimani-fr",
+    "display_name": "Omar Sissoko",
+    "old_club_id": "paris-metropole-fr",
+    "new_club_id": "paris-populaire-fr",
+    "new_club_name": "Paris FC",
+    "league": "fra.1"
+  },
+  {
+    "id": "darragh-mutombo-cd",
+    "display_name": "Frédéric Efuele Ngoyala",
+    "old_club_id": "academico-chaves-pt",
+    "new_club_id": "toulouse-violette-fr",
+    "new_club_name": "Toulouse",
+    "league": "fra.1"
+  },
+  {
+    "id": "djeidi-basilio-fr",
+    "display_name": "Darris Zema",
+    "old_club_id": "civique-bourg-en-bresse-fr",
+    "new_club_id": "toulouse-violette-fr",
+    "new_club_name": "Toulouse",
+    "league": "fra.1"
+  },
+  {
+    "id": "martinelli-sanchez-br",
+    "display_name": "Matheus Sampaio",
+    "old_club_id": null,
+    "new_club_id": "viseu-academico-pt",
+    "new_club_name": "Académico de Viseu",
+    "league": "por.1"
+  },
+  {
+    "id": "alexandre-pelagio-pt",
+    "display_name": "André Paulo",
+    "old_club_id": null,
+    "new_club_id": "vila-franca-ribatejo-pt",
+    "new_club_name": "FC Alverca",
+    "league": "por.1"
+  },
+  {
+    "id": "djayson-amaral-pt",
+    "display_name": "Daniel Azevedo",
+    "old_club_id": null,
+    "new_club_id": "lisboa-gansos-pt",
+    "new_club_name": "Casa Pia",
+    "league": "por.1"
+  },
+  {
+    "id": "calum-simms-uk",
+    "display_name": "Chris Smalling",
+    "old_club_id": "al-folisha-sa",
+    "new_club_id": "porto-dragoes-pt",
+    "new_club_name": "FC Porto",
+    "league": "por.1"
+  },
+  {
+    "id": "giorgio-mika-br",
+    "display_name": "Gabriel Mec",
+    "old_club_id": "porto-alegre-tricolor-br",
+    "new_club_id": "porto-dragoes-pt",
+    "new_club_name": "FC Porto",
+    "league": "por.1"
+  },
+  {
+    "id": "axel-petrovic-se",
+    "display_name": "André Picornell",
+    "old_club_id": null,
+    "new_club_id": "barcelos-galos-pt",
+    "new_club_name": "Gil Vicente",
+    "league": "por.1"
+  },
+  {
+    "id": "matis-bulaba-fr",
+    "display_name": "Mohamed Bamba",
+    "old_club_id": "lorient-merlus-fr",
+    "new_club_id": "barcelos-galos-pt",
+    "new_club_name": "Gil Vicente",
+    "league": "por.1"
+  },
+  {
+    "id": "makan-kesstali-fr",
+    "display_name": "Mohamed Kaba",
+    "old_club_id": "lecce-salentina-it",
+    "new_club_id": "barcelos-galos-pt",
+    "new_club_name": "Gil Vicente",
+    "league": "por.1"
+  },
+  {
+    "id": "kora-calvino-cr",
+    "display_name": "Kevin Chamorro",
+    "old_club_id": null,
+    "new_club_id": "vila-do-conde-verde-pt",
+    "new_club_name": "Rio Ave",
+    "league": "por.1"
+  },
+  {
+    "id": "lipe-jordi-br",
+    "display_name": "Léo Jacó",
+    "old_club_id": "operario-goiania-br",
+    "new_club_id": "acores-vermelhos-pt",
+    "new_club_name": "Santa Clara",
+    "league": "por.1"
+  },
+  {
+    "id": "fabinho-sammour-pt",
+    "display_name": "Francisco Silva",
+    "old_club_id": "alcochete-nacional-pt",
+    "new_club_id": "lisboa-leoes-pt",
+    "new_club_name": "Sporting CP",
+    "league": "por.1"
+  },
+  {
+    "id": "gelson-pt",
+    "display_name": "Gui",
+    "old_club_id": null,
+    "new_club_id": "guimaraes-conquistadores-pt",
+    "new_club_name": "Vitória SC",
+    "league": "por.1"
+  },
+  {
+    "id": "houdayfa-verrips-nl",
+    "display_name": "Hobie Verhulst",
+    "old_club_id": null,
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "wout-hunnik-nl",
+    "display_name": "Wesley Hoedt",
+    "old_club_id": "al-sakador-sa",
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "alessio-ndour-it",
+    "display_name": "Andrea Natali",
+    "old_club_id": null,
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "chahid-steen-nl",
+    "display_name": "Calvin Stengs",
+    "old_club_id": "fairfield-nl",
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "siem-robben-nl",
+    "display_name": "Stije Resink",
+    "old_club_id": "groenveld-nl",
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "jordan-enoh-nl",
+    "display_name": "Julian Oerip",
+    "old_club_id": null,
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "jorvimar-hupsel-nl",
+    "display_name": "Jasper Hartog",
+    "old_club_id": "antaldor-tr",
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "chahid-berkhout-nl",
+    "display_name": "Wassim Bouziane",
+    "old_club_id": null,
+    "new_club_id": "az-nl",
+    "new_club_name": "AZ Alkmaar",
+    "league": "ned.1"
+  },
+  {
+    "id": "chivano-seydou-nl",
+    "display_name": "Charlie Setford",
+    "old_club_id": null,
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "anis-el-huizer-nl",
+    "display_name": "Aymean el Hani",
+    "old_club_id": "jourem-aso-nl",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "quality-player-fcd60c69021be55e-br",
+    "display_name": "Lucas Rosa",
+    "old_club_id": "metropolitano-de-gurupi-br",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "ali-bie-nl",
+    "display_name": "Aaron Bouwman",
+    "old_club_id": null,
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "jerolldino-jermoumi-nl",
+    "display_name": "Jinairo Johnson",
+    "old_club_id": "jourem-aso-nl",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "jotope-mahipabe-nl",
+    "display_name": "Jano Monserrate",
+    "old_club_id": "jourem-aso-nl",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "micky-acheffay-nl",
+    "display_name": "Mohamed Abdalla",
+    "old_club_id": "jourem-aso-nl",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "marley-leandro-br",
+    "display_name": "Marcos Leonardo",
+    "old_club_id": "al-haildor-sa",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "devin-pietersz-nl",
+    "display_name": "Diego Pugno",
+    "old_club_id": "jourem-aso-nl",
+    "new_club_id": "aso-nl",
+    "new_club_name": "Ajax Amsterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "rodney-jans-nl",
+    "display_name": "Rijk Janse",
+    "old_club_id": null,
+    "new_club_id": "groenveld-nl",
+    "new_club_name": "FC Groningen",
+    "league": "ned.1"
+  },
+  {
+    "id": "mayckel-jansson-se",
+    "display_name": "Malcolm Jeng",
+    "old_club_id": null,
+    "new_club_id": "groenveld-nl",
+    "new_club_name": "FC Groningen",
+    "league": "ned.1"
+  },
+  {
+    "id": "perr-cruz-nl",
+    "display_name": "Pelle Clement",
+    "old_club_id": "sneeker-roermond-nl",
+    "new_club_id": "groenveld-nl",
+    "new_club_name": "FC Groningen",
+    "league": "ned.1"
+  },
+  {
+    "id": "kenji-gijselhart-nl",
+    "display_name": "Kevin Gadellaa",
+    "old_club_id": null,
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "adel-zemoura-fr",
+    "display_name": "Arthur Zagré",
+    "old_club_id": "emegehu-nl",
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "josko-mikic-hr",
+    "display_name": "Jakov Medic",
+    "old_club_id": "norwich-rovers-uk",
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "guy-oomen-nl",
+    "display_name": "Guus Offerhaus",
+    "old_club_id": "takopri-nl",
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "jayron-van-owusu-nl",
+    "display_name": "Joris van Overeem",
+    "old_club_id": "haarleem-nl",
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "kalani-pineda-us",
+    "display_name": "Kevin Paredes",
+    "old_club_id": "stadtelf-wolfsburg-de",
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "jordi-monserrate-nl",
+    "display_name": "Jaygo van Ommeren",
+    "old_club_id": null,
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "mathiias-jaeschke-id",
+    "display_name": "Miliano Jonathans",
+    "old_club_id": "emegehu-nl",
+    "new_club_id": "uromeer-nl",
+    "new_club_name": "FC Utrecht",
+    "league": "ned.1"
+  },
+  {
+    "id": "franz-krattenmacher-de",
+    "display_name": "Florian Kastenmeier",
+    "old_club_id": "dusseldorf-blau-wei-de",
+    "new_club_id": "fairfield-nl",
+    "new_club_name": "Feyenoord Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "micky-belfqih-nl",
+    "display_name": "Mannou Berger",
+    "old_club_id": null,
+    "new_club_id": "fairfield-nl",
+    "new_club_name": "Feyenoord Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "jauregizar-lato-es",
+    "display_name": "Javi López",
+    "old_club_id": "rojiblanco-de-oviedo-es",
+    "new_club_id": "fairfield-nl",
+    "new_club_name": "Feyenoord Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "marco-morcillo-es",
+    "display_name": "Mika Mármol",
+    "old_club_id": "metropolitano-de-las-palmas-es",
+    "new_club_id": "fairfield-nl",
+    "new_club_name": "Feyenoord Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "tom-kemna-nl",
+    "display_name": "Thijs Kraaijeveld",
+    "old_club_id": null,
+    "new_club_id": "fairfield-nl",
+    "new_club_name": "Feyenoord Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "nils-frutos-es",
+    "display_name": "Nacho Ferri",
+    "old_club_id": "kvc-wageningen-be",
+    "new_club_id": "fairfield-nl",
+    "new_club_name": "Feyenoord Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "suman-aa-zij-sr",
+    "display_name": "Shiloh 't Zand",
+    "old_club_id": null,
+    "new_club_id": "franeker-selby-nl",
+    "new_club_name": "Fortuna Sittard",
+    "league": "ned.1"
+  },
+  {
+    "id": "jorvimar-chiza-nl",
+    "display_name": "Jasper Cillessen",
+    "old_club_id": "nec-nl",
+    "new_club_id": "ge-averley-emmendal-nl",
+    "new_club_name": "Go Ahead Eagles",
+    "league": "ned.1"
+  },
+  {
+    "id": "mickael-hamalainen-id",
+    "display_name": "Mees Hilgers",
+    "old_club_id": "tuwijk-nl",
+    "new_club_id": "haarleem-nl",
+    "new_club_name": "SC Heerenveen",
+    "league": "ned.1"
+  },
+  {
+    "id": "davey-paauwe-nl",
+    "display_name": "Dirk Proper",
+    "old_club_id": "nec-nl",
+    "new_club_id": "haarleem-nl",
+    "new_club_name": "SC Heerenveen",
+    "league": "ned.1"
+  },
+  {
+    "id": "bruno-coppens-be",
+    "display_name": "Nolhan Courtens",
+    "old_club_id": "fairfield-bergendal-be",
+    "new_club_id": "haarleem-nl",
+    "new_club_name": "SC Heerenveen",
+    "league": "ned.1"
+  },
+  {
+    "id": "noah-pfeifer-at",
+    "display_name": "Nikolas Polster",
+    "old_club_id": "wugikadorf-ac-at",
+    "new_club_id": "nec-nl",
+    "new_club_name": "NEC Nijmegen",
+    "league": "ned.1"
+  },
+  {
+    "id": "jules-moussa-cv",
+    "display_name": "Jamiro Monteiro",
+    "old_club_id": "pec-zuiddal-nl",
+    "new_club_id": "nec-nl",
+    "new_club_name": "NEC Nijmegen",
+    "league": "ned.1"
+  },
+  {
+    "id": "shedrach-de-lammers-nl",
+    "display_name": "Sam de Laat",
+    "old_club_id": null,
+    "new_club_id": "nec-nl",
+    "new_club_name": "NEC Nijmegen",
+    "league": "ned.1"
+  },
+  {
+    "id": "kay-swinkels-nl",
+    "display_name": "Kaj Sierhuis",
+    "old_club_id": "franeker-selby-nl",
+    "new_club_id": "nec-nl",
+    "new_club_name": "NEC Nijmegen",
+    "league": "ned.1"
+  },
+  {
+    "id": "azzam-talay-nl",
+    "display_name": "Ayodele Thomas",
+    "old_club_id": "leipzig-red-oxen-de",
+    "new_club_id": "nec-nl",
+    "new_club_name": "NEC Nijmegen",
+    "league": "ned.1"
+  },
+  {
+    "id": "dennis-venetis-nl",
+    "display_name": "Duke Verduin",
+    "old_club_id": null,
+    "new_club_id": "pec-zuiddal-nl",
+    "new_club_name": "PEC Zwolle",
+    "league": "ned.1"
+  },
+  {
+    "id": "nils-veldhuis-nl",
+    "display_name": "Nick Viergever",
+    "old_club_id": "uromeer-nl",
+    "new_club_id": "pec-zuiddal-nl",
+    "new_club_name": "PEC Zwolle",
+    "league": "ned.1"
+  },
+  {
+    "id": "tom-ouaissa-nl",
+    "display_name": "Thijs Oosting",
+    "old_club_id": "groenveld-nl",
+    "new_club_id": "pec-zuiddal-nl",
+    "new_club_name": "PEC Zwolle",
+    "league": "ned.1"
+  },
+  {
+    "id": "theo-storch-dk",
+    "display_name": "Tobias Sommer",
+    "old_club_id": "stoneford-dk",
+    "new_club_id": "pec-zuiddal-nl",
+    "new_club_name": "PEC Zwolle",
+    "league": "ned.1"
+  },
+  {
+    "id": "gjivai-ruward-nl",
+    "display_name": "Givaro Rahajaan",
+    "old_club_id": null,
+    "new_club_id": "pec-zuiddal-nl",
+    "new_club_name": "PEC Zwolle",
+    "league": "ned.1"
+  },
+  {
+    "id": "ihab-claessens-nl",
+    "display_name": "Ibrahim Cissoko",
+    "old_club_id": "vale-rovers-of-horwich-uk",
+    "new_club_id": "pec-zuiddal-nl",
+    "new_club_name": "PEC Zwolle",
+    "league": "ned.1"
+  },
+  {
+    "id": "kayne-naujoks-nl",
+    "display_name": "Khadim Ngom",
+    "old_club_id": "jourem-psv-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "scott-marijnissen-nl",
+    "display_name": "Sven Mijnans",
+    "old_club_id": "az-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "ken-shimizu-jp",
+    "display_name": "Kodai Sano",
+    "old_club_id": "nec-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "saad-cappon-nl",
+    "display_name": "Shuryjano Cornecion",
+    "old_club_id": "jourem-psv-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "shedrach-lijcke-nl",
+    "display_name": "Sam Lammers",
+    "old_club_id": "tuwijk-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "sun-oufkir-nl",
+    "display_name": "Sami Ouaissa",
+    "old_club_id": "nec-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "agonu-nl",
+    "display_name": "Amir Bouhamdi",
+    "old_club_id": "jourem-psv-nl",
+    "new_club_id": "psv-nl",
+    "new_club_name": "PSV Eindhoven",
+    "league": "ned.1"
+  },
+  {
+    "id": "leonard-perri-de",
+    "display_name": "Luca Plogmann",
+    "old_club_id": "ge-averley-emmendal-nl",
+    "new_club_id": "culemborg-nl",
+    "new_club_name": "SC Cambuur",
+    "league": "ned.1"
+  },
+  {
+    "id": "boy-van-daal-nl",
+    "display_name": "Billy van Duijl",
+    "old_club_id": null,
+    "new_club_id": "culemborg-nl",
+    "new_club_name": "SC Cambuur",
+    "league": "ned.1"
+  },
+  {
+    "id": "lars-jurjus-nl",
+    "display_name": "Lucas Jetten",
+    "old_club_id": "aso-nl",
+    "new_club_id": "culemborg-nl",
+    "new_club_name": "SC Cambuur",
+    "league": "ned.1"
+  },
+  {
+    "id": "maarten-matazo-be",
+    "display_name": "Mathieu Maertens",
+    "old_club_id": "oh-linford-be",
+    "new_club_id": "culemborg-nl",
+    "new_club_name": "SC Cambuur",
+    "league": "ned.1"
+  },
+  {
+    "id": "danilo-elia-barcella-it",
+    "display_name": "Devid Eugene Bouah",
+    "old_club_id": "arese-civica-it",
+    "new_club_id": "culemborg-nl",
+    "new_club_name": "SC Cambuur",
+    "league": "ned.1"
+  },
+  {
+    "id": "mauro-buschbach-nl",
+    "display_name": "Michael Brouwer",
+    "old_club_id": "uromeer-nl",
+    "new_club_id": "sneeker-roermond-nl",
+    "new_club_name": "Sparta Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "bjarn-koeman-nl",
+    "display_name": "Bas Kuipers",
+    "old_club_id": "tuwijk-nl",
+    "new_club_id": "sneeker-roermond-nl",
+    "new_club_name": "Sparta Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "ilias-bouvy-nl",
+    "display_name": "Isaac Babadi",
+    "old_club_id": "rameer-amberley-fc-be",
+    "new_club_id": "sneeker-roermond-nl",
+    "new_club_name": "Sparta Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "aaron-risa-no",
+    "display_name": "Alwande Roaldsøy",
+    "old_club_id": "hovik-fairfield-no",
+    "new_club_id": "sneeker-roermond-nl",
+    "new_club_name": "Sparta Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "clint-hamdaoui-nl",
+    "display_name": "Cedric Hatenboer",
+    "old_club_id": "takopri-nl",
+    "new_club_id": "sneeker-roermond-nl",
+    "new_club_name": "Sparta Rotterdam",
+    "league": "ned.1"
+  },
+  {
+    "id": "medi-pauwels-be",
+    "display_name": "Marvin Peersman",
+    "old_club_id": "groenveld-nl",
+    "new_club_id": "takopri-nl",
+    "new_club_name": "SC Telstar",
+    "league": "ned.1"
+  },
+  {
+    "id": "sebastiaan-vermeij-nl",
+    "display_name": "Sem Valk",
+    "old_club_id": "drayton-nl",
+    "new_club_id": "takopri-nl",
+    "new_club_name": "SC Telstar",
+    "league": "ned.1"
+  },
+  {
+    "id": "ipeor-agebri-cw",
+    "display_name": "Isaiah Ahmed",
+    "old_club_id": "haarleem-nl",
+    "new_club_id": "takopri-nl",
+    "new_club_name": "SC Telstar",
+    "league": "ned.1"
+  },
+  {
+    "id": "rafael-martim-pt",
+    "display_name": "Rui Mendes",
+    "old_club_id": "groenveld-nl",
+    "new_club_id": "takopri-nl",
+    "new_club_name": "SC Telstar",
+    "league": "ned.1"
+  },
+  {
+    "id": "eray-dilmen-tr",
+    "display_name": "Emirhan Demircan",
+    "old_club_id": "uromeer-nl",
+    "new_club_id": "takopri-nl",
+    "new_club_name": "SC Telstar",
+    "league": "ned.1"
+  },
+  {
+    "id": "mehdi-davis-be",
+    "display_name": "Maxime Delanghe",
+    "old_club_id": "culemborg-bredaal-be",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "martijn-doekhi-nl",
+    "display_name": "Maxim Dekker",
+    "old_club_id": "az-nl",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "tijs-vlak-nl",
+    "display_name": "Tonny Vilhena",
+    "old_club_id": "pulifuteas-gr",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "victor-van-correia-nl",
+    "display_name": "Vito van Crooij",
+    "old_club_id": "nec-nl",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "chahid-twisk-nl",
+    "display_name": "Calvin Twigt",
+    "old_club_id": "ge-averley-emmendal-nl",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "chaverello-boateng-nl",
+    "display_name": "Kasper Boogaard",
+    "old_club_id": null,
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "tom-maddy-nl",
+    "display_name": "Thijs Muller",
+    "old_club_id": "emmendal-nl",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "jim-schreuder-nl",
+    "display_name": "Jaden Slory",
+    "old_club_id": "fairfield-nl",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "elias-gemert-nl",
+    "display_name": "Eser Gürbüz",
+    "old_club_id": "haarleem-nl",
+    "new_club_id": "waterdal-ii-nl",
+    "new_club_name": "Willem II",
+    "league": "ned.1"
+  },
+  {
+    "id": "mustafa-bosluk-tr",
+    "display_name": "Mert Bayram",
+    "old_club_id": null,
+    "new_club_id": "asohevutreci-tr",
+    "new_club_name": "Alanyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "pol-fornals-es",
+    "display_name": "Paolo Fernandes",
+    "old_club_id": "al-kokojo-sa",
+    "new_club_id": "asohevutreci-tr",
+    "new_club_name": "Alanyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "bartug-altunbas-gungordu-tr",
+    "display_name": "Baran Gezek",
+    "old_club_id": "konyador-tr",
+    "new_club_id": "asohevutreci-tr",
+    "new_club_name": "Alanyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "quality-player-af7237564e6c479b-br",
+    "display_name": "Ruan",
+    "old_club_id": "popular-de-aparecida-de-goiania-br",
+    "new_club_id": "asohevutreci-tr",
+    "new_club_name": "Alanyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "zeki-gocen-tr",
+    "display_name": "Zafer Görgen",
+    "old_club_id": "gunesdor-tr",
+    "new_club_id": "carwood-riverleigh-tr",
+    "new_club_name": "Caykur Rizespor",
+    "league": "tur.1"
+  },
+  {
+    "id": "sanefri-fr",
+    "display_name": "Siaka Bakayoko",
+    "old_club_id": "olympique-de-amiens-fr",
+    "new_club_id": "carwood-riverleigh-tr",
+    "new_club_name": "Caykur Rizespor",
+    "league": "tur.1"
+  },
+  {
+    "id": "zobel-agblemagnon-fr",
+    "display_name": "Zakaria Ariss",
+    "old_club_id": "bastia-noir-blanc-fr",
+    "new_club_id": "carwood-riverleigh-tr",
+    "new_club_name": "Caykur Rizespor",
+    "league": "tur.1"
+  },
+  {
+    "id": "connor-bisseck-de",
+    "display_name": "Can Bozdogan",
+    "old_club_id": "uromeer-nl",
+    "new_club_id": "carwood-riverleigh-tr",
+    "new_club_name": "Caykur Rizespor",
+    "league": "tur.1"
+  },
+  {
+    "id": "ali-kanatsizkus-tr",
+    "display_name": "Ahmed Kutucu",
+    "old_club_id": "gimujokuse-tr",
+    "new_club_id": "carwood-riverleigh-tr",
+    "new_club_name": "Caykur Rizespor",
+    "league": "tur.1"
+  },
+  {
+    "id": "alex-mccracken-sc",
+    "display_name": "Adedire Mebude",
+    "old_club_id": "kvc-wageningen-be",
+    "new_club_id": "carwood-riverleigh-tr",
+    "new_club_name": "Caykur Rizespor",
+    "league": "tur.1"
+  },
+  {
+    "id": "emrecan-barasi-tr",
+    "display_name": "Emre Bilgin",
+    "old_club_id": "briarfield-tr",
+    "new_club_id": "erzurdor-tr",
+    "new_club_name": "Eyüpspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "jiku-el-yeoun-ma",
+    "display_name": "Jawad El Yamiq",
+    "old_club_id": "al-nakheel-sa",
+    "new_club_id": "erzurdor-tr",
+    "new_club_name": "Eyüpspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "zander-jones-sc",
+    "display_name": "Zak Jules",
+    "old_club_id": "rotherham-city-uk",
+    "new_club_id": "erzurdor-tr",
+    "new_club_name": "Eyüpspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "sandro-gnonto-it",
+    "display_name": "Simone Giordano",
+    "old_club_id": "oria-sportiva-it",
+    "new_club_id": "erzurdor-tr",
+    "new_club_name": "Eyüpspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "lassana-peyrelade-fr",
+    "display_name": "Lenny Pintor",
+    "old_club_id": "lask-at",
+    "new_club_id": "erzurdor-tr",
+    "new_club_name": "Eyüpspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "yunus-baltaci-tr",
+    "display_name": "Yusuf Barasi",
+    "old_club_id": "kelvinside-tr",
+    "new_club_id": "erzurdor-tr",
+    "new_club_name": "Eyüpspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "mustafa-gockan-tr",
+    "display_name": "Mert Günok",
+    "old_club_id": "briarfield-tr",
+    "new_club_id": "fozayopri-tr",
+    "new_club_name": "Fenerbahce",
+    "league": "tur.1"
+  },
+  {
+    "id": "n-georginio-kondo-fr",
+    "display_name": "N'Golo Kanté",
+    "old_club_id": "al-ironwood-sa",
+    "new_club_id": "fozayopri-tr",
+    "new_club_name": "Fenerbahce",
+    "league": "tur.1"
+  },
+  {
+    "id": "leandro-udol-fr",
+    "display_name": "Lesley Ugochukwu",
+    "old_club_id": "riverside-rovers-of-burnley-uk",
+    "new_club_id": "gimujokuse-tr",
+    "new_club_name": "Galatasaray",
+    "league": "tur.1"
+  },
+  {
+    "id": "quality-player-57c4dcc98ee64dac-pt",
+    "display_name": "Renato Nhaga",
+    "old_club_id": "alcochete-nacional-pt",
+    "new_club_id": "gimujokuse-tr",
+    "new_club_name": "Galatasaray",
+    "league": "tur.1"
+  },
+  {
+    "id": "kajapi-tostane-pl",
+    "display_name": "Kacper Tobiasz",
+    "old_club_id": "linford-wielkador-pl",
+    "new_club_id": "gunesdor-tr",
+    "new_club_name": "Gaziantep FK",
+    "league": "tur.1"
+  },
+  {
+    "id": "hakan-ilkhan-demiral-tr",
+    "display_name": "Halil Dervişoğlu",
+    "old_club_id": "carwood-riverleigh-tr",
+    "new_club_id": "gunesdor-tr",
+    "new_club_name": "Gaziantep FK",
+    "league": "tur.1"
+  },
+  {
+    "id": "sepp-hiddinga-nl",
+    "display_name": "Sontje Hansen",
+    "old_club_id": "middlesbrough-civic-uk",
+    "new_club_id": "gunesdor-tr",
+    "new_club_name": "Gaziantep FK",
+    "league": "tur.1"
+  },
+  {
+    "id": "quality-player-01f68ea2d2ea65da-br",
+    "display_name": "Juan",
+    "old_club_id": "popular-de-santana-br",
+    "new_club_id": "gazidor-tr",
+    "new_club_name": "Göztepe",
+    "league": "tur.1"
+  },
+  {
+    "id": "stephen-abankwah-ie",
+    "display_name": "Sinclair Armstrong",
+    "old_club_id": "bristol-civic-uk",
+    "new_club_id": "gazidor-tr",
+    "new_club_name": "Göztepe",
+    "league": "tur.1"
+  },
+  {
+    "id": "jesper-janssen-dk",
+    "display_name": "Jakob Jessen",
+    "old_club_id": "fc-falundal-dk",
+    "new_club_id": "kelvinside-tr",
+    "new_club_name": "Kasimpasa",
+    "league": "tur.1"
+  },
+  {
+    "id": "king-dirkner-de",
+    "display_name": "Kerem Demirbay",
+    "old_club_id": "erzurdor-tr",
+    "new_club_id": "kelvinside-tr",
+    "new_club_name": "Kasimpasa",
+    "league": "tur.1"
+  },
+  {
+    "id": "manaf-rapp-se",
+    "display_name": "Marcus Rafferty",
+    "old_club_id": "drayton-if-se",
+    "new_club_id": "kelvinside-tr",
+    "new_club_name": "Kasimpasa",
+    "league": "tur.1"
+  },
+  {
+    "id": "ogulcan-pala-tr",
+    "display_name": "Onurcan Piri",
+    "old_club_id": "konyador-tr",
+    "new_club_id": "kohogokoy-tr",
+    "new_club_name": "Kocaelispor",
+    "league": "tur.1"
+  },
+  {
+    "id": "efecan-oguz-tr",
+    "display_name": "Emir Ortakaya",
+    "old_club_id": "erzurdor-tr",
+    "new_club_id": "kohogokoy-tr",
+    "new_club_name": "Kocaelispor",
+    "league": "tur.1"
+  },
+  {
+    "id": "muve-hr",
+    "display_name": "Matej Maglica",
+    "old_club_id": "eisen-darmstadt-de",
+    "new_club_id": "kohogokoy-tr",
+    "new_club_name": "Kocaelispor",
+    "league": "tur.1"
+  },
+  {
+    "id": "bartug-kadioglu-tr",
+    "display_name": "Berkan Kutlu",
+    "old_club_id": "gimujokuse-tr",
+    "new_club_id": "kohogokoy-tr",
+    "new_club_name": "Kocaelispor",
+    "league": "tur.1"
+  },
+  {
+    "id": "thelo-gulbrandsen-no",
+    "display_name": "Tobias Gulliksen",
+    "old_club_id": "sk-rating-at",
+    "new_club_id": "kohogokoy-tr",
+    "new_club_name": "Kocaelispor",
+    "league": "tur.1"
+  },
+  {
+    "id": "muhammed-akyol-tr",
+    "display_name": "Metehan Altunbaş",
+    "old_club_id": "erzurdor-tr",
+    "new_club_id": "kohogokoy-tr",
+    "new_club_name": "Kocaelispor",
+    "league": "tur.1"
+  },
+  {
+    "id": "arda-osmanoglu-tr",
+    "display_name": "Ahmet Oğuz",
+    "old_club_id": "kohogokoy-tr",
+    "new_club_id": "kaysedor-tr",
+    "new_club_name": "Konyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "chibuike-abiama-ng",
+    "display_name": "Chidozie Awaziem",
+    "old_club_id": "metropole-nantes-fr",
+    "new_club_id": "kaysedor-tr",
+    "new_club_name": "Konyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "ridvan-bayazit-tr",
+    "display_name": "Rayyan Baniya",
+    "old_club_id": "tayvakale-tr",
+    "new_club_id": "kaysedor-tr",
+    "new_club_name": "Konyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "arda-bingol-tr",
+    "display_name": "Arif Boşluk",
+    "old_club_id": "tayvakale-tr",
+    "new_club_id": "kaysedor-tr",
+    "new_club_name": "Konyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "didi-guzzo-pt",
+    "display_name": "Diogo Gonçalves",
+    "old_club_id": "real-selby-lugri-us",
+    "new_club_id": "kaysedor-tr",
+    "new_club_name": "Konyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "dogan-tokoz-tr",
+    "display_name": "Deniz Türüç",
+    "old_club_id": "bursador-tr",
+    "new_club_id": "kaysedor-tr",
+    "new_club_name": "Konyaspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "gianmarco-greco-it",
+    "display_name": "Gabriele Guarino",
+    "old_club_id": "empoli-atletica-it",
+    "new_club_id": "shoreham-tr",
+    "new_club_name": "Samsunspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "iteja-dudoski-pl",
+    "display_name": "Igor Drapinski",
+    "old_club_id": "posko-gafami-pl",
+    "new_club_id": "shoreham-tr",
+    "new_club_name": "Samsunspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "ewan-wells-sc",
+    "display_name": "Elliot Watt",
+    "old_club_id": "miramar-sc",
+    "new_club_id": "shoreham-tr",
+    "new_club_name": "Samsunspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "seyhan-oguz-tr",
+    "display_name": "Samed Onur",
+    "old_club_id": "gesusozukale-tr",
+    "new_club_id": "shoreham-tr",
+    "new_club_name": "Samsunspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "francis-kemlein-de",
+    "display_name": "Fatih Kaya",
+    "old_club_id": "wiesbaden-blau-wei-de",
+    "new_club_id": "shoreham-tr",
+    "new_club_name": "Samsunspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "ernest-teunisse-nl",
+    "display_name": "Elayis Tavşan",
+    "old_club_id": "biancoverde-reggio-emilia-it",
+    "new_club_id": "shoreham-tr",
+    "new_club_name": "Samsunspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "serdar-akkan-tr",
+    "display_name": "Samet Akaydin",
+    "old_club_id": "carwood-riverleigh-tr",
+    "new_club_id": "tayvakale-tr",
+    "new_club_name": "Trabzonspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "cyriel-nnadi-ng",
+    "display_name": "Chibuike Nwaiwu",
+    "old_club_id": "wugikadorf-ac-at",
+    "new_club_id": "tayvakale-tr",
+    "new_club_name": "Trabzonspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "fidel-br",
+    "display_name": "Fabinho",
+    "old_club_id": "al-ironwood-sa",
+    "new_club_id": "tayvakale-tr",
+    "new_club_name": "Trabzonspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "abdurrahim-sengezer-tr",
+    "display_name": "Aral Simsir",
+    "old_club_id": "fc-mepabaholm-dk",
+    "new_club_id": "tayvakale-tr",
+    "new_club_name": "Trabzonspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "muhammed-mercan-tr",
+    "display_name": "Metehan Mimaroğlu",
+    "old_club_id": "gesusozukale-tr",
+    "new_club_id": "tayvakale-tr",
+    "new_club_name": "Trabzonspor",
+    "league": "tur.1"
+  },
+  {
+    "id": "lawson-bush-us",
+    "display_name": "Luke Brennan",
+    "old_club_id": null,
+    "new_club_id": "averley-united-us",
+    "new_club_name": "Atlanta United",
+    "league": "usa.1"
+  },
+  {
+    "id": "quality-player-2a40ca77cc79627c-ve",
+    "display_name": "Santiago Pita",
+    "old_club_id": "cs-miramar-de-la-granada-ve",
+    "new_club_id": "averley-united-us",
+    "new_club_name": "Atlanta United",
+    "league": "usa.1"
+  },
+  {
+    "id": "shrek-schwenck-br",
+    "display_name": "Sergio Santos",
+    "old_club_id": "habury-dynamo-us",
+    "new_club_id": "averley-united-us",
+    "new_club_name": "Atlanta United",
+    "league": "usa.1"
+  },
+  {
+    "id": "christopher-reid-us",
+    "display_name": "Christian Ramirez",
+    "old_club_id": "la-gunusela-us",
+    "new_club_id": "averley-fc-us",
+    "new_club_name": "Austin",
+    "league": "usa.1"
+  },
+  {
+    "id": "brando-valdelamar-co",
+    "display_name": "Brayan Vera",
+    "old_club_id": null,
+    "new_club_id": "cf-morley-us",
+    "new_club_name": "CF Montréal",
+    "league": "usa.1"
+  },
+  {
+    "id": "brando-collazos-co",
+    "display_name": "Brayan Ceballos",
+    "old_club_id": "nubu-efone-us",
+    "new_club_id": "cf-morley-us",
+    "new_club_name": "CF Montréal",
+    "league": "usa.1"
+  },
+  {
+    "id": "wilfredo-chirinos-ve",
+    "display_name": "Wikelman Carmona",
+    "old_club_id": "romo-belmont-us",
+    "new_club_id": "cf-morley-us",
+    "new_club_name": "CF Montréal",
+    "league": "usa.1"
+  },
+  {
+    "id": "taha-murrell-us",
+    "display_name": "Tyler Miller",
+    "old_club_id": "vale-rovers-of-horwich-uk",
+    "new_club_id": "carwood-fc-us",
+    "new_club_name": "Charlotte",
+    "league": "usa.1"
+  },
+  {
+    "id": "dominik-svoboda-at",
+    "display_name": "David Schnegg",
+    "old_club_id": "d-c-united-us",
+    "new_club_id": "carwood-fc-us",
+    "new_club_name": "Charlotte",
+    "league": "usa.1"
+  },
+  {
+    "id": "haji-kelman-us",
+    "display_name": "Henry Kessler",
+    "old_club_id": "sa-linford-city-sc-us",
+    "new_club_id": "carwood-fc-us",
+    "new_club_name": "Charlotte",
+    "league": "usa.1"
+  },
+  {
+    "id": "lucas-de-la-taylor-us",
+    "display_name": "Luca de la Torre",
+    "old_club_id": "saka-dunmore-fc-us",
+    "new_club_id": "carwood-fc-us",
+    "new_club_name": "Charlotte",
+    "league": "usa.1"
+  },
+  {
+    "id": "jonathan-collodi-us",
+    "display_name": "Josh Cohen",
+    "old_club_id": "buenos-aires-sportivo-ar",
+    "new_club_id": "cekojeho-futuku-fc-us",
+    "new_club_name": "Chicago Fire",
+    "league": "usa.1"
+  },
+  {
+    "id": "august-silverholt-se",
+    "display_name": "Anton Salétros",
+    "old_club_id": "aik-se",
+    "new_club_id": "cekojeho-futuku-fc-us",
+    "new_club_name": "Chicago Fire",
+    "league": "usa.1"
+  },
+  {
+    "id": "jonathan-arriola-graffin-us",
+    "display_name": "Johan Gómez",
+    "old_club_id": "fc-braunschweig-de",
+    "new_club_id": "cekojeho-futuku-fc-us",
+    "new_club_name": "Chicago Fire",
+    "league": "usa.1"
+  },
+  {
+    "id": "lemi-waviro-es",
+    "display_name": "Loïc Williams",
+    "old_club_id": "granada-rojiblanco-es",
+    "new_club_id": "cehapapi-ropraja-us",
+    "new_club_name": "Colorado Rapids",
+    "league": "usa.1"
+  },
+  {
+    "id": "yannis-muro-fr",
+    "display_name": "Youssef Maziz",
+    "old_club_id": "oh-linford-be",
+    "new_club_id": "cehapapi-ropraja-us",
+    "new_club_name": "Colorado Rapids",
+    "league": "usa.1"
+  },
+  {
+    "id": "ishmael-sarpong-gh",
+    "display_name": "Ibrahim Sadiq",
+    "old_club_id": "az-nl",
+    "new_club_id": "cehapapi-ropraja-us",
+    "new_club_name": "Colorado Rapids",
+    "league": "usa.1"
+  },
+  {
+    "id": "mason-wright-uk",
+    "display_name": "Morgan Whittaker",
+    "old_club_id": "middlesbrough-civic-uk",
+    "new_club_id": "cehapapi-ropraja-us",
+    "new_club_name": "Colorado Rapids",
+    "league": "usa.1"
+  },
+  {
+    "id": "brandan-lima-us",
+    "display_name": "Brooks Lennon",
+    "old_club_id": "buenos-aires-sportivo-ar",
+    "new_club_id": "cinolibi-cufe-us",
+    "new_club_name": "Columbus Crew",
+    "league": "usa.1"
+  },
+  {
+    "id": "jhan-montanez-ve",
+    "display_name": "Josef Martínez",
+    "old_club_id": "sj-epiduport-us",
+    "new_club_id": "cinolibi-cufe-us",
+    "new_club_name": "Columbus Crew",
+    "league": "usa.1"
+  },
+  {
+    "id": "abdou-zegnoun-ma",
+    "display_name": "Anass Zaroury",
+    "old_club_id": "pulifuteas-gr",
+    "new_club_id": "cinolibi-cufe-us",
+    "new_club_name": "Columbus Crew",
+    "league": "usa.1"
+  },
+  {
+    "id": "asu-us",
+    "display_name": "Alex Bono",
+    "old_club_id": "nubu-efone-us",
+    "new_club_id": "d-c-united-us",
+    "new_club_name": "D.C. United",
+    "league": "usa.1"
+  },
+  {
+    "id": "sebastien-norris-us",
+    "display_name": "Sean Nealis",
+    "old_club_id": "romo-belmont-us",
+    "new_club_id": "d-c-united-us",
+    "new_club_name": "D.C. United",
+    "league": "usa.1"
+  },
+  {
+    "id": "alex-dobson-uk",
+    "display_name": "Andre Dozzell",
+    "old_club_id": "civic-united-of-portsmouth-uk",
+    "new_club_id": "d-c-united-us",
+    "new_club_name": "D.C. United",
+    "league": "usa.1"
+  },
+  {
+    "id": "giovanni-smith-us",
+    "display_name": "Gabriel Segal",
+    "old_club_id": "habury-dynamo-us",
+    "new_club_id": "d-c-united-us",
+    "new_club_name": "D.C. United",
+    "league": "usa.1"
+  },
+  {
+    "id": "kenny-schewe-us",
+    "display_name": "Kyle Smith",
+    "old_club_id": "obujuca-city-us",
+    "new_club_id": "fc-catokato-us",
+    "new_club_name": "FC Cincinnati",
+    "league": "usa.1"
+  },
+  {
+    "id": "taha-borden-us",
+    "display_name": "Tom Barlow",
+    "old_club_id": "cekojeho-futuku-fc-us",
+    "new_club_id": "fc-catokato-us",
+    "new_club_name": "FC Cincinnati",
+    "league": "usa.1"
+  },
+  {
+    "id": "kenny-floriani-us",
+    "display_name": "Kristian Fletcher",
+    "old_club_id": "d-c-united-us",
+    "new_club_id": "fc-catokato-us",
+    "new_club_name": "FC Cincinnati",
+    "league": "usa.1"
+  },
+  {
+    "id": "danrlei-br",
+    "display_name": "Daniel",
+    "old_club_id": "sj-epiduport-us",
+    "new_club_id": "fc-dunmore-us",
+    "new_club_name": "FC Dallas",
+    "league": "usa.1"
+  },
+  {
+    "id": "harry-jeremejeff-se",
+    "display_name": "Herman Johansson",
+    "old_club_id": "morley-aif-se",
+    "new_club_id": "fc-dunmore-us",
+    "new_club_name": "FC Dallas",
+    "league": "usa.1"
+  },
+  {
+    "id": "david-james-ng",
+    "display_name": "Daniel Job",
+    "old_club_id": "shoreham-08-no",
+    "new_club_id": "fc-dunmore-us",
+    "new_club_name": "FC Dallas",
+    "league": "usa.1"
+  },
+  {
+    "id": "biru-gisaldon-us",
+    "display_name": "Blake Gillingham",
+    "old_club_id": null,
+    "new_club_id": "habury-dynamo-us",
+    "new_club_name": "Houston Dynamo",
+    "league": "usa.1"
+  },
+  {
+    "id": "mauricio-sotelo-uy",
+    "display_name": "Marcelo Saracchi",
+    "old_club_id": "cascavel-sc",
+    "new_club_id": "habury-dynamo-us",
+    "new_club_name": "Houston Dynamo",
+    "league": "usa.1"
+  },
+  {
+    "id": "federico-noce-ar",
+    "display_name": "Franco Negri",
+    "old_club_id": "saka-dunmore-fc-us",
+    "new_club_id": "habury-dynamo-us",
+    "new_club_name": "Houston Dynamo",
+    "league": "usa.1"
+  },
+  {
+    "id": "isreal-aina-ng",
+    "display_name": "Ibrahim Aliyu",
+    "old_club_id": "cinolibi-cufe-us",
+    "new_club_id": "habury-dynamo-us",
+    "new_club_name": "Houston Dynamo",
+    "league": "usa.1"
+  },
+  {
+    "id": "duran-mckennie-us",
+    "display_name": "Duncan McGuire",
+    "old_club_id": "obujuca-city-us",
+    "new_club_id": "habury-dynamo-us",
+    "new_club_name": "Houston Dynamo",
+    "league": "usa.1"
+  },
+  {
+    "id": "lucas-boyd-us",
+    "display_name": "Luis Barraza",
+    "old_club_id": "d-c-united-us",
+    "new_club_id": "ibre-morley-cf-us",
+    "new_club_name": "Inter Miami CF",
+    "league": "usa.1"
+  },
+  {
+    "id": "dardo-arguello-ar",
+    "display_name": "David Ayala",
+    "old_club_id": "pobury-taseko-us",
+    "new_club_id": "ibre-morley-cf-us",
+    "new_club_name": "Inter Miami CF",
+    "league": "usa.1"
+  },
+  {
+    "id": "sahid-valero-ec",
+    "display_name": "Sergio Vásquez",
+    "old_club_id": "olivo-sc-ec",
+    "new_club_id": "lafc-us",
+    "new_club_name": "LAFC",
+    "league": "usa.1"
+  },
+  {
+    "id": "taha-berhalter-us",
+    "display_name": "Tyler Boyd",
+    "old_club_id": "newhaven-sc-us",
+    "new_club_id": "lafc-us",
+    "new_club_name": "LAFC",
+    "league": "usa.1"
+  },
+  {
+    "id": "dante-cano-us",
+    "display_name": "Drake Callender",
+    "old_club_id": "carwood-fc-us",
+    "new_club_id": "meavahu-united-us",
+    "new_club_name": "Minnesota United",
+    "league": "usa.1"
+  },
+  {
+    "id": "kenny-dwyer-us",
+    "display_name": "Kyle Duncan",
+    "old_club_id": "romo-belmont-us",
+    "new_club_id": "meavahu-united-us",
+    "new_club_name": "Minnesota United",
+    "league": "usa.1"
+  },
+  {
+    "id": "peyton-siebatcheu-us",
+    "display_name": "Peter Stroud",
+    "old_club_id": "romo-belmont-us",
+    "new_club_id": "meavahu-united-us",
+    "new_club_name": "Minnesota United",
+    "league": "usa.1"
+  },
+  {
+    "id": "tobias-cabrera-ar",
+    "display_name": "Tomás Chancalay",
+    "old_club_id": "nubu-efone-us",
+    "new_club_id": "meavahu-united-us",
+    "new_club_name": "Minnesota United",
+    "league": "usa.1"
+  },
+  {
+    "id": "magnus-mohallik-de",
+    "display_name": "Maurice Malone",
+    "old_club_id": "sk-siegach-gerach-at",
+    "new_club_id": "meavahu-united-us",
+    "new_club_name": "Minnesota United",
+    "league": "usa.1"
+  },
+  {
+    "id": "rokas-barraza-weah-us",
+    "display_name": "Reed Baker-Whiting",
+    "old_club_id": "sibury-fc-us",
+    "new_club_id": "newhaven-sc-us",
+    "new_club_name": "Nashville SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "tyler-williamson-us",
+    "display_name": "Thomas Williams",
+    "old_club_id": "obujuca-city-us",
+    "new_club_id": "newhaven-sc-us",
+    "new_club_name": "Nashville SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "cristobal-estigarribia-ar",
+    "display_name": "Cristian Espinoza",
+    "old_club_id": "sj-epiduport-us",
+    "new_club_id": "newhaven-sc-us",
+    "new_club_name": "Nashville SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "zach-young-us",
+    "display_name": "Zidane Yáñez",
+    "old_club_id": "nubu-yara-city-fc-us",
+    "new_club_id": "newhaven-sc-us",
+    "new_club_name": "Nashville SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "jorginho-wandschneider-pt",
+    "display_name": "Joshua Wynder",
+    "old_club_id": "seixal-tricolor-pt",
+    "new_club_id": "nubu-efone-us",
+    "new_club_name": "New England Revolution",
+    "league": "usa.1"
+  },
+  {
+    "id": "evan-kessler-us",
+    "display_name": "Ethan Kohler",
+    "old_club_id": "athletik-verl-de",
+    "new_club_id": "nubu-efone-us",
+    "new_club_name": "New England Revolution",
+    "league": "usa.1"
+  },
+  {
+    "id": "deibys-fontaine-uy",
+    "display_name": "Diego Fagúndez",
+    "old_club_id": "la-gunusela-us",
+    "new_club_id": "nubu-efone-us",
+    "new_club_name": "New England Revolution",
+    "league": "usa.1"
+  },
+  {
+    "id": "bryang-roberts-us",
+    "display_name": "Brooklyn Raines",
+    "old_club_id": "habury-dynamo-us",
+    "new_club_id": "nubu-efone-us",
+    "new_club_name": "New England Revolution",
+    "league": "usa.1"
+  },
+  {
+    "id": "giovanni-yanez-us",
+    "display_name": "Griffin Yow",
+    "old_club_id": "kvc-wageningen-be",
+    "new_club_id": "nubu-efone-us",
+    "new_club_name": "New England Revolution",
+    "league": "usa.1"
+  },
+  {
+    "id": "michael-murphy-us",
+    "display_name": "Matt Miazga",
+    "old_club_id": "fc-catokato-us",
+    "new_club_id": "nubu-yara-city-fc-us",
+    "new_club_name": "New York City",
+    "league": "usa.1"
+  },
+  {
+    "id": "kosta-toure-au",
+    "display_name": "Kai Trewin",
+    "old_club_id": "menebesa-city-au",
+    "new_club_id": "nubu-yara-city-fc-us",
+    "new_club_name": "New York City",
+    "league": "usa.1"
+  },
+  {
+    "id": "jaja-lorenzo-br",
+    "display_name": "João Loiola",
+    "old_club_id": "porto-alegre-colorado-br",
+    "new_club_id": "nubu-yara-city-fc-us",
+    "new_club_name": "New York City",
+    "league": "usa.1"
+  },
+  {
+    "id": "jackson-schulte-us",
+    "display_name": "James Sands",
+    "old_club_id": "grun-schwarz-hamburg-de",
+    "new_club_id": "nubu-yara-city-fc-us",
+    "new_club_name": "New York City",
+    "league": "usa.1"
+  },
+  {
+    "id": "giovanni-daguerre-us",
+    "display_name": "Griffin Dorsey",
+    "old_club_id": "habury-dynamo-us",
+    "new_club_id": "obujuca-city-us",
+    "new_club_name": "Orlando City SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "vladimir-novaes-br",
+    "display_name": "Vinícius Nogueira",
+    "old_club_id": "vasterdal-fairfield-no",
+    "new_club_id": "obujuca-city-us",
+    "new_club_name": "Orlando City SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "derek-downs-us",
+    "display_name": "Daryl Dike",
+    "old_club_id": "vale-town-of-west-bromwich-uk",
+    "new_club_id": "obujuca-city-us",
+    "new_club_name": "Orlando City SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "blake-brennan-us",
+    "display_name": "Brandon Bye",
+    "old_club_id": "nubu-efone-us",
+    "new_club_id": "pobury-taseko-us",
+    "new_club_name": "Portland Timbers",
+    "league": "usa.1"
+  },
+  {
+    "id": "aidan-bozinovski-au",
+    "display_name": "Alex Bonetig",
+    "old_club_id": "ws-wanderers-au",
+    "new_club_id": "pobury-taseko-us",
+    "new_club_name": "Portland Timbers",
+    "league": "usa.1"
+  },
+  {
+    "id": "cameron-bingham-us",
+    "display_name": "Cole Bassett",
+    "old_club_id": "cehapapi-ropraja-us",
+    "new_club_id": "pobury-taseko-us",
+    "new_club_name": "Portland Timbers",
+    "league": "usa.1"
+  },
+  {
+    "id": "vijink-nl",
+    "display_name": "Vincent Janssen",
+    "old_club_id": "rameer-amberley-fc-be",
+    "new_club_id": "pobury-taseko-us",
+    "new_club_name": "Portland Timbers",
+    "league": "usa.1"
+  },
+  {
+    "id": "indiana-mckenzie-us",
+    "display_name": "Ian Murphy",
+    "old_club_id": "cehapapi-ropraja-us",
+    "new_club_id": "saka-dunmore-fc-us",
+    "new_club_name": "San Diego",
+    "league": "usa.1"
+  },
+  {
+    "id": "giorgio-pitaluga-br",
+    "display_name": "Gabriel Pirani",
+    "old_club_id": "d-c-united-us",
+    "new_club_id": "saka-dunmore-fc-us",
+    "new_club_name": "San Diego",
+    "league": "usa.1"
+  },
+  {
+    "id": "folarin-musah-us",
+    "display_name": "Francesco Montali",
+    "old_club_id": null,
+    "new_club_id": "sj-epiduport-us",
+    "new_club_name": "San Jose Earthquakes",
+    "league": "usa.1"
+  },
+  {
+    "id": "emilio-lokotsch-de",
+    "display_name": "Eduard Löwen",
+    "old_club_id": "sa-linford-city-sc-us",
+    "new_club_id": "sj-epiduport-us",
+    "new_club_name": "San Jose Earthquakes",
+    "league": "usa.1"
+  },
+  {
+    "id": "quality-player-1ab67e1fd2be90c9-uk",
+    "display_name": "Ronaldo Vieira",
+    "old_club_id": "reading-albion-uk",
+    "new_club_id": "sj-epiduport-us",
+    "new_club_name": "San Jose Earthquakes",
+    "league": "usa.1"
+  },
+  {
+    "id": "lucas-james-au",
+    "display_name": "Luka Jovanovic",
+    "old_club_id": "amberley-united-au",
+    "new_club_id": "sj-epiduport-us",
+    "new_club_name": "San Jose Earthquakes",
+    "league": "usa.1"
+  },
+  {
+    "id": "erkin-korherr-at",
+    "display_name": "Emir Karic",
+    "old_club_id": "sk-siegach-gerach-at",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "evan-boyd-us",
+    "display_name": "Ethan Bartlow",
+    "old_club_id": "habury-dynamo-us",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "wil-morales-us",
+    "display_name": "Wyatt Meyer",
+    "old_club_id": "newhaven-sc-us",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "lars-jorgen-brondbo-johnsgard-no",
+    "display_name": "Lasse Berg Johnsen",
+    "old_club_id": "morley-ff-se",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "oliver-white-us",
+    "display_name": "Owen Wolff",
+    "old_club_id": "averley-fc-us",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "callum-harper-uk",
+    "display_name": "Calvin Harris",
+    "old_club_id": "cehapapi-ropraja-us",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "ricardo-rola-inacio-pt",
+    "display_name": "Rúben Ismael",
+    "old_club_id": "salvador-leao-clube-br",
+    "new_club_id": "sporting-kc-us",
+    "new_club_name": "Sporting Kansas City",
+    "league": "usa.1"
+  },
+  {
+    "id": "ricardo-sillas-br",
+    "display_name": "Rafael Santos",
+    "old_club_id": "cehapapi-ropraja-us",
+    "new_club_id": "sa-linford-city-sc-us",
+    "new_club_name": "St. Louis CITY SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "tanner-robinson-berchimas-us",
+    "display_name": "Tahir Reid-Brown",
+    "old_club_id": "obujuca-city-us",
+    "new_club_id": "sa-linford-city-sc-us",
+    "new_club_name": "St. Louis CITY SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "david-edwards-us",
+    "display_name": "Daniel Edelman",
+    "old_club_id": "romo-belmont-us",
+    "new_club_id": "sa-linford-city-sc-us",
+    "new_club_name": "St. Louis CITY SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "clement-holten-dk",
+    "display_name": "Carlo Holse",
+    "old_club_id": "shoreham-tr",
+    "new_club_id": "sa-linford-city-sc-us",
+    "new_club_name": "St. Louis CITY SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "rapha-ninho-br",
+    "display_name": "Rafael Navarro",
+    "old_club_id": "cehapapi-ropraja-us",
+    "new_club_id": "sa-linford-city-sc-us",
+    "new_club_name": "St. Louis CITY SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "daryl-dike-us",
+    "display_name": "Damion Downs",
+    "old_club_id": "southampton-united-uk",
+    "new_club_id": "sa-linford-city-sc-us",
+    "new_club_name": "St. Louis CITY SC",
+    "league": "usa.1"
+  },
+  {
+    "id": "wyatt-young-us",
+    "display_name": "William Yarbrough",
+    "old_club_id": "ibre-morley-cf-us",
+    "new_club_id": "tanakufo-fc-us",
+    "new_club_name": "Toronto",
+    "league": "usa.1"
+  },
+  {
+    "id": "wyatt-zalinsky-us",
+    "display_name": "Walker Zimmerman",
+    "old_club_id": "newhaven-sc-us",
+    "new_club_id": "tanakufo-fc-us",
+    "new_club_name": "Toronto",
+    "league": "usa.1"
+  },
+  {
+    "id": "noel-demirbay-de",
+    "display_name": "Niklas Dorsch",
+    "old_club_id": "adler-heidenheim-de",
+    "new_club_id": "tanakufo-fc-us",
+    "new_club_name": "Toronto",
+    "league": "usa.1"
+  },
+  {
+    "id": "lennon-mccann-sc",
+    "display_name": "Lewis Morgan",
+    "old_club_id": "romo-belmont-us",
+    "new_club_id": "tanakufo-fc-us",
+    "new_club_name": "Toronto",
+    "league": "usa.1"
+  },
+  {
+    "id": "jonathan-sands-us",
+    "display_name": "Josh Sargent",
+    "old_club_id": "norwich-rovers-uk",
+    "new_club_id": "tanakufo-fc-us",
+    "new_club_name": "Toronto",
+    "league": "usa.1"
+  },
+  {
+    "id": "oscar-lletget-us",
+    "display_name": "Oliver Larraz",
+    "old_club_id": "cehapapi-ropraja-us",
+    "new_club_id": "wituford-fc-us",
+    "new_club_name": "Vancouver Whitecaps",
+    "league": "usa.1"
+  },
+  {
+    "id": "santiago-rada-co",
+    "display_name": "Sebastián Ramírez",
+    "old_club_id": "formosa-fc-co",
+    "new_club_id": "wituford-fc-us",
+    "new_club_name": "Vancouver Whitecaps",
+    "league": "usa.1"
+  }
+]

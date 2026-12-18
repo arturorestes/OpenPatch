@@ -280,8 +280,56 @@ if (fs.existsSync(v096Path)) {
   }
 }
 
+// Apply v0.3.0 patches (14 club fixes, 47 new referees, 604 ESPN 2026 live transfers, 3,839 safe fictional filler removals)
+const v030Dir = `${DATA}/v030_patches`;
+let v030Transfers = 0, v030FillersRemoved = 0;
+if (fs.existsSync(`${v030Dir}/clubs_v030_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v030Dir}/clubs_v030_patch.json`, 'utf8'))) {
+    const name = cleanDisplay(x.real_name);
+    if (name) sqlLines.push(`UPDATE clubs SET name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`);
+  }
+}
+if (fs.existsSync(`${v030Dir}/referees_v030_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v030Dir}/referees_v030_patch.json`, 'utf8'))) {
+    const name = cleanDisplay(x.real_name);
+    if (name) { sqlLines.push(`UPDATE referees SET name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`); patchReferees++; }
+  }
+}
+if (fs.existsSync(`${v030Dir}/managers_v030_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v030Dir}/managers_v030_patch.json`, 'utf8'))) {
+    const name = cleanDisplay(x.real_name);
+    if (name) { sqlLines.push(`UPDATE managers SET display_name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`); patchManagers++; }
+  }
+}
+if (fs.existsSync(`${v030Dir}/transfers_v030_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v030Dir}/transfers_v030_patch.json`, 'utf8'))) {
+    if (x.id && x.new_club_id) {
+      sqlLines.push(`UPDATE players SET club_id = ${sqlStr(x.new_club_id)} WHERE id = ${sqlStr(x.id)};`);
+      v030Transfers++;
+    }
+  }
+}
+if (fs.existsSync(`${v030Dir}/fillers_v030_delete.json`)) {
+  const childTables = [
+    'player_secondary_positions', 'club_lineup', 'club_bench',
+    'player_specialties', 'player_specialty_progress', 'player_market_values',
+    'player_market_value_history', 'player_season_stats', 'player_events',
+    'player_transfer_history', 'player_knowledge', 'player_suspensions',
+    'player_training_focus', 'player_monthly_snapshots', 'player_scouting_snapshots',
+    'player_transfer_assessment_snapshots'
+  ];
+  for (const fl of JSON.parse(fs.readFileSync(`${v030Dir}/fillers_v030_delete.json`, 'utf8'))) {
+    for (const tbl of childTables) {
+      sqlLines.push(`DELETE FROM ${tbl} WHERE player_id = ${sqlStr(fl.id)};`);
+    }
+    sqlLines.push(`DELETE FROM players WHERE id = ${sqlStr(fl.id)};`);
+    v030FillersRemoved++;
+  }
+}
+
 sqlLines.push('COMMIT;');
 sqlLines.push('PRAGMA foreign_keys = ON;');
+sqlLines.push('VACUUM;');
 
 const sqlFile = `${OUT}/apply_updates.sql`;
 fs.writeFileSync(sqlFile, sqlLines.join('\n'), 'utf8');

@@ -62,3 +62,12 @@
   - **Escudos de clubes transparentes:** `1.348 / 1.353` (99,6%) → **`1.353 / 1.353` (100% — 0 faltantes!)**
   - **Pacote atualizado:** `D:\Users\artur.feijo\Documents\OpenPatch v0.1 Beta.fsim` (126,19 MB | `clubs: 1353`, `stadiums: 1280`, `nations: 204`, `sponsors: 138`, `competitions: 105`, `players: 25923`, `managers: 629`, `referees: 331` | `sha256:cd775257e6fdb200e5bd15623f252494b67d9f2a0ef8791479b88beaf9fd3e71`).
 - **Próximo foco (Prioridade B):** Ampliar nomes reais faltantes de técnicos (restam 335) e árbitros (restam 939) via Wikidata/Transfermarkt/REEP com unicidade estrita 1-para-1 (e, opcionalmente, corrigir em conjunto os pares clube+escudo listados na auditoria).
+
+
+## 2026-12-18 (Parte 4) — OpenPatch v0.3 Beta (604 Transferências 2026 + Limpeza de Fillers + 47 Árbitros + 14 Clubes/Escudos)
+- **Transferências ao vivo 2026 (ESPN Soccer Public JSON API):** **604 transferências** aplicadas em 208 clubes de 12 ligas (`bra.1`, `bra.2`, `arg.1`, `eng.1`, `esp.1`, `ita.1`, `ger.1`, `fra.1`, `por.1`, `ned.1`, `tur.1`, `usa.1`), validadas por `(nome + data de nascimento)` exatos.
+- **Limpeza de jogadores fictícios (`quality-player-*`):** **3.839** jogadores fictícios removidos com segurança (clubes que já tinham 20+ jogadores reais + agentes livres), eliminando jogadores aleatórios de todos os clubes grandes e reduzindo `database.db` para **47,09 MB** (`49.377.280` bytes — bem abaixo do limite de 50 MB do validador da comunidade).
+- **Clubes + Escudos transparentes:** 14 clubes corrigidos e 13 escudos transparentes atualizados (`América-RN`, `CSA`, `ASA`, `Vasco-AC`, `CSE`, `Falcon`, `Madureira`, `America-RJ`, `Capital-DF`, `Deportes Limache`, `Motagua`, `Real Tomayapo`, `Angostura`, `Yaracuyanos`).
+- **Árbitros (Transfermarkt R2 `games.csv.gz`):** **+47 novos árbitros reais** (agora **864** reais, incluindo Felix Zwayer, Guillermo Cuadra Fernández, Mateu Lahoz, Bastien Dechepy, etc.).
+- **Faces UEFA/BeSoccer:** verificado que 3.493/3.501 jogadores com IDs UEFA/BeSoccer no REEP já tinham face de estúdio; +1 face UEFA adicionada (`25.922` faces limpas após remoção de 2 órfãs de fillers).
+- **Integridade:** `PRAGMA integrity_check = ok`, `PRAGMA foreign_key_check = 0`, 0 duplicatas em todas as tabelas, `VACUUM;` permanente no `apply_updates_to_db.mjs`.

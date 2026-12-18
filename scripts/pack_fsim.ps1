@@ -1,7 +1,8 @@
 param(
-  [string]$OutFsim = "D:\Users\artur.feijo\Documents\OpenPatch v0.1 Beta.fsim",
+  [string]$OutFsim = "D:\Users\artur.feijo\Documents\OpenPatch-1.0.1.fsim",
   [string]$DisplayName = "OpenPatch",
-  [string]$Version = "0.1.0-beta",
+  [string]$Version = "1.0.1",
+  [int]$Revision = 2,
   [string]$AssetCategories = "clubs,competitions,sponsors,nations,stadiums,players,managers,referees"
 )
 
@@ -21,7 +22,7 @@ $manifest = [ordered]@{
   database_schema_version = 160
   content_hash = "sha256:$hash"
   package_id = $pkgId
-  revision = 1
+  revision = $Revision
   for_package = $null
   author = "arturorestes"
   description = "OpenPatch - Projeto aberto da comunidade com base de dados real atualizada e graficos leves padronizados em WebP"

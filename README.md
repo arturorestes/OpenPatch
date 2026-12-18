@@ -2,8 +2,8 @@
 
 **OpenPatch** é um projeto aberto e colaborativo da comunidade para o jogo **FootSim**, focado em oferecer uma base de dados real fiel, gráficos leves padronizados em `.webp` e integridade técnica rigorosa (zero duplicatas, zero arquivos corrompidos).
 
-> **Versão atual:** `v0.2 Beta` (`OpenPatch-0.2.0.fsim`, 126,19 MB)
-> **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 01/12/2026)
+> **Versão atual:** `v0.3 Beta` (`OpenPatch-0.3.0.fsim`, ~124 MB, `database.db` = 47,09 MB)
+> **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 2026)
 
 ---
 
