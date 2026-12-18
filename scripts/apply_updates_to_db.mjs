@@ -259,6 +259,27 @@ if (fs.existsSync(`${v095Dir}/referees_v095_patch.json`)) {
   }
 }
 
+// Apply v0.9.6 Priority E name quality audit fixes
+const v096Path = `${DATA}/v096_patches/priority_e_audit_patch.json`;
+if (fs.existsSync(v096Path)) {
+  const p = JSON.parse(fs.readFileSync(v096Path, 'utf8'));
+  for (const x of (p.clubs || [])) {
+    const name = cleanDisplay(x.real_name);
+    if (!name) continue;
+    sqlLines.push(`UPDATE clubs SET name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`);
+  }
+  for (const x of (p.stadiums || [])) {
+    const name = cleanDisplay(x.real_name);
+    if (!name) continue;
+    sqlLines.push(`UPDATE stadiums SET name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`);
+  }
+  for (const x of (p.players || [])) {
+    const name = cleanDisplay(x.real_name);
+    if (!name) continue;
+    sqlLines.push(`UPDATE players SET display_name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`);
+  }
+}
+
 sqlLines.push('COMMIT;');
 sqlLines.push('PRAGMA foreign_keys = ON;');
 

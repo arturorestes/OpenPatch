@@ -1,0 +1,39 @@
+{
+  "clubs": [
+    { "id": "granada-sc-ec", "real_name": "Gualaceo S.C.", "reason": "Was 'Bolivia national football team'; crest and squad are Gualaceo S.C." },
+    { "id": "papeete-rouge-pf", "real_name": "Tahiti United", "reason": "Was \"2025 OFC Women's Champions League\"; coach Samuel Garcia and squad are Tahiti United" },
+    { "id": "deportivo-ronda-zarco-ve", "real_name": "Deportivo Anzoátegui B", "reason": "Fix unclosed quote in 'Deportivo Anzoátegui Sport Club \"B'" },
+    { "id": "deportivo-laguna-ve", "real_name": "Deportivo Lara", "reason": "Strip legal prefix 'Asociación Civil '" },
+    { "id": "morada-de-gravata-ve", "real_name": "Mineros de Guayana", "reason": "Strip legal prefix 'Asociación Civil Club Deportivo '" },
+    { "id": "currais-novos-alvinegro-br", "real_name": "Potyguar Seridoense", "reason": "Clean display name from 'Associação Cultural e Desportiva Potyguar Seridoense'" },
+    { "id": "campina-grande-nacional-br", "real_name": "Campinense", "reason": "Was 'Campina Grande'; founded 1915, Amigão, black/red, no crest yet" },
+    { "id": "atletico-nossa-senhora-da-gloria-br", "real_name": "Atlético Gloriense", "reason": "Was 'Paracuru Atlético Clube'; Nossa Senhora da Glória SE, founded 2008, no crest yet" },
+    { "id": "nacional-de-vila-velha-br", "real_name": "Capixaba", "reason": "Was 'Vila Velha Tritões' (wrong sport); founded 1917, sky blue/pink, no crest yet" },
+    { "id": "tricolor-do-planalto-br", "real_name": "Passo Fundo", "reason": "Was 'Vila Planalto'; Passo Fundo RS, Vermelhão da Serra, red/white, no crest yet" },
+    { "id": "tricolor-de-neropolis-br", "real_name": "Centro Oeste", "reason": "Was 'Itauçu'; Nerópolis GO, Jaime Guerra, founded 2009, no crest yet" },
+    { "id": "verde-del-valle-hn", "real_name": "C.D. Marathón", "reason": "Was 'Valle'; San Pedro Sula, Francisco Morazán, founded 1925, green/red, no crest yet" },
+    { "id": "vila-palm-vu", "real_name": "Vanuatu United", "reason": "Was unrenamed 'Vila Palm'; Port-Vila, founded 2025, green/gold, coach Albert Riera, no crest yet" }
+  ],
+  "stadiums": [
+    { "id": "dourado-stadium-uy", "real_name": "Estadio Jardines del Hipódromo", "reason": "Was garbled 'harwood 6417' (Danubio FC, Montevideo)" },
+    { "id": "horizonte-stadium-cl", "real_name": "Estadio Huachipato-CAP Acero", "reason": "Was garbled 'club real pollin estadio' (Huachipato, Talcahuano)" },
+    { "id": "wurzburg-stadion-de", "real_name": "Flyeralarm Arena", "reason": "Normalize leading lowercase capitalization" },
+    { "id": "caldeirao-municipal-de-anapolis-br", "real_name": "Estádio Jonas Duarte", "reason": "Was wrong stadium 'Estádio Rei Pelé' for Anápolis/Anapolina" },
+    { "id": "arena-popular-de-catalao-br", "real_name": "Estádio Genervino da Fonseca", "reason": "Was wrong stadium 'Estádio Willie Davids' for CRAC (Catalão)" },
+    { "id": "caldeirao-municipal-de-betim-br", "real_name": "Arena Vera Cruz", "reason": "Was wrong stadium 'Estádio Brinco de Ouro' for Betim Futebol" },
+    { "id": "parque-municipal-de-sao-jose-dos-pinhais-br", "real_name": "Estádio do Pinhão", "reason": "Was wrong stadium 'Estádio Passo D'Areia' for São Joseense" },
+    { "id": "parque-municipal-de-palmeira-dos-indios-br", "real_name": "Estádio Juca Sampaio", "reason": "Was wrong stadium 'Estádio Erich George' for Palmeira dos Índios" },
+    { "id": "arena-nacional-de-arapiraca-br", "real_name": "Estádio Coaracy da Mata Fonseca", "reason": "Was wrong stadium 'Estádio José de Melo' for Arapiraca" },
+    { "id": "dorado-corvacho-stadium-cl", "real_name": "Estadio Ester Roa Rebolledo", "reason": "Was Santiago stadium 'Julio Martínez Prádanos National Stadium' for Concepción" },
+    { "id": "leones-capitalinos-arena-hn", "real_name": "Estadio Nacional Chelato Uclés", "reason": "Was Guatemalan 'Estadio Aurora' for Tegucigalpa (Olimpia/Motagua)" },
+    { "id": "azul-capital-arena-mx", "real_name": "Estadio Ciudad de los Deportes", "reason": "Was Puebla's 'Estadio Cuauhtémoc' for Mexico City (Cruz Azul/América)" },
+    { "id": "fc-cajueiro-stadium-pe", "real_name": "Estadio Héroes de San Ramón", "reason": "Was Sullana's 'Estadio Campeones del 36' for Cajamarca (FC Cajamarca/UTC)" },
+    { "id": "club-atletico-buenavista-stadium-ve", "real_name": "Estadio Agustín Tovar", "reason": "Was Caracas's 'Brígido Iriarte Stadium' for Barinas" }
+  ],
+  "players": [
+    { "id": "jaja-guty-choco-tiririca-nascimento-guerreiro-br", "real_name": "João Guilherme Gadu", "reason": "Fix unclosed quote in 'João Guilherme Cosendey Teixeira Norões \"Gadu'" },
+    { "id": "renan-de-pirata-schwenck-neres-br", "real_name": "Ryan Negueba", "reason": "Fix unclosed quote in 'Ryan De Paula Santos \"Negueba'" },
+    { "id": "gean-alifi-mascarenhas-galego-br", "real_name": "Gustavo Guru", "reason": "Fix unclosed quote in 'Gustavo Amaro Machado \"Guru'" },
+    { "id": "gean-soriano-do-empereur-serra-tabata-br", "real_name": "Gustavo Tapioca", "reason": "Fix unclosed quote in 'Gustavo Silva do Espirito Santo \"Tapioca'" }
+  ]
+}

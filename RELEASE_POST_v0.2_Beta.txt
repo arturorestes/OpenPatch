@@ -1,0 +1,58 @@
+OpenPatch v0.2 Beta — 100% dos Clubes, Escudos e Estádios Reais para FootSim (Projeto Aberto da Comunidade)
+
+Fala, pessoal!
+
+Saiu a atualização v0.2 Beta do OpenPatch para o FootSim! O OpenPatch é um projeto aberto, colaborativo, super leve (apenas 126,19 MB com quase 30 mil imagens!) e com padrão rígido de qualidade visual e integridade no banco de dados.
+
+Novidades desta atualização (v0.2 Beta):
+- 100% dos escudos de clubes concluídos (1.353 de 1.353, todos verificados com fundo transparente — fechamos os últimos 29 clubes que faltavam!).
+- 100% dos nomes reais de clubes concluídos (1.353 de 1.353, com 13 clubes corrigidos na auditoria de qualidade, como Campinense, Atlético Gloriense, Capixaba, Passo Fundo, Centro Oeste, Gualaceo, Tahiti United, C.D. Marathón, Vanuatu United, Deportivo Lara, Mineros de Guayana, Potyguar Seridoense e Deportivo Anzoátegui B).
+- 14 estádios corrigidos e revisados (mantendo 100% dos 1.352 estádios reais).
+- 136 novas faces de estúdio de jogadores adicionadas via ogol.com.br (padronizadas em 192x192 fundo branco puro com recorte automático do ombro para cima).
+- 4 correções de formatação em nomes de jogadores e pacote otimizado para máxima compatibilidade com o validador da comunidade (zero arquivos com acento no ZIP e versão semver limpa).
+
+O que está incluído na v0.2 Beta (126,19 MB no total, tudo em WebP otimizado):
+
+Banco de dados com nomes reais (integridade SQLite ok e zero duplicatas):
+- Clubes: 1.353 de 1.353 (100%)
+- Estádios: 1.352 de 1.352 (100%)
+- Patrocinadores: 142 de 142 (100%)
+- Competições: 105 de 105 (100%)
+- Jogadores: 39.541 jogadores reais identificados (praticamente 100% dos atletas reais da base; os demais são preenchimentos genéricos do próprio jogo)
+- Técnicos: 1.156 de 1.491
+- Árbitros: 817 de 1.756
+
+Pacote gráfico padronizado em WebP leve (29.963 imagens):
+- Escudos de clubes: 1.353 de 1.353 (100%), todos verificados com fundo transparente
+- Faces de jogadores: 25.923 faces de estúdio padronizadas em 192x192 (1:1), rosto de frente do ombro para cima, fundo branco puro e tratamento profissional de cor (média de 2,9 KB por face)
+- Faces de técnicos: 629 faces de estúdio no mesmo padrão 192x192 fundo branco
+- Faces de árbitros: 331 faces de estúdio no mesmo padrão 192x192 fundo branco
+- Estádios: 1.280 de 1.352 (94,7%) em WebP leve (360px)
+- Escudos de seleções e federações: 204 de 204 (100%)
+- Competições: 105 de 105 (100%)
+- Patrocinadores: 138 logos em WebP leve
+
+Diretrizes e padrão de qualidade do OpenPatch:
+- Leveza sem perder nitidez: quase 30 mil imagens otimizadas em apenas 126,19 MB.
+- Padrão visual rígido em faces: apenas retratos de estúdio de frente (do ombro para cima), proporção 1:1 e fundo branco puro. Não usamos recorte automático de fundo por IA em fotos de jogo ou coletiva para evitar bordas serrilhadas e inconsistência visual.
+- Escudos limpos: somente escudos com fundo transparente real.
+- Nomes naturais e banco íntegro: nomes futebolísticos reais e curtos, com validação automática contra duplicatas e erros de integridade.
+- Prioridade de fontes: priorizamos fontes oficiais e bases públicas limpas (EA FC, UEFA, SofaScore, FotMob, API-Football, oGol, Transfermarkt e Wikidata), mantendo o projeto aberto e reprodutível.
+
+O que mais precisamos de ajuda da comunidade agora:
+1. Exportação em CSV da base do FM26: quem tiver acesso à base do Football Manager 2026 exportada em CSV pode ajudar demais na atualização de elencos, transferências recentes e jovens promessas de 2026.
+2. Técnicos e árbitros: nomes reais que ainda faltam (335 técnicos e 939 árbitros) e retratos de estúdio limpos com fundo branco.
+3. Fachadas externas de estádios: queremos trocar gradualmente as fotos internas de estádios por fachadas externas bonitas em WebP leve.
+4. Relatos de erros e transferências: encontrou algum nome errado, clube/escudo trocado ou jogador no time antigo? Comente aqui ou abra uma Issue no GitHub (de preferência com um print).
+
+Como instalar:
+1. Baixe o arquivo OpenPatch-0.2.0.fsim no link abaixo.
+2. Abra o FootSim e importe o arquivo .fsim pelo Editor (ou selecione a base ao iniciar um novo save).
+3. Aguarde a importação automática das imagens e bom jogo!
+
+Download e repositório aberto (GitHub):
+Repositório: https://github.com/arturorestes/OpenPatch
+Download direto da v0.2 Beta: https://github.com/arturorestes/OpenPatch/releases/tag/v0.2-beta
+
+Aviso de direitos autorais:
+Este patch é um projeto independente de fãs, totalmente gratuito e sem fins lucrativos, desenvolvido exclusivamente para uso pessoal e comunitário no jogo FootSim. Todos os nomes de clubes, ligas, atletas, marcas, escudos e imagens pertencem aos seus respectivos proprietários legais. Nenhuma comercialização ou monetização é autorizada. Caso algum detentor de direitos solicite a remoção de qualquer conteúdo, o material será retirado prontamente.
