@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { execFileSync, execFile } from 'child_process';
 import { promisify } from 'util';
 
@@ -10,6 +11,7 @@ const BASE_DB = `${ROOT}/data/base.db`;
 const PL_DIR = `${ROOT}/assets/players_ea`;
 const MG_DIR = `${ROOT}/assets/managers_studio`;
 const TMP = `${ROOT}/data/tmp_ogol`;
+const TRIED_FILE = `${ROOT}/data/ogol_tried.json`;
 fs.mkdirSync(TMP, { recursive: true });
 
 const SQLITE3 = 'H:/msys64/ucrt64/bin/sqlite3.exe';
@@ -17,8 +19,25 @@ const FFMPEG = 'C:/Users/artur.feijo/AppData/Local/Microsoft/WinGet/Links/ffmpeg
 const CWEBP = 'H:/msys64/ucrt64/bin/cwebp.exe';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
-const MAX_PLAYERS = parseInt(process.argv[2] || '1000', 10);
-const MAX_MANAGERS = parseInt(process.argv[3] || '550', 10);
+const MAX_PLAYERS = parseInt(process.argv[2] || '500', 10);
+const MAX_MANAGERS = parseInt(process.argv[3] || '200', 10);
+
+function norm(s) {
+  return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function nameMatchesPage(personName, html) {
+  const titleMatch = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]?.replace(/<[^>]+>/g, ' ') ||
+    html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '';
+  const pageNorm = norm(titleMatch);
+  if (!pageNorm) return false;
+  const pToks = norm(personName).split(' ').filter(t => t.length >= 2);
+  if (pToks.length === 0) return false;
+  if (pToks.length === 1) return pageNorm.split(' ').includes(pToks[0]);
+  const hits = pToks.filter(t => pageNorm.includes(t));
+  return hits.length >= Math.min(2, pToks.length);
+}
 
 function q(db, sql) {
   return JSON.parse(execFileSync(SQLITE3, ['-json', db, sql], { encoding: 'utf8', maxBuffer: 128 * 1024 * 1024 }));
@@ -40,29 +59,25 @@ async function isCleanWhiteStudio(filePath) {
   } catch { return false; }
 }
 
-async function detectWaistUp(filePath) {
-  // Check if bottom-middle rows (y=13..15, x=4..11) have jersey/arms filling bottom, and head is small (top 40%)
-  // On ogol.com.br/img/jogadores/new/ (500x500 waist-up shots), cropping top 66% produces ideal head-and-shoulders 1:1
+function getDimensions(filePath) {
   try {
-    const { stdout } = await execFileAsync(
-      FFMPEG, ['-loglevel', 'error', '-i', filePath, '-vf', 'scale=16:16', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-'],
-      { encoding: 'buffer', maxBuffer: 64 * 1024 }
-    );
-    // Check side margins at mid-height (y=6..8, x=2 and x=13): if BOTH are white, the person is narrower (waist-up / arms further down)
-    let sideWhite = 0;
-    for (const y of [5, 6, 7]) {
-      for (const x of [1, 2, 13, 14]) {
-        const i = (y * 16 + x) * 4;
-        const r = stdout[i], g = stdout[i + 1], b = stdout[i + 2], a = stdout[i + 3];
-        if (a < 40 || (r > 230 && g > 230 && b > 230)) sideWhite++;
-      }
-    }
-    return sideWhite >= 8;
-  } catch { return true; }
+    execFileSync(FFMPEG, ['-i', filePath], { stdio: ['ignore', 'pipe', 'pipe'] });
+  } catch (e) {
+    const err = (e.stderr || '').toString();
+    const m = err.match(/,\s*(\d{2,4})x(\d{2,4})[\s,]/);
+    if (m) return { w: Number(m[1]), h: Number(m[2]) };
+  }
+  return null;
+}
+
+function shouldCropWaistUp(imgUrl, filePath) {
+  if (/\/img\/(?:jogadores|treinadores)\/new\//i.test(imgUrl)) return true;
+  const dim = getDimensions(filePath);
+  return !!(dim && dim.h > dim.w * 1.15);
 }
 
 async function fetchOgolFace(person, isManager, outPath, tag) {
-  const searchUrl = `https://www.ogol.com.br/search.php?inputString=${encodeURIComponent(person.display_name)}`;
+  const searchUrl = `https://www.ogol.com.br/search.php?inputString=${encodeURIComponent(person.display_name)}&searchdb=1`;
   let html = '', finalUrl = '';
   try {
     const r = await fetch(searchUrl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(12000) });
@@ -89,6 +104,9 @@ async function fetchOgolFace(person, isManager, outPath, tag) {
   // Verify male gender if present
   if (/"gender"\s*:\s*"Feminino"/i.test(html)) return 'miss';
 
+  // Verify name matches target page
+  if (!nameMatchesPage(person.display_name, html)) return 'miss';
+
   // Verify DOB (exact for players; within ±1 year for managers due to FootSim manager DOB offset)
   const dobMatch = html.match(/\b((?:19|20)\d\d-\d\d-\d\d)\b/);
   if (!dobMatch || !person.birth_date) return 'miss';
@@ -100,8 +118,13 @@ async function fetchOgolFace(person, isManager, outPath, tag) {
     if (Math.abs(y1 - y2) > 1) return 'miss';
   }
 
-  // Extract og:image
-  const ogImg = html.match(/property="og:image"\s+content="([^"]+)"/i)?.[1];
+  // Extract og:image or direct treinador/jogador portrait
+  let ogImg = html.match(/property="og:image"\s+content="([^"]+)"/i)?.[1] || '';
+  if (!ogImg || /default|sem_foto|no_photo|ogol_share|logo/i.test(ogImg)) {
+    if (isManager) {
+      ogImg = html.match(/(?:https?:)?\/\/[^"'\s>]+\/img\/treinadores\/[^"'\s>]+\.(?:jpg|jpeg|png|webp)/i)?.[0] || '';
+    }
+  }
   if (!ogImg || /default|sem_foto|no_photo|ogol_share|logo/i.test(ogImg)) return 'miss';
   if (!/\/img\/(?:jogadores|treinadores)/i.test(ogImg)) return 'miss';
 
@@ -122,9 +145,9 @@ async function fetchOgolFace(person, isManager, outPath, tag) {
 
   try {
     if (!(await isCleanWhiteStudio(tmpIn))) return 'non_studio';
-    const waistUp = await detectWaistUp(tmpIn);
+    const waistUp = shouldCropWaistUp(imgUrl, tmpIn);
     const cropExpr = waistUp
-      ? "crop=min(iw\\,ih*0.60):ih*0.60:(iw-min(iw\\,ih*0.60))/2:0,"
+      ? "crop=min(iw\\,ih*0.64):ih*0.64:(iw-min(iw\\,ih*0.64))/2:0,"
       : "";
     const filter = [
       "color=c=white:s=192x192[bg]",
@@ -142,9 +165,10 @@ async function fetchOgolFace(person, isManager, outPath, tag) {
   }
 }
 
-async function runBatch(list, isManager, outDir, label) {
+async function runBatch(list, isManager, outDir, label, triedSet) {
   console.log(`\n=== oGol Batch: ${label} (${list.length} targets) ===`);
   let ok = 0, miss = 0, nonStudio = 0, rlCount = 0, idx = 0;
+  const addedPaths = [];
   const t0 = Date.now();
 
   async function worker(wid) {
@@ -153,14 +177,15 @@ async function runBatch(list, isManager, outDir, label) {
       const i = idx++;
       if (i >= list.length) break;
       const p = list[i];
-      const st = await fetchOgolFace(p, isManager, path.join(outDir, `${p.id}.webp`), `${label}_${wid}_${i}`);
-      if (st === 'ok') ok++;
-      else if (st === 'non_studio') nonStudio++;
+      const outPath = path.join(outDir, `${p.id}.webp`);
+      const st = await fetchOgolFace(p, isManager, outPath, `${label}_${wid}_${i}`);
+      if (st === 'ok') { ok++; addedPaths.push(outPath); triedSet.add(`${label}:${p.id}`); }
+      else if (st === 'non_studio') { nonStudio++; triedSet.add(`${label}:${p.id}`); }
       else if (st === 'ratelimit') { rlCount++; await new Promise(r => setTimeout(r, 3000)); }
-      else miss++;
+      else { miss++; triedSet.add(`${label}:${p.id}`); }
 
       const done = ok + miss + nonStudio;
-      if (done % 100 === 0 || done === list.length) {
+      if (done % 50 === 0 || done === list.length) {
         const el = ((Date.now() - t0) / 1000).toFixed(1);
         console.log(`  [${label}] ${done}/${list.length} (${el}s) | +${ok} added | non_studio=${nonStudio} | miss=${miss} | rl=${rlCount}`);
       }
@@ -170,32 +195,57 @@ async function runBatch(list, isManager, outDir, label) {
 
   await Promise.all(Array.from({ length: 4 }, (_, k) => worker(k + 1)));
   console.log(`Finished ${label}: +${ok} added, ${nonStudio} non-studio rejected, ${miss} miss, ${rlCount} rate-limits.`);
-  return ok;
+  return { ok, addedPaths };
+}
+
+function purgeDuplicatePlaceholders(dir, addedPaths) {
+  const counts = new Map();
+  for (const f of fs.readdirSync(dir)) {
+    if (!f.endsWith('.webp')) continue;
+    const p = path.join(dir, f);
+    const h = crypto.createHash('md5').update(fs.readFileSync(p)).digest('hex');
+    if (!counts.has(h)) counts.set(h, []);
+    counts.get(h).push(p);
+  }
+  const addedSet = new Set(addedPaths);
+  let purged = 0;
+  for (const [h, files] of counts) {
+    if (files.length >= 5) {
+      for (const p of files) {
+        if (addedSet.has(p)) {
+          fs.unlinkSync(p);
+          purged++;
+        }
+      }
+    }
+  }
+  return purged;
 }
 
 async function main() {
+  const triedList = fs.existsSync(TRIED_FILE) ? JSON.parse(fs.readFileSync(TRIED_FILE, 'utf8')) : [];
+  const triedSet = new Set(triedList);
+
   const baseMgrs = new Map(q(BASE_DB, 'SELECT id, display_name FROM managers;').map(m => [m.id, m.display_name]));
   const haveMgrs = new Set(fs.readdirSync(MG_DIR).filter(f => f.endsWith('.webp')).map(f => f.replace('.webp', '')));
   const mgrTargets = q(DB, 'SELECT id, display_name, birth_date FROM managers WHERE birth_date IS NOT NULL ORDER BY reputation DESC;')
-    .filter(m => baseMgrs.get(m.id) !== m.display_name && !haveMgrs.has(m.id))
+    .filter(m => baseMgrs.get(m.id) !== m.display_name && !haveMgrs.has(m.id) && !triedSet.has(`managers:${m.id}`))
     .slice(0, MAX_MANAGERS);
 
   const basePls = new Map(q(BASE_DB, 'SELECT id, display_name FROM players;').map(p => [p.id, p.display_name]));
   const havePls = new Set(fs.readdirSync(PL_DIR).filter(f => f.endsWith('.webp')).map(f => f.replace('.webp', '')));
   const plTargets = q(DB, 'SELECT id, display_name, birth_date FROM players WHERE birth_date IS NOT NULL ORDER BY current_ability DESC;')
-    .filter(p => basePls.get(p.id) !== p.display_name && !havePls.has(p.id))
+    .filter(p => basePls.get(p.id) !== p.display_name && !havePls.has(p.id) && !triedSet.has(`players:${p.id}`))
     .slice(0, MAX_PLAYERS);
 
-  // Ensure Claudio Giardino is included in the batch if he's missing a face!
-  const claudio = q(DB, "SELECT id, display_name, birth_date FROM players WHERE display_name LIKE '%Claudio Giardino%';")
-    .filter(p => !havePls.has(p.id));
-  for (const c of claudio) {
-    if (!plTargets.some(x => x.id === c.id)) plTargets.unshift(c);
-  }
+  const mRes = await runBatch(mgrTargets, true, MG_DIR, 'managers', triedSet);
+  const pRes = await runBatch(plTargets, false, PL_DIR, 'players', triedSet);
 
-  const mAdded = await runBatch(mgrTargets, true, MG_DIR, 'managers');
-  const pAdded = await runBatch(plTargets, false, PL_DIR, 'players');
-  console.log(`\n=== OGOL TOTAL ADDED: +${mAdded} managers, +${pAdded} players ===`);
+  const mPurged = purgeDuplicatePlaceholders(MG_DIR, mRes.addedPaths);
+  const pPurged = purgeDuplicatePlaceholders(PL_DIR, pRes.addedPaths);
+  fs.writeFileSync(TRIED_FILE, JSON.stringify([...triedSet]), 'utf8');
+
+  console.log(`\n=== OGOL TOTAL ADDED: +${mRes.ok - mPurged} managers (purged=${mPurged}), +${pRes.ok - pPurged} players (purged=${pPurged}) ===`);
 }
 
 main().catch(console.error);

@@ -71,3 +71,19 @@
 - **Árbitros (Transfermarkt R2 `games.csv.gz`):** **+47 novos árbitros reais** (agora **864** reais, incluindo Felix Zwayer, Guillermo Cuadra Fernández, Mateu Lahoz, Bastien Dechepy, etc.).
 - **Faces UEFA/BeSoccer:** verificado que 3.493/3.501 jogadores com IDs UEFA/BeSoccer no REEP já tinham face de estúdio; +1 face UEFA adicionada (`25.922` faces limpas após remoção de 2 órfãs de fillers).
 - **Integridade:** `PRAGMA integrity_check = ok`, `PRAGMA foreign_key_check = 0`, 0 duplicatas em todas as tabelas, `VACUUM;` permanente no `apply_updates_to_db.mjs`.
+
+## 2026-12-19 — OpenPatch v0.3.1 (Bloco B: Faces Limpas de Estúdio — Jogadores e Técnicos)
+- **Melhorias no `scripts/fetch_ogol_faces.mjs`:**
+  - Adicionado cache persistente `data/ogol_tried.json` para não reconsultar alvos já verificados em execuções futuras.
+  - Adicionada validação estrita do nome na página (`<h1>`/`<title>`) e extração direta de `/img/treinadores/` (já que páginas `/treinador/` no oGol usam `og:image` padrão).
+  - Ajustado recorte `crop=0.64` apenas para retratos cintura-acima (`/img/*/new/` ou `h > w * 1.15`), evitando corte de queixo em fotos 1:1 já fechadas (removido 1 caso de corte fechado `bartolome-fuente-ar.webp`).
+- **Faces adicionadas e validadas (`192×192`, `#FFFFFF`, `cwebp -q 75 -m 6`):**
+  - **Técnicos (+36):** +18 via `ogol.com.br` (`6` + `12` em dois lotes de 527 alvos) e +18 via chaves REEP (`FotMob` / `API-Football` / `SofaScore`, incluindo `Erik ten Hag`, `Igor Tudor`, `Domenico Tedesco`, `Fernando Diniz`, `Leonardo Jardim`, `Martín Anselmi`, `Ole Werner`, `Pierre Sage`, `Carlos Cuesta`, etc.).
+  - **Jogadores (+41 líquidos):** +4 líquidos via `ogol.com.br` (lote de 500 alvos) e +37 líquidos via chaves REEP (`FotMob` / `API-Football` / `SofaScore`, após purgar 25 placeholders cinza repetidos do FotMob detectados por MD5 `71fcf92ea8462e3bfa4f672819269e55`).
+- **Métricas antes → depois:**
+  - **Faces de jogadores (estúdio 192×192):** `25.922` → **`25.963`** (`+41`, `0` órfãs, `0` placeholders MD5 >= 5).
+  - **Faces de técnicos (estúdio 192×192):** `629` → **`665`** (`+36`, `0` órfãs, `0` placeholders MD5 >= 5).
+  - **Faces de árbitros (estúdio 192×192):** `331` (mantido).
+  - **Banco de dados (`out/database.db`):** `49.377.280` bytes (`47,09 MB` < 50 MB), `PRAGMA integrity_check = ok`, `PRAGMA foreign_key_check = 0`, `0` duplicatas em `clubs`, `players`, `managers` e `referees`, `0` códigos `Q...` indevidos, `0` WebP corrompidos/truncados/animados.
+  - **Pacote gerado (`pack_fsim_native.mjs`):** `D:\Users\artur.feijo\Documents\OpenPatch-0.3.1.fsim` (`125,03 MB` | `version: 0.3.1`, `revision: 4` | `30.043` entradas | `sha256:c2faac068616decea119cc5e0cff73777cf1a9f61364dbca58d844d208e93e10`).
+- **Próximo foco (Bloco A / D):** Conferir transferências 2026 nas ligas restantes da ESPN (`bel.1`, `mex.1`, `col.1`, `chi.1`, `uru.1`) ou fechar os 70 estádios sem foto + substituir lote de ~30 fotos internas por vistas aéreas/fachadas externas (`360×240`).
