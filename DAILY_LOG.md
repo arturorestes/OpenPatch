@@ -87,3 +87,9 @@
   - **Banco de dados (`out/database.db`):** `49.377.280` bytes (`47,09 MB` < 50 MB), `PRAGMA integrity_check = ok`, `PRAGMA foreign_key_check = 0`, `0` duplicatas em `clubs`, `players`, `managers` e `referees`, `0` códigos `Q...` indevidos, `0` WebP corrompidos/truncados/animados.
   - **Pacote gerado (`pack_fsim_native.mjs`):** `D:\Users\artur.feijo\Documents\OpenPatch-0.3.1.fsim` (`125,03 MB` | `version: 0.3.1`, `revision: 4` | `30.043` entradas | `sha256:c2faac068616decea119cc5e0cff73777cf1a9f61364dbca58d844d208e93e10`).
 - **Próximo foco (Bloco A / D):** Conferir transferências 2026 nas ligas restantes da ESPN (`bel.1`, `mex.1`, `col.1`, `chi.1`, `uru.1`) ou fechar os 70 estádios sem foto + substituir lote de ~30 fotos internas por vistas aéreas/fachadas externas (`360×240`).
+
+
+## 2026-12-19 (Parte 2) — OpenPatch v0.4.0 Beta (+989 Jovens Promessas do FM27 + Conversor Aberto FM27 -> FootSim)
+- **Conversor aberto (`tools/fm27_to_footsim.mjs` + `tools/fm27_add_youngsters.mjs`):** construído a partir da base FM27 CSV compartilhada por **Jadir Júnior** (`521.500` jogadores, `100.432` clubes).
+- **Novos jovens promessas inseridos (`data/v040_patches/fm27_youngsters_insert.json`):** **+989 jovens reais (2006–2010)** distribuídos em **351 clubes** (incluindo **198 jovens brasileiros**, além de wonderkids como Max Dowman, Reggie Walsh, Dastan Satpayev, Jayden Danns, Harry Gray, Jeremy Monga, Divine Mukasa, Cavan Sullivan, Toni Fernández, Eduardo Pape, etc.), com atributos, CA e `projection_peak` calibrados para a escala 0–100 do FootSim e dupla proteção anti-duplicata.
+- **Métricas finais v0.4.0:** `total_players = 44.241`, `database.db = 47,82 MB` (`50.139.136` bytes < 50 MB), `PRAGMA integrity_check = ok`, `PRAGMA foreign_key_check = 0`, `0` duplicatas em `clubs`, `players`, `managers` e `referees`, `OpenPatch-0.4.0.fsim` (`version: 0.4.0`, `revision: 5`).

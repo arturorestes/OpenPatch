@@ -1,0 +1,27 @@
+OpenPatch v0.4.0 Beta — 989 Jovens Promessas do FM27 (incluindo 198 Joias Brasileiras!) + Conversor Aberto FM27 -> FootSim
+
+Fala, pessoal!
+
+Saiu a OpenPatch v0.4.0 Beta para o FootSim! Usando a base completa do FM27 compartilhada gentilmente pelo Jadir Júnior e o nosso novo conversor aberto no GitHub, trouxemos quase 1.000 jovens promessas reais (nascidos entre 2006 e 2010) que ainda não existiam na base do FootSim, com atributos, posições, CA e potencial (PA) calibrados diretamente para a escala do jogo!
+
+Novidades da OpenPatch v0.4.0 Beta:
+- +989 jovens promessas reais do FM27 inseridos em 351 clubes (nascidos de 2006 a 2010, todos verificados com dupla proteção anti-duplicata e atributos calibrados para a escala 0-100 do FootSim), incluindo 198 jovens brasileiros!
+- Destaques entre os novos wonderkids adicionados: Max Dowman (Arsenal, 2009), Reggie Walsh (Chelsea, 2008), Dastan Satpayev (Chelsea, 2008), Jayden Danns (Liverpool, 2006), Harry Gray (Leeds, 2008), Jeremy Monga (Man City, 2009), Divine Mukasa (Man City, 2007), Cavan Sullivan (Philadelphia Union, 2009), Toni Fernández (Barcelona, 2008), Eduardo Pape (Cruzeiro, 2009), Saba Kharebashvili, Jofre Torrents, Jan Virgili, entre centenas de outros jovens da América do Sul e Europa!
+- Novo script aberto tools/fm27_add_youngsters.mjs publicado no GitHub para a comunidade expandir e recalibrar promessas a cada novo update do FM27.
+- Mantém 100% das melhorias anteriores: 11.919 contratos atualizados via FM27, 604 transferências 2026 via ESPN API, 3.839 fillers fictícios removidos dos clubes grandes, 149 estádios no novo padrão aéreo/fachada 360x240, 100% dos 1.353 clubes e escudos transparentes, 100% dos 1.352 estádios, 25.963 faces de jogadores, 665 faces de técnicos e 331 faces de árbitros.
+- Integridade total: database.db compactado em 47,82 MB (abaixo do limite de 50 MB), 0 duplicatas em todas as tabelas, 0 erros de chave estrangeira e pacote completo com apenas ~125 MB em WebP leve.
+
+Como instalar:
+1. Baixe o arquivo OpenPatch-0.4.0.fsim no link abaixo.
+2. Abra o FootSim e importe o arquivo .fsim pelo Editor (ou selecione a base ao iniciar um novo save).
+3. Aguarde a importação automática das imagens e bom jogo!
+
+Download e repositório aberto (GitHub):
+Repositório e conversores FM27: https://github.com/arturorestes/OpenPatch
+Release v0.4.0 Beta (mais recente): https://github.com/arturorestes/OpenPatch/releases/tag/v0.4-beta
+
+Agradecimentos:
+Mais uma vez, muito obrigado ao Jadir Júnior pelo envio da base completa do FM27 em CSV e pela ideia do conversor comunitário, e a todos da comunidade FootSim que estão apoiando o OpenPatch!
+
+Aviso de direitos autorais:
+Este patch é um projeto independente de fãs, totalmente gratuito e sem fins lucrativos, desenvolvido exclusivamente para uso pessoal e comunitário no jogo FootSim. Todos os nomes de clubes, ligas, atletas, marcas, escudos e imagens pertencem aos seus respectivos proprietários legais. Nenhuma comercialização ou monetização é autorizada. Caso algum detentor de direitos solicite a remoção de qualquer conteúdo, o material será retirado prontamente.

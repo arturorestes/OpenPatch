@@ -343,6 +343,27 @@ if (fs.existsSync(`${v031Dir}/fm27_contracts_patch.json`)) {
   }
 }
 
+// Apply v0.4.0 FM27 youngsters insertion (989 calibrated real prospects, 0 duplicates)
+const v040YoungstersPath = `${DATA}/v040_patches/fm27_youngsters_insert.json`;
+if (fs.existsSync(v040YoungstersPath)) {
+  const sqlVal = (v) => (v === null || v === undefined) ? 'NULL' : (typeof v === 'number' ? String(v) : sqlStr(String(v)));
+  const cols = [
+    'id', 'display_name', 'birth_date', 'nation_id', 'current_ability',
+    'primary_position_id', 'primary_effectiveness', 'preferred_foot',
+    'attr_goalkeeping', 'attr_tackling', 'attr_physical', 'attr_positioning',
+    'attr_pace', 'attr_passing', 'attr_technique', 'attr_finishing',
+    'club_id', 'contract_salary', 'contract_end_date', 'reputation',
+    'photo', 'f_id',
+    'attr_gk_reflexes', 'attr_gk_positioning', 'attr_gk_handling',
+    'attr_gk_agility', 'attr_gk_command', 'attr_gk_distribution',
+    'height_cm', 'weight_kg', 'projection_peak', 'face_recipe'
+  ];
+  for (const row of JSON.parse(fs.readFileSync(v040YoungstersPath, 'utf8'))) {
+    const vals = cols.map(c => sqlVal(row[c])).join(', ');
+    sqlLines.push(`INSERT OR IGNORE INTO players (${cols.join(', ')}) VALUES (${vals});`);
+  }
+}
+
 sqlLines.push('COMMIT;');
 sqlLines.push('PRAGMA foreign_keys = ON;');
 sqlLines.push('VACUUM;');
