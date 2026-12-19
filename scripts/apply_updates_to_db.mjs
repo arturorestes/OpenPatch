@@ -327,6 +327,22 @@ if (fs.existsSync(`${v030Dir}/fillers_v030_delete.json`)) {
   }
 }
 
+// Apply v0.3.1 FM27 converter patches (names + contract_end_date)
+const v031Dir = `${DATA}/v031_patches`;
+if (fs.existsSync(`${v031Dir}/fm27_names_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v031Dir}/fm27_names_patch.json`, 'utf8'))) {
+    const name = cleanDisplay(x.real_name);
+    if (name) { sqlLines.push(`UPDATE players SET display_name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`); patchPlayers++; }
+  }
+}
+if (fs.existsSync(`${v031Dir}/fm27_contracts_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v031Dir}/fm27_contracts_patch.json`, 'utf8'))) {
+    if (x.id && x.contract_end_date) {
+      sqlLines.push(`UPDATE players SET contract_end_date = ${sqlStr(x.contract_end_date)} WHERE id = ${sqlStr(x.id)};`);
+    }
+  }
+}
+
 sqlLines.push('COMMIT;');
 sqlLines.push('PRAGMA foreign_keys = ON;');
 sqlLines.push('VACUUM;');
