@@ -2,12 +2,12 @@
 
 **OpenPatch** é um projeto aberto e colaborativo da comunidade para o jogo **FootSim**, focado em oferecer uma base de dados real fiel, gráficos leves padronizados em `.webp` e integridade técnica rigorosa (zero duplicatas, zero arquivos corrompidos).
 
-> **Versão atual:** `v0.3.1` (`OpenPatch-0.3.1.fsim`, 125,03 MB, `database.db` = 47,09 MB)
+> **Versão atual:** `v0.4.1` (`OpenPatch-0.4.1.fsim`, 130,62 MB, `database.db` = 48,59 MB)
 > **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 2026)
 
 ---
 
-## O que está incluído na v0.3.1
+## O que está incluído na v0.4.1
 
 ### Banco de Dados (nomes reais — 0 duplicatas)
 | Categoria | Nomes Reais | Cobertura |
@@ -16,18 +16,18 @@
 | **Estádios** | **1.352 / 1.352** | **100%** |
 | **Patrocinadores** | **142 / 142** | **100%** |
 | **Competições** | **105 / 105** | **100%** |
-| **Jogadores** | **39.541 / 43.252** | **91,4%*** |
-| **Técnicos** | **1.156 / 1.491** | 77,5% |
-| **Árbitros** | **864 / 1.756** | 49,2% |
+| **Jogadores** | **42.355 / 45.203** | **93,7%*** |
+| **Técnicos** | **1.234 / 1.491** | **82,8%** |
+| **Árbitros** | **949 / 1.756** | **54,0%** |
 
-*\*3.839 preenchimentos genéricos (`quality-player-*`) sem face em clubes completos e agentes livres já foram removidos com segurança.*
+*\*Inclui jovens promessas e atletas reais adicionados do FM27; preenchimentos genéricos (`quality-player-*`) sem face em clubes completos e agentes livres já foram removidos com segurança.*
 
-### Pacote Gráfico (`.webp` leves e padronizados — 30.041 arquivos)
+### Pacote Gráfico (`.webp` leves e padronizados — 31.467 arquivos)
 - **Escudos de clubes:** **1.353 / 1.353 (100%!)** — todos verificados com fundo transparente
-- **Faces de jogadores:** **25.963** (padrão estúdio `192×192` 1:1, fundo branco puro `#FFFFFF`, tratamento de cor profissional, média de ~2,9 KB por face)
+- **Faces de jogadores:** **27.323** (padrão estúdio `192×192` 1:1, fundo branco puro `#FFFFFF`, tratamento de cor profissional, média de ~2,9 KB por face)
 - **Faces de técnicos:** **665** (mesmo padrão estúdio `192×192` fundo branco)
 - **Faces de árbitros:** **331** (mesmo padrão estúdio `192×192` fundo branco)
-- **Estádios:** **1.282 / 1.352** (94,8% — `360px` WebP leve)
+- **Estádios:** **1.348 / 1.352** (99,7% — `360px` WebP leve)
 - **Escudos de seleções/federações:** **204 / 204 (100%)**
 - **Patrocinadores:** **138** (ASCII-safe para compatibilidade total com validadores)
 - **Competições:** **105 / 105 (100%)**
@@ -36,9 +36,9 @@
 
 ## Como instalar
 
-1. Acesse a aba **[Releases](../../releases)** e baixe o arquivo `OpenPatch-0.3.1.fsim`.
+1. Acesse a aba **[Releases](../../releases)** e baixe o arquivo `OpenPatch-0.4.1.fsim`.
 2. Abra o **FootSim**, vá em **Editor** → **Importar `.fsim`** (ou selecione a base comunitária ao criar um novo save).
-3. Selecione `OpenPatch-0.3.1.fsim` e aguarde a importação automática dos gráficos.
+3. Selecione `OpenPatch-0.4.1.fsim` e aguarde a importação automática dos gráficos.
 
 ---
 

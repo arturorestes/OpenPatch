@@ -1,0 +1,512 @@
+[
+  {
+    "id": "pier-dobboletta-ar",
+    "real_name": "Pablo Dóvalo",
+    "nation_id": "ar",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "alexi-maria-ar",
+    "real_name": "Andrés Merlos",
+    "nation_id": "ar",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "aaron-parassole-ar",
+    "real_name": "Ariel Penel",
+    "nation_id": "ar",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "dean-eames-au",
+    "real_name": "Daniel Elder",
+    "nation_id": "au",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "andrey-gonzales-schwenck-br",
+    "real_name": "Alex Gomes Stefano",
+    "nation_id": "br",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "alex-rangel-co",
+    "real_name": "Andrés Rojas",
+    "nation_id": "co",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "mario-bazzoli-de",
+    "real_name": "Michael Bacher",
+    "nation_id": "de",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "faride-brdar-de",
+    "real_name": "Franz Bokop",
+    "nation_id": "de",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "lauri-ebnoutalib-de",
+    "real_name": "Lars Erbst",
+    "nation_id": "de",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "cayan-busch-de",
+    "real_name": "Cristian Ballweg",
+    "nation_id": "de",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "chido-berthelsen-dk",
+    "real_name": "Christian Berthel",
+    "nation_id": "dk",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "michel-mayenda-es",
+    "real_name": "Mohamed Massat",
+    "nation_id": "es",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "sacha-langlade-fr",
+    "real_name": "Stéphane Lannoy",
+    "nation_id": "fr",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "samir-mila-fr",
+    "real_name": "Sébastien Moreira",
+    "nation_id": "fr",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "boubakary-corneillie-fr",
+    "real_name": "Bastien Courbet",
+    "nation_id": "fr",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "gerald-slootweg-nl",
+    "real_name": "Gerbert Stegeman",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "yousri-kraaij-nl",
+    "real_name": "Youri Kuipers",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "sefanja-bouvy-nl",
+    "real_name": "Stijn Berben",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "mikah-atikallah-nl",
+    "real_name": "Marouan Achammachi",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "senna-hall-nl",
+    "real_name": "Sander Huijs",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "keziah-macedo-nl",
+    "real_name": "Koen Molenaar",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "sanyika-denee-nl",
+    "real_name": "Sam Dröge",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "jazzy-veltman-nl",
+    "real_name": "Jerome Vries",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "nesher-hecke-nl",
+    "real_name": "Nicholas Henon",
+    "nation_id": "nl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "jasper-heggem-no",
+    "real_name": "Jörgen Haugen",
+    "nation_id": "no",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "jordan-pitan-pl",
+    "real_name": "Jaroslaw Przybyl",
+    "nation_id": "pl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "kajetan-augustyniak-pl",
+    "real_name": "Karol Arys",
+    "nation_id": "pl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "maik-kun-pl",
+    "real_name": "Marcin Kochanek",
+    "nation_id": "pl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "piotr-glowinski-pl",
+    "real_name": "Patryk Gryckiewicz",
+    "nation_id": "pl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "grzegorz-kopacz-pl",
+    "real_name": "Grzegorz Kawalko",
+    "nation_id": "pl",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "rony-loureiro-pt",
+    "real_name": "Rui Lima",
+    "nation_id": "pt",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "dario-ganchas-pt",
+    "real_name": "Dinis Gorjão",
+    "nation_id": "pt",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "al-amara-choco-ro",
+    "real_name": "Adrian Cojocaru",
+    "nation_id": "ro",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "ruan-vlietinck-ro",
+    "real_name": "Rares Vidican",
+    "nation_id": "ro",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "akram-baffoe-sa",
+    "real_name": "Abdulsamad Bakri",
+    "nation_id": "sa",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "jay-polworth-sc",
+    "real_name": "Jordan Paterson",
+    "nation_id": "sc",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "anthony-tiffoney-sc",
+    "real_name": "Andy Taylor",
+    "nation_id": "sc",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "joe-schellhas-se",
+    "real_name": "Joakim Sars",
+    "nation_id": "se",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "armani-watters-uk",
+    "real_name": "Andy Woolmer",
+    "nation_id": "uk",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "purrington-hall-uk",
+    "real_name": "Paul Howard",
+    "nation_id": "uk",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "emmanuel-brady-uk",
+    "real_name": "Elliot Bell",
+    "nation_id": "uk",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "luca-dawson-uk",
+    "real_name": "Leigh Doughty",
+    "nation_id": "uk",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "keshi-sass-uk",
+    "real_name": "Keith Stroud",
+    "nation_id": "uk",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "chituru-placias-us",
+    "real_name": "Chris Penso",
+    "nation_id": "us",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "femi-berhalter-us",
+    "real_name": "Fotis Bazakos",
+    "nation_id": "us",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "damion-fry-us",
+    "real_name": "Drew Fischer",
+    "nation_id": "us",
+    "source": "tm_r2_games"
+  },
+  {
+    "id": "dario-adrian-ar",
+    "real_name": "Diego Abal",
+    "nation_id": "ar",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "giovani-recalde-ar",
+    "real_name": "Gustavo Rossi",
+    "nation_id": "ar",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "alex-shillington-au",
+    "real_name": "Anton Shchetinin",
+    "nation_id": "au",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "jellert-emmelen-nguetsop-be",
+    "real_name": "Jérôme Efong Nzolo",
+    "nation_id": "be",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "gerson-vera-bo",
+    "real_name": "Gery Vargas",
+    "nation_id": "bo",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "mayquinho-gutieri-br",
+    "real_name": "Marcelo van Gasse",
+    "nation_id": "br",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "reis-breno-br",
+    "real_name": "Roberto Braatz",
+    "nation_id": "br",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "binho-brischke-br",
+    "real_name": "Bruno Boschilia",
+    "nation_id": "br",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "lorran-guaruja-br",
+    "real_name": "Leonardo Gaciba",
+    "nation_id": "br",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "ryan-fuzato-br",
+    "real_name": "Rodrigo Figueiredo",
+    "nation_id": "br",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "frey-paternina-co",
+    "real_name": "Francisco Peñuela",
+    "nation_id": "co",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "ivan-mina-co",
+    "real_name": "Imer Machado",
+    "nation_id": "co",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "tarik-mause-de",
+    "real_name": "Thomas Metzen",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "nnamdi-gayret-de",
+    "real_name": "Norbert Grudzinski",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "jan-hawryluk-de",
+    "real_name": "Justin Hasmann",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "mohammad-gernhardt-de",
+    "real_name": "Marcel Göpferich",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "patrick-wahl-de",
+    "real_name": "Pascal Wien",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "seymour-stefaniak-de",
+    "real_name": "Stefan Schempershauwe",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "marlon-herrmann-de",
+    "real_name": "Markus Häcker",
+    "nation_id": "de",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "adul-altafuya-ec",
+    "real_name": "Augusto Aragón",
+    "nation_id": "ec",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "wesley-lacombe-fr",
+    "real_name": "William Lavis",
+    "nation_id": "fr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "loick-camelo-fr",
+    "real_name": "Laurent Coniglio",
+    "nation_id": "fr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "gauthier-pajot-fr",
+    "real_name": "Gwenaël Pasqualotti",
+    "nation_id": "fr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "elies-bodiger-fr",
+    "real_name": "Edgar Barenton",
+    "nation_id": "fr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "randal-landre-fr",
+    "real_name": "Ronan Leaustic",
+    "nation_id": "fr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "argyris-triantafyllou-gr",
+    "real_name": "Athanasios Tzilos",
+    "nation_id": "gr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "dino-vuskovic-hr",
+    "real_name": "Domagoj Vučkov",
+    "nation_id": "hr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "alessio-calo-it",
+    "real_name": "Angelo Cervellera",
+    "nation_id": "it",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "khoa-devine-yengi-kr",
+    "real_name": "Kim Dae-yong",
+    "nation_id": "kr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "tymoteusz-matysek-pl",
+    "real_name": "Tomasz Musiał",
+    "nation_id": "pl",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "manolo-beyaz-ro",
+    "real_name": "Marcel Bîrsan",
+    "nation_id": "ro",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "cleyton-biraghi-ro",
+    "real_name": "Cristian Balaj",
+    "nation_id": "ro",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "alibek-eile-se",
+    "real_name": "Andreas Ekberg",
+    "nation_id": "se",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "cenk-altintas-tr",
+    "real_name": "Caner Ak",
+    "nation_id": "tr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "onur-coskun-tr",
+    "real_name": "Özkan Çeliker",
+    "nation_id": "tr",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "oleksandr-kostenko-ua",
+    "real_name": "Oleksandr Kovalenko",
+    "nation_id": "ua",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "ishe-maddison-uk",
+    "real_name": "Ian McNabb",
+    "nation_id": "uk",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "eddie-neil-uk",
+    "real_name": "Euan Norris",
+    "nation_id": "uk",
+    "source": "wikidata_q859528"
+  },
+  {
+    "id": "nathaniel-warren-uk",
+    "real_name": "Nick Walsh",
+    "nation_id": "uk",
+    "source": "wikidata_q859528"
+  }
+]

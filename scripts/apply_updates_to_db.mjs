@@ -343,8 +343,32 @@ if (fs.existsSync(`${v031Dir}/fm27_contracts_patch.json`)) {
   }
 }
 
-// Apply v0.4.0 FM27 youngsters insertion (989 calibrated real prospects, 0 duplicates)
-const v040YoungstersPath = `${DATA}/v040_patches/fm27_youngsters_insert.json`;
+// Apply v0.4.0 FM27 full expansion (transfers + 2,800 real players + extra filler replacements)
+const v040Dir = `${DATA}/v040_patches`;
+if (fs.existsSync(`${v040Dir}/fm27_transfers_v040_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v040Dir}/fm27_transfers_v040_patch.json`, 'utf8'))) {
+    if (x.id && x.new_club_id) {
+      sqlLines.push(`UPDATE players SET club_id = ${sqlStr(x.new_club_id)} WHERE id = ${sqlStr(x.id)};`);
+    }
+  }
+}
+if (fs.existsSync(`${v040Dir}/extra_fillers_v040_delete.json`)) {
+  const childTables = [
+    'player_secondary_positions', 'club_lineup', 'club_bench',
+    'player_specialties', 'player_specialty_progress', 'player_market_values',
+    'player_market_value_history', 'player_season_stats', 'player_events',
+    'player_transfer_history', 'player_knowledge', 'player_suspensions',
+    'player_training_focus', 'player_monthly_snapshots', 'player_scouting_snapshots',
+    'player_transfer_assessment_snapshots'
+  ];
+  for (const fl of JSON.parse(fs.readFileSync(`${v040Dir}/extra_fillers_v040_delete.json`, 'utf8'))) {
+    for (const tbl of childTables) {
+      sqlLines.push(`DELETE FROM ${tbl} WHERE player_id = ${sqlStr(fl.id)};`);
+    }
+    sqlLines.push(`DELETE FROM players WHERE id = ${sqlStr(fl.id)};`);
+  }
+}
+const v040YoungstersPath = `${v040Dir}/fm27_youngsters_insert.json`;
 if (fs.existsSync(v040YoungstersPath)) {
   const sqlVal = (v) => (v === null || v === undefined) ? 'NULL' : (typeof v === 'number' ? String(v) : sqlStr(String(v)));
   const cols = [
@@ -361,6 +385,21 @@ if (fs.existsSync(v040YoungstersPath)) {
   for (const row of JSON.parse(fs.readFileSync(v040YoungstersPath, 'utf8'))) {
     const vals = cols.map(c => sqlVal(row[c])).join(', ');
     sqlLines.push(`INSERT OR IGNORE INTO players (${cols.join(', ')}) VALUES (${vals});`);
+  }
+}
+
+// Apply v0.4.1 Bloco C officials expansion (TM R2 + verified Wikidata P286/Q859528)
+const v041Dir = `${DATA}/v041_patches`;
+if (fs.existsSync(`${v041Dir}/managers_v041_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v041Dir}/managers_v041_patch.json`, 'utf8'))) {
+    const name = cleanDisplay(x.real_name);
+    if (name) { sqlLines.push(`UPDATE managers SET display_name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`); patchManagers++; }
+  }
+}
+if (fs.existsSync(`${v041Dir}/referees_v041_patch.json`)) {
+  for (const x of JSON.parse(fs.readFileSync(`${v041Dir}/referees_v041_patch.json`, 'utf8'))) {
+    const name = cleanDisplay(x.real_name);
+    if (name) { sqlLines.push(`UPDATE referees SET name = ${sqlStr(name)} WHERE id = ${sqlStr(x.id)};`); patchReferees++; }
   }
 }
 

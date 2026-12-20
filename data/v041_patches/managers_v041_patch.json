@@ -1,0 +1,470 @@
+[
+  {
+    "id": "alexandar-bacher-at",
+    "real_name": "Johannes Hoff Thorup",
+    "club": "Rapid Vienna",
+    "source": "tm_r2(2026-05-17)"
+  },
+  {
+    "id": "aleksandar-baidoo-at",
+    "real_name": "Michael Köllner",
+    "club": "FC Blau-Weiss Linz",
+    "source": "tm_r2(2026-05-16)"
+  },
+  {
+    "id": "anthony-barrie-au",
+    "real_name": "Airton Andrioli",
+    "club": "Adelaide United",
+    "source": "tm_r2(2026-04-26)"
+  },
+  {
+    "id": "aziz-badolato-au",
+    "real_name": "Steve Corica",
+    "club": "Auckland",
+    "source": "tm_r2(2026-04-26)"
+  },
+  {
+    "id": "aiden-botic-au",
+    "real_name": "Chris Greenacre",
+    "club": "Wellington Phoenix",
+    "source": "tm_r2(2026-04-24)"
+  },
+  {
+    "id": "austin-bertolissio-au",
+    "real_name": "Arthur Diles",
+    "club": "Melbourne Victory",
+    "source": "tm_r2(2026-04-25)"
+  },
+  {
+    "id": "antonee-bosnjak-au",
+    "real_name": "Warren Moon",
+    "club": "Central Coast Mariners",
+    "source": "tm_r2(2026-04-25)"
+  },
+  {
+    "id": "axel-boonen-be",
+    "real_name": "Lars Friis",
+    "club": "Cercle Brugge",
+    "source": "tm_r2(2026-05-09)"
+  },
+  {
+    "id": "anouar-bakayoko-be",
+    "real_name": "Ivan Leko",
+    "club": "Club Brugge KV",
+    "source": "tm_r2(2026-03-22)"
+  },
+  {
+    "id": "amin-busi-be",
+    "real_name": "Yannick Ferrera",
+    "club": "FCV Dender EH",
+    "source": "tm_r2(2026-05-09)"
+  },
+  {
+    "id": "axl-bakkali-be",
+    "real_name": "Felice Mazzù",
+    "club": "Oud-Heverlee Leuven",
+    "source": "tm_r2(2026-03-22)"
+  },
+  {
+    "id": "amine-boahene-be",
+    "real_name": "Jérémy Taravel",
+    "club": "RSC Anderlecht",
+    "source": "tm_r2(2026-03-22)"
+  },
+  {
+    "id": "alberto-bello-co",
+    "real_name": "Leonel Álvarez",
+    "club": "Atlético Bucaramanga",
+    "source": "tm_r2(2025-11-14)"
+  },
+  {
+    "id": "alan-batalla-co",
+    "real_name": "Francisco López",
+    "club": "Independiente Santa Fe",
+    "source": "tm_r2(2025-11-14)"
+  },
+  {
+    "id": "alfredo-brochero-co",
+    "real_name": "Daniel Gómez",
+    "club": "Internacional de Bogotá",
+    "source": "tm_r2(2025-11-12)"
+  },
+  {
+    "id": "alexandro-batioja-co",
+    "real_name": "Alfredo Arias",
+    "club": "Junior FC",
+    "source": "tm_r2(2025-11-14)"
+  },
+  {
+    "id": "ansgar-baku-de",
+    "real_name": "Christian Eichner",
+    "club": "Karlsruher SC",
+    "source": "tm_r2(2025-10-28)"
+  },
+  {
+    "id": "ansgar-beifus-de",
+    "real_name": "Uwe Rösler",
+    "club": "VfL Bochum",
+    "source": "tm_r2(2025-12-03)"
+  },
+  {
+    "id": "angelino-benavides-es",
+    "real_name": "Luis Miguel Ramis",
+    "club": "Burgos CF",
+    "source": "tm_r2(2026-01-15)"
+  },
+  {
+    "id": "alejandro-burgering-kr",
+    "real_name": "Jung-yong Chung",
+    "club": "Jeonbuk Hyundai Motors",
+    "source": "tm_r2(2026-07-04)"
+  },
+  {
+    "id": "aime-brugge-nl",
+    "real_name": "Jeroen Rijsdijk",
+    "club": "Almere City",
+    "source": "tm_r2(2026-01-14)"
+  },
+  {
+    "id": "alex-bergtop-nl",
+    "real_name": "Jurgen Seegers",
+    "club": "Helmond Sport",
+    "source": "tm_r2(2025-10-28)"
+  },
+  {
+    "id": "aime-manen-nl",
+    "real_name": "Óscar García",
+    "club": "Ajax Amsterdam",
+    "source": "tm_r2(2026-05-17)"
+  },
+  {
+    "id": "aaron-besselink-nl",
+    "real_name": "Rüdiger Rehm",
+    "club": "Vitesse Arnhem",
+    "source": "tm_r2(2025-10-28)"
+  },
+  {
+    "id": "amund-borsheim-no",
+    "real_name": "Andreas Tegström",
+    "club": "Sandefjord Fotball",
+    "source": "tm_r2(2026-05-30)"
+  },
+  {
+    "id": "antoni-biniek-pl",
+    "real_name": "Bartosz Grzelak",
+    "club": "Cracovia",
+    "source": "tm_r2(2026-05-23)"
+  },
+  {
+    "id": "andrzej-blanik-pl",
+    "real_name": "Michal Gasparik",
+    "club": "Górnik Zabrze",
+    "source": "tm_r2(2026-05-23)"
+  },
+  {
+    "id": "artur-biedrzycki-pl",
+    "real_name": "Bruno Baltazar",
+    "club": "Radomiak Radom",
+    "source": "tm_r2(2026-05-23)"
+  },
+  {
+    "id": "ajdin-borne-ro",
+    "real_name": "Cristiano Bergodi",
+    "club": "FC Universitatea Cluj",
+    "source": "tm_r2(2026-03-07)"
+  },
+  {
+    "id": "allen-brobbey-ro",
+    "real_name": "Zeljko Kopic",
+    "club": "FC Dinamo 1948",
+    "source": "tm_r2(2026-03-09)"
+  },
+  {
+    "id": "amiel-bolzan-ro",
+    "real_name": "Eugen Neagoe",
+    "club": "Petrolul Ploiesti",
+    "source": "tm_r2(2026-03-07)"
+  },
+  {
+    "id": "algobia-bilgin-ro",
+    "real_name": "László Balint",
+    "club": "SC Otelul Galati",
+    "source": "tm_r2(2026-03-08)"
+  },
+  {
+    "id": "andoni-botheim-sa",
+    "real_name": "Sérgio Conceição",
+    "club": "Al-Ittihad Club",
+    "source": "tm_r2(2026-05-21)"
+  },
+  {
+    "id": "alfred-basilio-sa",
+    "real_name": "Jorge Jesus",
+    "club": "Al-Nassr",
+    "source": "tm_r2(2026-05-21)"
+  },
+  {
+    "id": "aviles-bjortuft-sa",
+    "real_name": "Noureddine Zekri",
+    "club": "Al-Shabab",
+    "source": "tm_r2(2026-05-20)"
+  },
+  {
+    "id": "asker-berthelsen-sa",
+    "real_name": "Saad Al-Shehri",
+    "club": "Al-Ettifaq",
+    "source": "tm_r2(2026-05-21)"
+  },
+  {
+    "id": "arouna-bruns-sa",
+    "real_name": "Péricles Chamusca",
+    "club": "Al-Taawoun",
+    "source": "tm_r2(2026-05-21)"
+  },
+  {
+    "id": "anthony-bannon-sc",
+    "real_name": "David Gray",
+    "club": "Hibernian",
+    "source": "tm_r2(2026-04-11)"
+  },
+  {
+    "id": "arvid-boman-se",
+    "real_name": "Henok Goitom",
+    "club": "Degerfors IF",
+    "source": "tm_r2(2026-07-04)"
+  },
+  {
+    "id": "alexander-busuladzic-se",
+    "real_name": "Stuart Baxter",
+    "club": "Halmstads BK",
+    "source": "tm_r2(2026-07-04)"
+  },
+  {
+    "id": "alp-bolat-tr",
+    "real_name": "Fatih Tekke",
+    "club": "Trabzonspor",
+    "source": "tm_r2(2026-05-17)"
+  },
+  {
+    "id": "abdulsamet-bekiroglu-tr",
+    "real_name": "Emre Belözoğlu",
+    "club": "Kasimpasa",
+    "source": "tm_r2(2026-05-17)"
+  },
+  {
+    "id": "abdulkadir-burcu-tr",
+    "real_name": "Thorsten Fink",
+    "club": "Samsunspor",
+    "source": "tm_r2(2026-05-16)"
+  },
+  {
+    "id": "ahmetcan-babacan-tr",
+    "real_name": "Aleksandar Stanojevic",
+    "club": "Fatih Karagümrük",
+    "source": "tm_r2(2026-05-16)"
+  },
+  {
+    "id": "andrii-bondar-ua",
+    "real_name": "Arda Turan",
+    "club": "Shakhtar Donetsk",
+    "source": "tm_r2(2026-05-21)"
+  },
+  {
+    "id": "ayman-byram-uk",
+    "real_name": "Andy King",
+    "club": "Leicester City",
+    "source": "tm_r2(2026-02-14)"
+  },
+  {
+    "id": "adem-bauer-us",
+    "real_name": "Tata Martino",
+    "club": "Atlanta United",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "aidan-bauer-us",
+    "real_name": "Dean Smith",
+    "club": "Charlotte",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "aaron-bingham-us",
+    "real_name": "Phil Neville",
+    "club": "Portland Timbers",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "auston-burton-us",
+    "real_name": "Pascal Jansen",
+    "club": "New York City",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "adrian-bender-us",
+    "real_name": "Laurent Courtois",
+    "club": "Columbus Crew",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "aidan-butler-us",
+    "real_name": "René Weiler",
+    "club": "D.C. United",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "agustin-barraza-us",
+    "real_name": "Cameron Knowles",
+    "club": "Minnesota United",
+    "source": "tm_r2(2026-05-23)"
+  },
+  {
+    "id": "aziel-bedoya-us",
+    "real_name": "Matt Wells",
+    "club": "Colorado Rapids",
+    "source": "tm_r2(2026-05-24)"
+  },
+  {
+    "id": "avelio-risa-es",
+    "real_name": "Dejan Stanković",
+    "club": "Red Star Belgrade",
+    "source": "tm_r2(2026-04-09)"
+  },
+  {
+    "id": "antonio-fernandez-ar",
+    "real_name": "Julio César Falcioni",
+    "club": "Atlético Tucumán",
+    "source": "tm_r2(2026-05-03)"
+  },
+  {
+    "id": "alessandro-braunoder-at",
+    "real_name": "Danny Röhl",
+    "club": "Red Bull Salzburg",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "ante-bachmann-at",
+    "real_name": "Ognjen Zarić",
+    "club": "SCR Altach",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "alessandro-boutkabout-be",
+    "real_name": "Michiel Jonckheere",
+    "club": "KV Kortrijk",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "axl-bamba-be",
+    "real_name": "Marvin Compper",
+    "club": "Royal Antwerp",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "ales-bartos-cz",
+    "real_name": "Ronny Deila",
+    "club": "AC Sparta Prague",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "alejandro-bernal-es",
+    "real_name": "Nicolás Larcamón",
+    "club": "Sporting Gijón",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "anis-benhattab-fr",
+    "real_name": "Ian Cathro",
+    "club": "AS Saint-Étienne",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "abdoullah-bozkurt-fr",
+    "real_name": "Sylvain Ripoll",
+    "club": "EA Guingamp",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "alexis-barkas-gr",
+    "real_name": "Jacob Neestrup",
+    "club": "Panathinaikos",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "adrian-badelj-hr",
+    "real_name": "Gonzalo García García",
+    "club": "HNK Hajduk Split",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "aaron-benson-ie",
+    "real_name": "Barry Robson",
+    "club": "Cork City",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "antonio-bjornbak-no",
+    "real_name": "Casper Røjkjær",
+    "club": "Fredrikstad FK",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "aramis-bouguerra-sa",
+    "real_name": "Simone Inzaghi",
+    "club": "Al-Hilal SFC",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "andrik-bisengambi-sa",
+    "real_name": "Marino Pušić",
+    "club": "Al-Ahli SFC",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "adams-bideli-sa",
+    "real_name": "Brendan Rodgers",
+    "club": "Al-Qadsiah",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "ayron-barreal-sa",
+    "real_name": "Christophe Galtier",
+    "club": "NEOM SC",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "adam-brannan-sc",
+    "real_name": "Wouter Vrancken",
+    "club": "Heart of Midlothian",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "ajdin-boman-se",
+    "real_name": "Gaute Helstrup",
+    "club": "Malmö FF",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "amar-bilalovic-se",
+    "real_name": "Mikkjal Thomassen",
+    "club": "AIK",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "alfonso-brody-us",
+    "real_name": "Kily González",
+    "club": "Inter Miami CF",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "andrew-bronico-us",
+    "real_name": "Yoann Damet",
+    "club": "St. Louis CITY SC",
+    "source": "wikidata_p286"
+  },
+  {
+    "id": "agustin-butler-us",
+    "real_name": "André Jardine",
+    "club": "Orlando City SC",
+    "source": "wikidata_p286"
+  }
+]
