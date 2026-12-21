@@ -123,3 +123,16 @@
   - **Banco de dados (`out/database.db`):** `50.946.048` bytes (`48,59 MB` < 50 MB), `45.203` jogadores, `PRAGMA integrity_check = ok`, `PRAGMA foreign_key_check = 0`, `0` duplicatas em `clubs`, `players`, `managers` e `referees`, `0` códigos `Q...` indevidos, `0` órfãos, `0` WebP corrompidos/truncados/animados.
   - **Pacote gerado (`pack_fsim_native.mjs`):** `D:\Users\artur.feijo\Documents\OpenPatch-0.4.2.fsim` (`130,60 MB` | `version: 0.4.2`, `revision: 7` | `31.470` entradas | `db_sha256:02714293910b294b4d4d980432e95984c30a738c904b2612b5cc288ef783cfd1` | `pkg_sha256:C693AC8E8AC7F56663F7693C6D8C9921852045D0A28FEA969FD5D17BA2C81582`).
 - **Próximo foco (Bloco A ou Bloco E):** Conferir novas transferências 2026 nas 17 ligas da ESPN Soccer Public JSON API (incluindo `bel.1`, `mex.1`, `col.1`, `chi.1`, `uru.1`) com match exato `nome + DOB`, ou auditar no Bloco E pares suspeitos de nome/cidade em estádios detectados hoje (ex.: `uposatodefi-de-dorado-stadium-pe`, `caldeirao-nacional-de-brasilia-br`, `buenavista-sc-granada-stadium-ec`).
+
+---
+
+## 2026-12-21 (Parte 2) — OpenPatch v0.5.0 (100% Estádios + Saneamento Completo Pré-v1.0)
+- **3 estádios finais importados** de `H:\Downloads\Faltantes\Estádios` no padrão `360×240` WebP (`cwebp -q 74 -m 6`): *Estadio Camurí Chico*, *Estadio Umberto Laurano* e *Ferdi Neita Sports Complex* → **`1.352 / 1.352` estádios (100%!)**.
+- **Correção crítica de elencos trocados (`fm27_full_v040_sync.mjs`):**
+  - `Olympique de Marseille` (`marseille-phoceenne-fr`): restaurado de `4 jogadores (0 GK)` para **`28 jogadores (2 GKs)`** (estavam despejados em `populaire-aubagne-fr`, 3ª divisão).
+  - `Paris FC` (`paris-metropole-fr`): restaurado de `8 jogadores (1 GK)` para **`29 jogadores (3 GKs)`** (estavam despejados em `paris-populaire-fr`, 3ª divisão).
+- **Integridade de elencos jogáveis (`100%`):** restaurados goleiros oficiais para `Cerro Largo`, `Crawley Town`, `Brasiliense` e `Deportivo La Guaira` + 3 GKs extras → **`0` clubes `< 15` jogadores** (era `1`) e **`0` clubes com `0` GKs** (era `5`).
+- **Saneamento de duplicatas e fillers:** `245` linhas duplicadas `(lower(display_name), birth_date)` removidas com apoio do FM27 (`239 → 0`) + `197` fillers `quality-player-*` removidos com segurança (`2.969 → 2.770`).
+- **Técnicos de alta reputação (+11):** `Sergen Yalçın` (Beşiktaş), `Daniel Morón` (Colo-Colo), `Daniel Garnero` (Universidad Católica), `Fernando Gago` (Universidad de Chile), `Alejandro Restrepo` (Bolívar), `Pablo Guede` (Alianza Lima), `Vitamina Sánchez` (Olimpia), `Eduardo Villegas` (The Strongest), `Álvaro Recoba` (Deportivo Táchira), `Sandro Wagner` (Hannover 96) e `Stephen Robinson` (Aberdeen) → **`1.245 / 1.491` técnicos reais (83,5%)**.
+- **Métricas finais v0.5.0:** `database.db = 48,27 MB` (folga de `1,73 MB`), `integrity_check = ok`, `fk_check = 0`, `players_total = 44.768`, `players_dup_name_dob = 0`, `clubs_lt_15 = 0`, `clubs_0_gk = 0`, `OpenPatch-0.5.0.fsim = 130,57 MB` (`31.473` entradas | `clubs: 1353`, `stadiums: 1352`, `nations: 204`, `competitions: 105`, `sponsors: 138`, `players: 27323`, `managers: 665`, `referees: 331` | `sha256:047f300960d03466d276d46d0bd3fe76b0d0112d2291cdcd0c5681e67501a5d6`).
+- **Pacote mantido local** (aguardando aprovação do usuário para publicar no GitHub).
