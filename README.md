@@ -2,12 +2,12 @@
 
 **OpenPatch** é um projeto aberto e colaborativo da comunidade para o jogo **FootSim**, focado em oferecer uma base de dados real fiel, gráficos leves padronizados em `.webp` e integridade técnica rigorosa (zero duplicatas, zero arquivos corrompidos).
 
-> **Versão atual:** `v0.4.1` (`OpenPatch-0.4.1.fsim`, 130,62 MB, `database.db` = 48,59 MB)
+> **Versão atual:** `v0.4.2` (`OpenPatch-0.4.2.fsim`, 130,60 MB, `database.db` = 48,59 MB)
 > **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 2026)
 
 ---
 
-## O que está incluído na v0.4.1
+## O que está incluído na v0.4.2
 
 ### Banco de Dados (nomes reais — 0 duplicatas)
 | Categoria | Nomes Reais | Cobertura |
@@ -22,12 +22,12 @@
 
 *\*Inclui jovens promessas e atletas reais adicionados do FM27; preenchimentos genéricos (`quality-player-*`) sem face em clubes completos e agentes livres já foram removidos com segurança.*
 
-### Pacote Gráfico (`.webp` leves e padronizados — 31.467 arquivos)
+### Pacote Gráfico (`.webp` leves e padronizados — 31.468 arquivos)
 - **Escudos de clubes:** **1.353 / 1.353 (100%!)** — todos verificados com fundo transparente
 - **Faces de jogadores:** **27.323** (padrão estúdio `192×192` 1:1, fundo branco puro `#FFFFFF`, tratamento de cor profissional, média de ~2,9 KB por face)
 - **Faces de técnicos:** **665** (mesmo padrão estúdio `192×192` fundo branco)
 - **Faces de árbitros:** **331** (mesmo padrão estúdio `192×192` fundo branco)
-- **Estádios:** **1.348 / 1.352** (99,7% — `360px` WebP leve)
+- **Estádios:** **1.349 / 1.352** (99,8% — `360×240` WebP leve, com **454** vistas aéreas/fachadas externas catalogadas)
 - **Escudos de seleções/federações:** **204 / 204 (100%)**
 - **Patrocinadores:** **138** (ASCII-safe para compatibilidade total com validadores)
 - **Competições:** **105 / 105 (100%)**
@@ -36,9 +36,9 @@
 
 ## Como instalar
 
-1. Acesse a aba **[Releases](../../releases)** e baixe o arquivo `OpenPatch-0.4.1.fsim`.
+1. Acesse a aba **[Releases](../../releases)** e baixe o arquivo `OpenPatch-0.4.2.fsim`.
 2. Abra o **FootSim**, vá em **Editor** → **Importar `.fsim`** (ou selecione a base comunitária ao criar um novo save).
-3. Selecione `OpenPatch-0.4.1.fsim` e aguarde a importação automática dos gráficos.
+3. Selecione `OpenPatch-0.4.2.fsim` e aguarde a importação automática dos gráficos.
 
 ---
 
