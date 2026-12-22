@@ -1,53 +1,76 @@
 # OpenPatch (FootSim)
 
-**OpenPatch** é um projeto aberto e colaborativo da comunidade para o jogo **FootSim**, focado em oferecer uma base de dados real fiel, gráficos leves padronizados em `.webp` e integridade técnica rigorosa (zero duplicatas, zero arquivos corrompidos).
+**OpenPatch** é um projeto aberto e colaborativo da comunidade para o jogo **FootSim**, focado em oferecer uma base de dados real fiel, gráficos leves padronizados em `.webp` e integridade técnica rigorosa (zero duplicatas óbvias, zero arquivos corrompidos e elencos 100% jogáveis).
 
-> **Versão atual:** `v0.4.2` (`OpenPatch-0.4.2.fsim`, 130,60 MB, `database.db` = 48,59 MB)
-> **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 2026)
+> **Versão atual:** [`v0.7.6-beta`](https://github.com/arturorestes/OpenPatch/releases/tag/v0.7.6-beta)  
+> **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 2026)  
+> **Edições disponíveis:** **OpenPatch Full** (`139,81 MB`) e **OpenPatch Lite** (`43,09 MB`)
 
 ---
 
-## O que está incluído na v0.4.2
+## Qual edição escolher?
 
-### Banco de Dados (nomes reais — 0 duplicatas)
-| Categoria | Nomes Reais | Cobertura |
-|---|---:|---:|
-| **Clubes** | **1.353 / 1.353** | **100%** |
-| **Estádios** | **1.352 / 1.352** | **100%** |
-| **Patrocinadores** | **142 / 142** | **100%** |
-| **Competições** | **105 / 105** | **100%** |
-| **Jogadores** | **42.355 / 45.203** | **93,7%*** |
-| **Técnicos** | **1.234 / 1.491** | **82,8%** |
-| **Árbitros** | **949 / 1.756** | **54,0%** |
+| Edição | Arquivo | Tamanho | `database.db` | O que inclui |
+|---|---|---:|---:|---|
+| **OpenPatch Full** | `OpenPatch-0.7.6.fsim` | **139,81 MB** | 46,81 MB | Base real completa + escudos, competições, patrocinadores, seleções, estádios e **faces fotográficas de estúdio** |
+| **OpenPatch Lite** | `OpenPatch-Lite-0.7.6.fsim` | **43,09 MB** | 45,76 MB | **Exatamente o mesmo banco de dados**, escudos, competições, patrocinadores, seleções e estádios — **sem faces fotográficas** (preserva a arte procedural do jogo) |
 
-*\*Inclui jovens promessas e atletas reais adicionados do FM27; preenchimentos genéricos (`quality-player-*`) sem face em clubes completos e agentes livres já foram removidos com segurança.*
+---
 
-### Pacote Gráfico (`.webp` leves e padronizados — 31.468 arquivos)
-- **Escudos de clubes:** **1.353 / 1.353 (100%!)** — todos verificados com fundo transparente
-- **Faces de jogadores:** **27.323** (padrão estúdio `192×192` 1:1, fundo branco puro `#FFFFFF`, tratamento de cor profissional, média de ~2,9 KB por face)
-- **Faces de técnicos:** **665** (mesmo padrão estúdio `192×192` fundo branco)
-- **Faces de árbitros:** **331** (mesmo padrão estúdio `192×192` fundo branco)
-- **Estádios:** **1.349 / 1.352** (99,8% — `360×240` WebP leve, com **454** vistas aéreas/fachadas externas catalogadas)
+## O que está incluído na v0.7.6
+
+### Banco de Dados (`0` erros de integridade, `0` clubes `< 15` atletas, `0` clubes sem goleiro)
+| Categoria | Total no Banco | Observações |
+|---|---:|---|
+| **Clubes** | **1.353** | 100% reais, 487 nomes normalizados para uso comum, 53 kits/cores corrigidos (`bad_colors = 0`) |
+| **Estádios** | **1.271** | Duplicatas órfãs e compartilhadas unificadas, nomes de legado corrigidos |
+| **Patrocinadores** | **142** | 100% reais (`138` com arquivo `.webp` ASCII-safe empacotado) |
+| **Competições** | **105** | 100% reais (estaduais BR, ligas sul-americanas, A-League, CAF, etc.) |
+| **Seleções / Federações** | **204** | 100% reais |
+| **Jogadores** | **44.486** | `41.716` não-filler (`93,8%`), incluindo **`2.793` atletas/jovens do FM27** e transferências/salários sincronizados |
+| **Técnicos** | **1.491** | 0 duplicatas, 0 clubes sem técnico ou com múltiplos técnicos |
+| **Árbitros** | **1.742** | 0 duplicatas, 13 árbitros antigos/aposentados atualizados (`bad_ref_dob = 0`) |
+
+### Pacote Gráfico (`.webp` leves e padronizados)
+- **Escudos de clubes:** **1.353 / 1.353 (100%)** — fundo transparente verificado (`192×192`)
+- **Estádios:** **1.261 / 1.271 (99,2%)** — `360×240` RGB WebP (`hasAlpha = 0`), auditados visualmente
 - **Escudos de seleções/federações:** **204 / 204 (100%)**
+- **Competições:** **105 / 105 (100%)** — 22 logos revisadas/substituídas na `v0.7.0`
 - **Patrocinadores:** **138** (ASCII-safe para compatibilidade total com validadores)
-- **Competições:** **105 / 105 (100%)**
+- **Faces de jogadores *(apenas Full)*:** **30.854** (`192×192` fundo `#FFFFFF`, `0` MD5 duplicados)
+- **Faces de técnicos *(apenas Full)*:** **1.111** (`192×192` fundo `#FFFFFF`, `74,5%`)
+- **Faces de árbitros *(apenas Full)*:** **1.158** (`192×192` fundo `#FFFFFF`, `66,5%`)
+
+---
+
+## Principais destaques até a v0.7.6
+
+- **v0.7.6 — Sync oficial FootSim (`players.csv`):** `23.814` salários reequilibrados (`+47` preenchidos de `NULL/<=0`), `1.081` transferências aplicadas com trava antiduplicata e proteção contra rebaixamento indevido de reservas/jovens, e `832` datas de contrato atualizadas.
+- **v0.7.5 — Escudos, kits e posições:** 6 escudos trocados corrigidos (*Atlético Bucaramanga*, *Internacional de Palmira*, *Club Nacional-PY*, *Cienciano*, *Comerciantes Unidos* e *Universitario*), 53 `home_kit_recipe` sincronizados, 4 posições do *Athletic Club Bilbao* ajustadas e 3 duplicatas vazadas removidas.
+- **v0.7.4 — Vazamentos, estádios, cores e árbitros:** 77 correções de vazamentos entre clubes homônimos (*Athletic Club Bilbao*, *Racing de Santander × Racing-AR*, *Atlanta United × CA Atlanta-AR*, *Atlético de Madrid × Atlético FC-CO* e outros), 18/19 fotos novas de estádios renomeados, 53/53 cores de uniforme e 13/13 árbitros legados corrigidos.
+- **v0.7.3 — Auditoria estrutural completa:** varredura das 40 tabelas populadas, 46 duplicatas de jogadores removidas, 18 estádios unificados e 19 renomeados (*Arena BRB Mané Garrincha*, *Aniceto Moscoso*, *Waldemiro Wagner*, *Arena Batistão*, *Stade Pelé*, *UCD Bowl*, *Başakşehir Fatih Terim Stadium*, entre outros).
+- **v0.7.2 — Deduplicação global:** 233 jogadores duplicados removidos (incluindo *Keven Schlotterbeck* no Southampton, reportado por **@pkmedeiros95**), 14 árbitros duplicados e 63 estádios órfãos repetidos.
+- **v0.7.1 — Auditoria visual 100% dos estádios:** 311/320 fotos erradas substituídas por fotos reais de estádios e 9 demolidos/sem foto removidos.
+- **v0.7.0 — Revisão visual e de dados legados:** 22 competições, 6 patrocinadores, 2 seleções, 75 escudos e overhaul de retratos (0 MD5 duplicados em jogadores).
+- **v0.6.0–v0.6.2:** estreia do **OpenPatch Lite**, varredura extensa de faces (>75% jogadores não-filler), 251 transferências ESPN em 17 ligas e normalização de 487 nomes de clubes.
+- **v0.5.0–v0.5.1:** maratona de faces (`+3.398` fotos de jogadores), correção de elencos trocados (*Marseille* / *Paris FC*) e agradecimentos a **Jadir Júnior** pelo compartilhamento da base FM27 que originou o conversor aberto.
 
 ---
 
 ## Como instalar
 
-1. Acesse a aba **[Releases](../../releases)** e baixe o arquivo `OpenPatch-0.4.2.fsim`.
+1. Acesse a aba **[Releases](https://github.com/arturorestes/OpenPatch/releases/latest)** e baixe **`OpenPatch-0.7.6.fsim`** *(Full)* ou **`OpenPatch-Lite-0.7.6.fsim`** *(Lite)*.
 2. Abra o **FootSim**, vá em **Editor** → **Importar `.fsim`** (ou selecione a base comunitária ao criar um novo save).
-3. Selecione `OpenPatch-0.4.2.fsim` e aguarde a importação automática dos gráficos.
+3. Selecione o arquivo `.fsim` baixado e aguarde a importação automática dos gráficos.
 
 ---
 
 ## Como contribuir
 
-O **OpenPatch** é um projeto aberto e recebe ajuda de qualquer pessoa da comunidade! Veja [CONTRIBUTING.md](CONTRIBUTING.md) para detalhes sobre como:
-- Reportar um nome errado, escudo incorreto ou jogador transferido abrindo uma **Issue**.
-- Enviar correções diretas nos arquivos JSON de patches via **Pull Request**.
-- Ajudar com uma exportação CSV do **FM26**, nomes/faces de **técnicos e árbitros**, ou **fachadas externas** de estádios.
+O **OpenPatch** é aberto e construído junto com a comunidade! Veja [CONTRIBUTING.md](CONTRIBUTING.md) para saber como:
+- Reportar duplicatas, escudos/fotos incorretas, transferências ou erros de dados abrindo uma **Issue**.
+- Enviar correções via **Pull Request** nos patches SQL/JSON.
+- Contribuir com atualizações de elencos, exportações CSV do **FM**, fotos de estúdio de técnicos/árbitros ou fachadas externas de estádios.
 
 ---
 
