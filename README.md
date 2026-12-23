@@ -2,9 +2,9 @@
 
 **OpenPatch** é um projeto aberto e colaborativo da comunidade para o jogo **FootSim**, focado em oferecer uma base de dados real fiel, gráficos leves padronizados em `.webp` e integridade técnica rigorosa (zero duplicatas óbvias, zero arquivos corrompidos e elencos 100% jogáveis).
 
-> **Versão atual:** [`v0.7.6-beta`](https://github.com/arturorestes/OpenPatch/releases/tag/v0.7.6-beta)  
+> **Versão atual:** [`v0.8.4-beta`](https://github.com/arturorestes/OpenPatch/releases/tag/v0.8.4-beta)  
 > **Base oficial compatível:** FootSim `1.5.32` (`schema 160`, referência 2026)  
-> **Edições disponíveis:** **OpenPatch Full** (`139,81 MB`) e **OpenPatch Lite** (`43,09 MB`)
+> **Edições disponíveis:** **OpenPatch Full** (`140,06 MB`) e **OpenPatch Lite** (`43,42 MB`)
 
 ---
 
@@ -12,38 +12,40 @@
 
 | Edição | Arquivo | Tamanho | `database.db` | O que inclui |
 |---|---|---:|---:|---|
-| **OpenPatch Full** | `OpenPatch-0.7.6.fsim` | **139,81 MB** | 46,81 MB | Base real completa + escudos, competições, patrocinadores, seleções, estádios e **faces fotográficas de estúdio** |
-| **OpenPatch Lite** | `OpenPatch-Lite-0.7.6.fsim` | **43,09 MB** | 45,76 MB | **Exatamente o mesmo banco de dados**, escudos, competições, patrocinadores, seleções e estádios — **sem faces fotográficas** (preserva a arte procedural do jogo) |
+| **OpenPatch Full** | `OpenPatch-0.8.4.fsim` | **140,06 MB** | 46,81 MB | Base real completa + escudos, competições, patrocinadores, seleções, estádios e **faces fotográficas de estúdio** |
+| **OpenPatch Lite** | `OpenPatch-Lite-0.8.4.fsim` | **43,42 MB** | 45,76 MB | **Exatamente o mesmo banco de dados**, escudos, competições, patrocinadores, seleções e estádios — **sem faces fotográficas** (preserva a arte procedural do jogo) |
 
 ---
 
-## O que está incluído na v0.7.6
+## O que está incluído na v0.8.4
 
 ### Banco de Dados (`0` erros de integridade, `0` clubes `< 15` atletas, `0` clubes sem goleiro)
 | Categoria | Total no Banco | Observações |
 |---|---:|---|
 | **Clubes** | **1.353** | 100% reais, 487 nomes normalizados para uso comum, 53 kits/cores corrigidos (`bad_colors = 0`) |
-| **Estádios** | **1.271** | Duplicatas órfãs e compartilhadas unificadas, nomes de legado corrigidos |
+| **Estádios** | **1.271** | **100% auditados e concluídos**, duplicatas unificadas, vínculos errados corrigidos |
 | **Patrocinadores** | **142** | 100% reais (`138` com arquivo `.webp` ASCII-safe empacotado) |
 | **Competições** | **105** | 100% reais (estaduais BR, ligas sul-americanas, A-League, CAF, etc.) |
 | **Seleções / Federações** | **204** | 100% reais |
 | **Jogadores** | **44.486** | `41.716` não-filler (`93,8%`), incluindo **`2.793` atletas/jovens do FM27** e transferências/salários sincronizados |
-| **Técnicos** | **1.491** | 0 duplicatas, 0 clubes sem técnico ou com múltiplos técnicos |
-| **Árbitros** | **1.742** | 0 duplicatas, 13 árbitros antigos/aposentados atualizados (`bad_ref_dob = 0`) |
+| **Técnicos** | **1.491** | **`1.446 / 1.491` (`97,0%`) nomes reais**, 0 duplicatas |
+| **Árbitros** | **1.742** | **`1.742 / 1.742` (`100%`) nomes reais**, 0 duplicatas, `bad_ref_dob = 0` |
 
 ### Pacote Gráfico (`.webp` leves e padronizados)
 - **Escudos de clubes:** **1.353 / 1.353 (100%)** — fundo transparente verificado (`192×192`)
-- **Estádios:** **1.261 / 1.271 (99,2%)** — `360×240` RGB WebP (`hasAlpha = 0`), auditados visualmente
+- **Estádios:** **1.271 / 1.271 (100%)** — `360×240` RGB WebP (`hasAlpha = 0`), auditados visualmente
 - **Escudos de seleções/federações:** **204 / 204 (100%)**
 - **Competições:** **105 / 105 (100%)** — 22 logos revisadas/substituídas na `v0.7.0`
 - **Patrocinadores:** **138** (ASCII-safe para compatibilidade total com validadores)
 - **Faces de jogadores *(apenas Full)*:** **30.854** (`192×192` fundo `#FFFFFF`, `0` MD5 duplicados)
 - **Faces de técnicos *(apenas Full)*:** **1.111** (`192×192` fundo `#FFFFFF`, `74,5%`)
-- **Faces de árbitros *(apenas Full)*:** **1.158** (`192×192` fundo `#FFFFFF`, `66,5%`)
+- **Faces de árbitros *(apenas Full)*:** **1.138** (`192×192` fundo `#FFFFFF`, `65,3%`)
 
 ---
 
-## Principais destaques até a v0.7.6
+## Principais destaques até a v0.8.4
+
+- **v0.8.0–v0.8.4 — Estádios 100%, Árbitros 100% e Técnicos 97%:** auditoria visual integral dos `1.271` estádios (`49/49` problemas resolvidos, `7` erros de vínculo corrigidos, `230/245` fotos reais atualizadas segundo preferências de enquadramento, `26` estádios finais concluídos → **`1.271 / 1.271` com `hasAlpha = 0`**); **`+93` árbitros reais (`100%`)** e **`+80` técnicos reais (`97,0%`)**.
 
 - **v0.7.6 — Sync oficial FootSim (`players.csv`):** `23.814` salários reequilibrados (`+47` preenchidos de `NULL/<=0`), `1.081` transferências aplicadas com trava antiduplicata e proteção contra rebaixamento indevido de reservas/jovens, e `832` datas de contrato atualizadas.
 - **v0.7.5 — Escudos, kits e posições:** 6 escudos trocados corrigidos (*Atlético Bucaramanga*, *Internacional de Palmira*, *Club Nacional-PY*, *Cienciano*, *Comerciantes Unidos* e *Universitario*), 53 `home_kit_recipe` sincronizados, 4 posições do *Athletic Club Bilbao* ajustadas e 3 duplicatas vazadas removidas.
@@ -59,7 +61,7 @@
 
 ## Como instalar
 
-1. Acesse a aba **[Releases](https://github.com/arturorestes/OpenPatch/releases/latest)** e baixe **`OpenPatch-0.7.6.fsim`** *(Full)* ou **`OpenPatch-Lite-0.7.6.fsim`** *(Lite)*.
+1. Acesse a aba **[Releases](https://github.com/arturorestes/OpenPatch/releases/latest)** e baixe **`OpenPatch-0.8.4.fsim`** *(Full)* ou **`OpenPatch-Lite-0.8.4.fsim`** *(Lite)*.
 2. Abra o **FootSim**, vá em **Editor** → **Importar `.fsim`** (ou selecione a base comunitária ao criar um novo save).
 3. Selecione o arquivo `.fsim` baixado e aguarde a importação automática dos gráficos.
 
